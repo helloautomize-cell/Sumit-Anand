@@ -1,0 +1,26 @@
+{
+  "name": "drsumitanand-site",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "dev": "node scripts/sync-images.mjs && next dev",
+    "build": "next build",
+    "prebuild": "node scripts/sync-images.mjs",
+    "start": "next start",
+    "images": "node scripts/sync-images.mjs"
+  },
+  "dependencies": {
+    "next": "16.0.11",
+    "react": "19.2.9",
+    "react-dom": "19.2.9",
+    "embla-carousel-react": "8.6.0",
+    "embla-carousel-autoplay": "8.6.0"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3",
+    "@types/react": "19.2.7",
+    "@types/node": "22.19.1",
+    "tailwindcss": "4.1.17",
+    "@tailwindcss/postcss": "4.1.17"
+  }
+}

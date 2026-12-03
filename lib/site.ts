@@ -1,0 +1,45 @@
+// Single source of facts (kit M2 Part 9). Items marked CONFIRM need the doctor's sign-off before launch.
+export const site = {
+  name: "Dr. Sumit Anand",
+  role: "Joint Replacement and Sports Injury Surgeon",
+  degrees: "MS (Ortho), FACS",
+  registration: "Delhi Medical Council Reg. No. 55866",
+  experienceYears: 15, // CONFIRM: old site says both 12 and 15
+  hospital: "Apollo Spectra Hospital",
+  address: { line1: "Apollo Spectra Hospital, H Block", line2: "Sector 82, Gurugram", line3: "Haryana 122004" },
+  phoneDisplay: "+91 93303 93301",
+  phoneTel: "+919330393301",
+  whatsapp: "919330393301",
+  emailUser: "drsumitanandortho",
+  emailDomain: "gmail.com",
+  domain: "drsumitanand.com",
+  // 0 = Sunday. Times in minutes from midnight, Asia/Kolkata.
+  hours: [
+    { day: "Sun", open: 630, close: 720 },
+    { day: "Mon", open: 600, close: 1200 },
+    { day: "Tue", open: 600, close: 1200 },
+    { day: "Wed", open: 600, close: 1200 },
+    { day: "Thu", open: 600, close: 1200 },
+    { day: "Fri", open: 600, close: 1200 },
+    { day: "Sat", open: 600, close: 1200 },
+  ],
+  hoursText: "Mon to Sat, 10 am to 8 pm · Sun, 10:30 am to 12 pm",
+  mapEmbed:
+    "https://maps.google.com/maps?q=Apollo%20Spectra%20Hospital%2C%20Sector%2082%2C%20Gurugram%2C%20Haryana%20122004&output=embed",
+  mapLink: "https://www.google.com/maps/search/?api=1&query=Apollo+Spectra+Hospital+Sector+82+Gurugram",
+  credit: { label: "Automize Media Labs", href: "https://www.automizemedialabs.com/" },
+};
+
+export function wa(message: string) {
+  return `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(message)}`;
+}
+export const bookWa = wa(`Hello Dr. Sumit Anand, I would like to request an appointment.\n\nSent from ${site.domain}`);
+export function askWa(topic: string) {
+  return wa(`Hello Dr. Sumit Anand, I would like to ask about ${topic}.\n\nSent from ${site.domain}`);
+}
+const base = process.env.NEXT_PUBLIC_BASE ?? "";
+// In the self-contained preview, window.__IMG maps file names to data: URIs, so images survive a client-side re-render.
+export const img = (name: string): string => {
+  const m = typeof window !== "undefined" ? (window as unknown as { __IMG?: Record<string, string> }).__IMG : undefined;
+  return m?.[name] ?? `${base}/images/${name}`;
+};

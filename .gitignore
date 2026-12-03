@@ -1,0 +1,25 @@
+# Dependencies and build output
+node_modules/
+.next/
+out/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Generated files
+*.tsbuildinfo
+lib/images-ready.ts
+
+# Quality-check and temporary output
+audit*/
+qa/
+test-results/
+playwright-report/
+tmp*
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
