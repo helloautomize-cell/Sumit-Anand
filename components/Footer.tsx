@@ -1,5 +1,6 @@
+import MobileBar from "@/components/MobileBar";
 import PrivacyChoicesLink from "@/components/PrivacyChoicesLink";
-import { askWa, bookWa, img, site, wa } from "@/lib/site";
+import { img, site, wa } from "@/lib/site";
 
 export default function Footer() {
   return (
@@ -70,11 +71,7 @@ export default function Footer() {
         </div>
       </footer>
 
-      <nav className="mbar" aria-label="Quick actions">
-        <a href={bookWa} target="_blank" rel="noopener" className="mb-book">Book</a>
-        <a href={`tel:${site.phoneTel}`}>Call</a>
-        <a href={askWa("an appointment")} target="_blank" rel="noopener">WhatsApp</a>
-      </nav>
+      <MobileBar />
     </>
   );
 }

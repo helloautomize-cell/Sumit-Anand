@@ -7,6 +7,7 @@ export default function Explainer() {
   const [i, setI] = useState(0);
   const [steps, setSteps] = useState<number | null>(null);
   const t0 = useRef(0);
+  const tabsRef = useRef<HTMLDivElement>(null);
   const c = chapters[i];
 
   // A live, harmless fact: an average walking cadence is about 100 steps a minute.
@@ -15,6 +16,13 @@ export default function Explainer() {
     const id = setInterval(() => setSteps(Math.round(((Date.now() - t0.current) / 60000) * 100)), 1000);
     return () => clearInterval(id);
   }, []);
+
+  useEffect(() => {
+    const tabs = tabsRef.current;
+    const active = tabs?.querySelector<HTMLElement>('[aria-selected="true"]');
+    if (!tabs || !active) return;
+    tabs.scrollTo({ left: active.offsetLeft - (tabs.clientWidth - active.offsetWidth) / 2, behavior: "smooth" });
+  }, [i]);
 
   const onKey = (e: React.KeyboardEvent) => {
     if (e.key === "ArrowRight") setI((i + 1) % chapters.length);
@@ -29,7 +37,7 @@ export default function Explainer() {
           {c.view === "leg" && <LegArt />}
           {c.view === "hip" && <HipArt />}
           {c.pills.map((p, k) => (
-            <span key={p.t} className="pill" style={{ left: `${p.x}%`, top: `${p.y}%`, animationDelay: `${200 + k * 120}ms` }}>
+            <span key={p.t} className="pill" data-side={p.x > 50 ? "right" : "left"} style={{ left: `${p.x}%`, top: `${p.y}%`, animationDelay: `${200 + k * 120}ms` }}>
               {p.t}
             </span>
           ))}
@@ -45,7 +53,7 @@ export default function Explainer() {
           </ul>
         </div>
       </div>
-      <div className="ex-tabs" role="tablist" aria-label="Chapters" onKeyDown={onKey}>
+      <div ref={tabsRef} className="ex-tabs" role="tablist" aria-label="Chapters" onKeyDown={onKey}>
         {chapters.map((ch, k) => (
           <button key={ch.id} role="tab" aria-selected={k === i} tabIndex={k === i ? 0 : -1} onClick={() => setI(k)}>
             <span className="n">0{k + 1}</span>{ch.tab}

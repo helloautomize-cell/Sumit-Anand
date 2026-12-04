@@ -3,11 +3,14 @@ const P = ({ d, c = "" }: { d: string; c?: string }) => <path d={d} pathLength={
 
 function Callout({ x, y, lx, ly, t, i, href }: { x: number; y: number; lx: number; ly: number; t: string; i: number; href?: string }) {
   const right = lx > x;
+  const labelWidth = t.length * 8 + 18;
+  const labelX = right ? lx + 22 : lx - 22 - labelWidth;
   const inner = (
     <g className="ha-call" style={{ animationDelay: `${0.9 + i * 0.18}s` }}>
       <path d={`M${x} ${y} L${lx} ${ly} H${right ? lx + 16 : lx - 16}`} className="ha-lead" pathLength={1} style={{ animationDelay: `${0.9 + i * 0.18}s` }} />
       <circle cx={x} cy={y} r={11} className="ha-ring" />
       <circle cx={x} cy={y} r={4.5} className="ha-dot" />
+      <rect x={labelX} y={ly - 40} width={labelWidth} height={88} fill="transparent" />
       <text x={right ? lx + 22 : lx - 22} y={ly + 4} textAnchor={right ? "start" : "end"} className="ha-t">{t}</text>
     </g>
   );

@@ -130,7 +130,7 @@ export default function Page() {
               <h2 className="h2">When the clinic is <em>open</em>.</h2>
               <p className="lede">Consultations run through the day from Monday to Saturday, with a short clinic on Sunday mornings. Surgery days can shift clinic times, so please book ahead rather than walking in.</p>
               <p className="ct-note">Sunday clinics are short and fill quickly, so book early if a weekday is hard for you. If you are coming for a follow-up after surgery, mention the date of your operation in your message, so the team can plan the right time for your wound check or review.</p>
-              <p className="ct-em"><Icon name="alert" size={18} /> In an emergency, call <a href="tel:108">108</a> or <a href="tel:112">112</a>, or go to the nearest emergency department.</p>
+              <p className="ct-em"><Icon name="alert" size={18} /><span>In an emergency, call <a href="tel:108">108</a> or <a href="tel:112">112</a>, or go to the nearest emergency department.</span></p>
             </div>
             <div data-reveal><WeekChart /></div>
           </div>
