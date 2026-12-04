@@ -1,13 +1,25 @@
 import type { Metadata, Viewport } from "next";
-import { Inter, Playfair_Display } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
 import Consent from "@/components/Consent";
 import { jsonLd, sitewideGraph } from "@/lib/schema";
 import { IS_INDEXABLE, SITE_URL } from "@/lib/seo";
 import { site } from "@/lib/site";
 
-const display = Playfair_Display({ subsets: ["latin"], weight: ["500", "600"], style: ["normal", "italic"], variable: "--f-display", display: "swap" });
-const body = Inter({ subsets: ["latin"], weight: ["400", "500", "600"], variable: "--f-body", display: "swap" });
+const display = localFont({
+  src: [
+    { path: "./fonts/playfair-display-latin-500-600.woff2", weight: "500 600", style: "normal" },
+    { path: "./fonts/playfair-display-italic-latin-500-600.woff2", weight: "500 600", style: "italic" },
+  ],
+  variable: "--f-display",
+  display: "swap",
+});
+const body = localFont({
+  src: "./fonts/inter-latin-400-600.woff2",
+  weight: "400 600",
+  variable: "--f-body",
+  display: "swap",
+});
 const title = "Dr. Sumit Anand | Knee and Hip Replacement Surgeon, Gurugram";
 const description = "Knee and hip replacement, revision surgery and sports injury care by Dr. Sumit Anand, MS (Ortho), FACS, at Apollo Spectra Hospital, Sector 82, Gurugram.";
 const ogImage = "/images/miracles-apollo-spectra-exterior-day.webp";
