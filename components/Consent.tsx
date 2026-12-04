@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { CONSENT_EVENT, CONSENT_KEY, consentEventDetail, type ConsentChoices } from "@/lib/consent";
+import { CONSENT_EVENT, CONSENT_KEY, CONSENT_OPEN_EVENT, consentEventDetail, type ConsentChoices } from "@/lib/consent";
 
 function readStored(): ConsentChoices | null {
   try {
@@ -25,6 +25,17 @@ export default function Consent() {
     const current = readStored();
     setStored(current);
     setAnalytics(current?.analytics ?? false);
+
+    function openChoices() {
+      const saved = readStored();
+      setStored(saved);
+      setAnalytics(saved?.analytics ?? false);
+      setSettings(false);
+      setOpen(true);
+    }
+
+    window.addEventListener(CONSENT_OPEN_EVENT, openChoices);
+    return () => window.removeEventListener(CONSENT_OPEN_EVENT, openChoices);
   }, []);
 
   function save(value: boolean) {
@@ -39,13 +50,7 @@ export default function Consent() {
 
   if (stored === undefined) return null;
 
-  if (stored && !open) {
-    return (
-      <button className="consent-reopen" type="button" onClick={() => { setOpen(true); setAnalytics(stored.analytics); }}>
-        Privacy choices
-      </button>
-    );
-  }
+  if (stored && !open) return null;
 
   return (
     <aside className="consent" role="region" aria-label="Privacy choices">

@@ -98,8 +98,11 @@ export default function Home() {
             </div>
             <div className="hero-art">
               <div className="arch">
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={img("dr-sumit-anand.webp")} alt="Dr. Sumit Anand, orthopaedic surgeon, in a white coat" width={956} height={1200} fetchPriority="high" />
+                <picture>
+                  <source media="(max-width: 899px)" srcSet={img("dr-sumit-anand-square.webp")} width={1000} height={1000} />
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img src={img("dr-sumit-anand.webp")} alt="Dr. Sumit Anand, orthopaedic surgeon, in a white coat" width={956} height={1200} fetchPriority="high" />
+                </picture>
               </div>
               <svg className="hero-ring" viewBox="0 0 200 200" aria-hidden="true">
                 <defs><path id="hring" d="M100 100 m-80 0 a80 80 0 1 1 160 0 a80 80 0 1 1 -160 0" /></defs>

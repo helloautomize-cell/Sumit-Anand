@@ -1,3 +1,4 @@
+import PrivacyChoicesLink from "@/components/PrivacyChoicesLink";
 import { askWa, bookWa, img, site, wa } from "@/lib/site";
 
 export default function Footer() {
@@ -63,6 +64,7 @@ export default function Footer() {
           </div>
           <div className="ftr-bottom">
             <p>© 2026 Dr. Sumit Anand · {site.registration}. Information on this website is for education and does not replace a consultation.</p>
+            <p className="ftr-legal"><a href="/privacy/">Privacy Policy</a><span aria-hidden="true">·</span><PrivacyChoicesLink /></p>
             <p>Powered by <a href={site.credit.href} target="_blank" rel="noopener">{site.credit.label}</a></p>
           </div>
         </div>
