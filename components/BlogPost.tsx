@@ -1,0 +1,212 @@
+import Header from "@/components/Header";
+import Footer from "@/components/Footer";
+import Reveal from "@/components/Reveal";
+import Ph from "@/components/Ph";
+import HIcon from "@/components/AnswerIcons";
+import BlogArt from "@/components/BlogArt";
+import { Md, plainMd } from "@/components/BlogMd";
+import { ChapterBar, RoomPlanner, Share, WeekPlan } from "@/components/BlogParts";
+import { categories, postMins, type BBlock, type Post } from "@/lib/blog";
+import { fmtDate } from "@/lib/answers";
+import { img, site, wa } from "@/lib/site";
+
+const toneIcon = { why: "spark", ask: "ask", warn: "bell" } as const;
+const toneLabel = { why: "Good to know", ask: "Ask this", warn: "Important" } as const;
+
+function Block({ b, slug }: { b: BBlock; slug: string }) {
+  switch (b.t) {
+    case "p": return <p className={b.lead ? "bp-lead" : undefined}><Md s={b.x} /></p>;
+    case "h2": return <h2 id={b.id} className="bp-h2">{b.kicker && <span className="bp-kick">{b.kicker}</span>}{b.x}</h2>;
+    case "h3": return <h3 className="bp-h3">{b.x}</h3>;
+    case "ul": return <ul className="an-ul">{b.items.map((x, i) => <li key={i}><Md s={x} /></li>)}</ul>;
+    case "ol": return <ol className="bp-steps">{b.items.map((x, i) => <li key={i}><span aria-hidden="true">{i + 1}</span><p><Md s={x} /></p></li>)}</ol>;
+    case "table":
+      return (
+        <figure className="bp-wide-s">
+          <div className="an-table" role="region" aria-label={b.cap ?? "Table"} tabIndex={0}>
+            <table>
+              <thead><tr>{b.head.map((h, i) => <th key={i} scope="col">{h}</th>)}</tr></thead>
+              <tbody>{b.rows.map((r, i) => <tr key={i}>{r.map((c, j) => (j === 0 ? <th key={j} scope="row"><Md s={c} /></th> : <td key={j}><Md s={c} /></td>))}</tr>)}</tbody>
+            </table>
+          </div>
+          {b.cap && <figcaption>{b.cap}</figcaption>}
+        </figure>
+      );
+    case "quote":
+      return (
+        <figure className="bp-quote" data-reveal>
+          <svg viewBox="0 0 60 48" width="60" height="48" aria-hidden="true"><path d="M4 44c0-18 6-32 22-40M34 44c0-18 6-32 22-40" fill="none" stroke="currentColor" strokeWidth="5" strokeLinecap="round" /></svg>
+          <blockquote><p>{b.x}</p></blockquote>
+          {b.by && <figcaption>{b.by}</figcaption>}
+        </figure>
+      );
+    case "callout":
+      return (
+        <aside className={`bp-call ${b.tone}`} data-reveal>
+          <HIcon name={toneIcon[b.tone]} size={48} />
+          <div><p className="label">{toneLabel[b.tone]}</p><h3>{b.title}</h3><p><Md s={b.x} /></p></div>
+        </aside>
+      );
+    case "img":
+      return (
+        <figure className={`bp-img ${b.wide ? "bp-wide" : ""}`} data-reveal>
+          <div className="bp-img-in"><Ph label={b.label} /></div>
+          {b.cap && <figcaption>{b.cap}</figcaption>}
+        </figure>
+      );
+    case "stats":
+      return (
+        <div className="bp-stats bp-wide" data-reveal>
+          {b.items.map((s, i) => (
+            <div key={i}>
+              <b>{s.n}</b>
+              <svg viewBox="0 0 120 10" aria-hidden="true"><path d="M2 6c30-5 60-5 116-2" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" /></svg>
+              <span>{s.t}</span>
+            </div>
+          ))}
+        </div>
+      );
+    case "timeline": return <div className="bp-wide" data-reveal><WeekPlan b={b} store={`bp-${slug}-weeks`} /></div>;
+    case "rooms": return <div className="bp-wide" data-reveal><RoomPlanner b={b} /></div>;
+    case "pack":
+      return (
+        <div className="bp-pack bp-wide" data-reveal>
+          <p className="label accent">{b.title}</p>
+          <ul>
+            {b.items.map((it, i) => (
+              <li key={i} className={`k${i}`}>
+                {it.tag && <span className={`bp-tag ${it.tag.toLowerCase()}`}>{it.tag}</span>}
+                <b>{it.t}</b>
+                <span>{it.d}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
+      );
+  }
+}
+
+export function postJsonLd(p: Post) {
+  const url = `https://${site.domain}/blog/${p.slug}/`;
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      { "@type": "BlogPosting", "@id": `${url}#article`, url, headline: p.title, description: p.metaDesc, inLanguage: "en-IN",
+        datePublished: p.date, dateModified: p.updated ?? p.date, articleSection: p.category, keywords: p.tags.join(", "),
+        wordCount: undefined, author: { "@type": "Physician", "@id": `https://${site.domain}/#physician`, name: site.name },
+        publisher: { "@type": "Organization", name: site.name, url: `https://${site.domain}/` },
+        ...(p.reviewed ? { reviewedBy: { "@id": `https://${site.domain}/#physician` }, lastReviewed: p.reviewed } : {}) },
+      { "@type": "FAQPage", mainEntity: p.faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: plainMd(f.a) } })) },
+      { "@type": "BreadcrumbList", itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: `https://${site.domain}/` },
+        { "@type": "ListItem", position: 2, name: "Blog", item: `https://${site.domain}/blog/` },
+        { "@type": "ListItem", position: 3, name: p.title, item: url } ] },
+    ],
+  };
+}
+
+export default function BlogPost({ p }: { p: Post }) {
+  const chapters = p.body.filter((b): b is Extract<BBlock, { t: "h2" }> => b.t === "h2").map((b) => ({ id: b.id, t: b.x }));
+  const ask = wa(`Hello Dr. Sumit Anand, I read "${p.title}" and would like to plan my own surgery.\n\nSent from ${site.domain}`);
+  const cat = categories.find((c) => c.name === p.category);
+  return (
+    <>
+      <Header />
+      <ChapterBar items={[...chapters, { id: "faq", t: "Questions people ask" }]} />
+      <main id="main" className="bp">
+        <header className="bp-hero">
+          <div className="wrap">
+            <nav className="an-crumb" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/blog/">Blog</a><span aria-hidden="true">/</span><span>{p.category}</span></nav>
+            <div className="bp-hero-grid">
+              <div className="bp-hero-txt">
+                <p className="bp-cat">{cat && <HIcon name={cat.icon} size={26} blob={false} />}{p.category}</p>
+                <h1 className="bp-h1">{p.title}</h1>
+                <p className="bp-dek">{p.dek}</p>
+                <div className="bp-by">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img src={img("dr-sumit-anand-avatar-circle.webp")} alt="" width={52} height={52} />
+                  <div>
+                    <b>{p.author}</b>
+                    <span><time dateTime={p.date}>{fmtDate(p.date)}</time> · {postMins(p)} min read</span>
+                  </div>
+                  {p.reviewed
+                    ? <span className="bp-rev ok"><HIcon name="shield" size={22} blob={false} /> Medically reviewed {fmtDate(p.reviewed)}</span>
+                    : <span className="bp-rev wait"><HIcon name="shield" size={22} blob={false} /> Awaiting medical review</span>}
+                </div>
+              </div>
+              <div className="bp-hero-art"><BlogArt name={p.art} /></div>
+            </div>
+          </div>
+          <div className="wrap bp-hero-img" data-reveal><Ph label={p.hero.label} /></div>
+        </header>
+
+        <div className="wrap bp-grid">
+          <article className="bp-body">
+            <section className="bp-sum" aria-labelledby="sum-h" data-reveal>
+              <div className="bp-sum-l">
+                <p id="sum-h" className="label accent">In this article</p>
+                <ul>{p.summary.map((s, i) => <li key={i}><Md s={s} /></li>)}</ul>
+              </div>
+              <nav className="bp-sum-r" aria-label="Chapters">
+                <p className="label">Chapters</p>
+                <ol>{chapters.map((c) => <li key={c.id}><a href={`#${c.id}`}>{c.t}</a></li>)}</ol>
+              </nav>
+            </section>
+
+            {p.body.map((b, i) => <Block key={i} b={b} slug={p.slug} />)}
+
+            <section id="faq" className="an-faq bp-faq" data-reveal>
+              <div className="an-faq-head"><HIcon name="ask" size={52} /><h2 className="bp-h2 sm">Questions people ask</h2></div>
+              {p.faqs.map((f, i) => (
+                <details key={i} className="an-qa" open={i === 0}>
+                  <summary><span>{f.q}</span><i aria-hidden="true" /></summary>
+                  <p><Md s={f.a} /></p>
+                </details>
+              ))}
+            </section>
+
+            <section className="bp-author on-dark" data-reveal aria-label="About the author">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src={img("dr-sumit-anand-white-coat.webp")} alt="Dr. Sumit Anand" width={160} height={160} />
+              <div>
+                <p className="label on-dark">About the author</p>
+                <h2 className="bp-h2 sm">Dr. Sumit Anand</h2>
+                <p>Joint replacement and sports injury surgeon at Apollo Spectra Hospital, Sector 82, Gurugram. MS (Ortho), FACS, with arthroplasty training at AIIMS, New Delhi and fellowships in Germany, Switzerland and the USA. {site.registration}.</p>
+                <div className="an-quick-act">
+                  <a className="an-btn" href={ask} target="_blank" rel="noopener">Plan your surgery on WhatsApp</a>
+                  <a className="an-btn ghost dark" href="/about/">More about Dr. Anand</a>
+                </div>
+              </div>
+            </section>
+
+            <Share title={p.title} path={`/blog/${p.slug}/`} />
+
+            <section className="bp-rel" aria-labelledby="rel-h">
+              <p id="rel-h" className="label"><HIcon name="compass" size={26} blob={false} /> Keep reading</p>
+              <div className="bp-rel-grid">
+                {p.related.map((r) => (
+                  <a key={r.href} href={r.href} className="bp-rel-card">
+                    <small>{r.kind}</small>
+                    <span>{r.t}</span>
+                    <HIcon name="arrow" size={24} blob={false} />
+                  </a>
+                ))}
+              </div>
+            </section>
+
+            <section className="an-refs" aria-labelledby="refs-h">
+              <details>
+                <summary><HIcon name="book" size={28} blob={false} /><span id="refs-h">Sources ({p.refs.length})</span></summary>
+                <ol>{p.refs.map((r, i) => <li key={i}><Md s={r} /></li>)}</ol>
+              </details>
+              <p className="an-disc">This article is general information and does not replace a personal consultation. {p.reviewed ? `Medically reviewed by Dr. Sumit Anand on ${fmtDate(p.reviewed)}.` : "It is awaiting medical review by Dr. Sumit Anand."} {site.registration}.</p>
+            </section>
+          </article>
+        </div>
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(postJsonLd(p)) }} />
+      </main>
+      <Footer />
+      <Reveal />
+    </>
+  );
+}

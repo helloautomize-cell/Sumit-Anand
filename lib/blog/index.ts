@@ -1,0 +1,40 @@
+import type { Post } from "./types";
+import { post as preparing } from "./posts/preparing-for-joint-replacement";
+export type { Post, BBlock } from "./types";
+
+/** All posts, newest first. Add a new post file in lib/blog/posts/ and list it here. */
+export const posts: Post[] = [preparing].sort((a, b) => b.date.localeCompare(a.date));
+export const postBySlug = (slug: string) => posts.find((p) => p.slug === slug);
+
+/** Blog categories shown on the hub, in order, with the line under each. */
+export const categories: { name: string; line: string; icon: string }[] = [
+  { name: "Before surgery", line: "Tests, medicines, exercises and getting the house ready.", icon: "clip" },
+  { name: "Recovery", line: "The first weeks at home, physiotherapy and getting back to normal life.", icon: "recovery" },
+  { name: "Knee", line: "Arthritis, knee pain, partial and total replacement.", icon: "kneeQ" },
+  { name: "Hip", line: "Groin pain, avascular necrosis and hip replacement.", icon: "hipQ" },
+  { name: "Sport", line: "ACL, meniscus and running injuries, and returning to play.", icon: "cricket" },
+  { name: "Living well", line: "Weight, bones, travel and keeping a new joint healthy for years.", icon: "run" },
+];
+
+const plain = (s: string) => s.replace(/\[([^\]]+)\]\([^)]+\)/g, "$1").replace(/\*\*/g, "");
+export function postWords(p: Post): number {
+  const parts: string[] = [p.title, p.dek, ...p.summary, ...p.faqs.flatMap((f) => [f.q, f.a])];
+  for (const b of p.body) {
+    if ("x" in b) parts.push(b.x);
+    if ("items" in b && Array.isArray(b.items)) for (const it of b.items) parts.push(typeof it === "string" ? it : `${it.t} ${"d" in it ? it.d : ""} ${"n" in it ? it.n : ""}`);
+    if (b.t === "table") parts.push(...b.head, ...b.rows.flat());
+    if (b.t === "timeline") for (const w of b.weeks) parts.push(w.w, w.t, ...w.items);
+    if (b.t === "rooms") for (const r of b.rooms) parts.push(r.t, ...r.items);
+  }
+  return parts.map(plain).join(" ").split(/\s+/).filter(Boolean).length;
+}
+export const postMins = (p: Post) => Math.max(4, Math.round(postWords(p) / 230));
+
+/** Planned topics shown as "coming soon" cards on the hub until the posts exist. Delete an entry once its post is live. */
+export const upcoming: { t: string; category: string; d: string }[] = [
+  { t: "The first two weeks at home after knee replacement, day by day", category: "Recovery", d: "Pain, sleep, swelling, exercises and wound care for each of the first fourteen days, with a short list of signs that mean you should call the clinic." },
+  { t: "Knee pain on stairs in your 50s: what is normal and what is not", category: "Knee", d: "Why stairs are often the first thing to hurt, which home exercises help, and when an X-ray or a consultation is the sensible next step." },
+  { t: "Avascular necrosis of the hip: why young adults get it and what helps", category: "Hip", d: "How steroids, alcohol and some illnesses cut the blood supply to the ball of the hip, and why finding it early widens the choices." },
+  { t: "ACL rehab for cricketers and footballers: the nine-month road back", category: "Sport", d: "What happens in each phase of rehab after ACL reconstruction, the tests used before a return to play, and how to lower the chance of a second tear." },
+  { t: "Travelling, flying and airport scanners with a joint replacement", category: "Living well", d: "Long flights, clot prevention, metal detectors, travel insurance and what to carry in your hand luggage after a knee or hip replacement." },
+];

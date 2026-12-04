@@ -47,6 +47,7 @@ export default function Footer() {
             <nav aria-label="Patient information">
               <p className="label">Patients</p>
               <ul>
+                <li><a href="/blog/">Blog: guides for patients</a></li>
                 <li><a href="/answers/">Answers to common questions</a></li>
                 <li><a href="/plan-your-visit/">Plan your visit</a></li>
                 <li><a href="/contact/">Contact</a></li>
