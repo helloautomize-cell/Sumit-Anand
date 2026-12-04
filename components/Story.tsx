@@ -79,16 +79,19 @@ export default function Story() {
           {step === 0 && (
             <div className="c-pane c-listen" key="l">
               <div className="c-qs">
-                {qs.map((q, qi) => (
-                  <div key={q.k} className={`c-q ${qi === 0 || ans[qs[qi - 1].k] ? "show" : ""}`}>
-                    <p className="c-ask"><span className="av" aria-hidden="true">SA</span>{q.q}</p>
-                    <div className="c-opts">
-                      {q.opts.map((o) => (
-                        <button key={o} aria-pressed={ans[q.k] === o} onClick={() => setAns({ ...ans, [q.k]: o })}>{o}</button>
-                      ))}
+                {qs.map((q, qi) => {
+                  const unlocked = qi === 0 || Boolean(ans[qs[qi - 1].k]);
+                  return (
+                    <div key={q.k} className={`c-q ${unlocked ? "show" : ""}`}>
+                      <p className="c-ask"><span className="av" aria-hidden="true">SA</span>{q.q}</p>
+                      <div className="c-opts">
+                        {q.opts.map((o) => (
+                          <button key={o} aria-pressed={ans[q.k] === o} disabled={!unlocked} onClick={() => setAns({ ...ans, [q.k]: o })}>{o}</button>
+                        ))}
+                      </div>
                     </div>
-                  </div>
-                ))}
+                  );
+                })}
               </div>
               <div className="c-note">
                 <p className="label">Doctor&apos;s notes</p>

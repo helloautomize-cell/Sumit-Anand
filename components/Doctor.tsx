@@ -15,6 +15,15 @@ const stops: Stop[] = [
   { x: 857, y: 150, city: "Tashkent, Uzbekistan", year: "Visiting", title: "Visiting orthopaedic OPD", text: "Regular OPDs at Almazmed Line, Tashkent, for knee, hip and sports injury consultations.", photo: "tashkent-opd-xray-consultation.webp", alt: "Explaining an X-ray to a patient in Tashkent", lx: "l" },
 ];
 
+type Pin = { x: number; y: number; label: string; lx?: "l" | "r"; stopIndexes: number[] };
+const pins: Pin[] = [
+  { x: stops[0].x, y: stops[0].y, label: "Mumbai", lx: stops[0].lx, stopIndexes: [0] },
+  { x: stops[1].x, y: stops[1].y, label: "Delhi NCR", lx: "l", stopIndexes: [1, 2, 6] },
+  { x: stops[3].x, y: stops[3].y, label: "New Jersey, USA", lx: stops[3].lx, stopIndexes: [3] },
+  { x: stops[4].x, y: stops[4].y, label: "Germany and Switzerland", lx: "r", stopIndexes: [4, 5] },
+  { x: stops[7].x, y: stops[7].y, label: "Tashkent, Uzbekistan", lx: stops[7].lx, stopIndexes: [7] },
+];
+
 const arc = (a: Stop, b: Stop) => {
   const mx = (a.x + b.x) / 2, my = (a.y + b.y) / 2;
   const d = Math.hypot(b.x - a.x, b.y - a.y);
@@ -126,18 +135,24 @@ export default function Doctor() {
             <span className="region" style={{ left: "44%", top: "36%" }} aria-hidden="true">Europe</span>
             <span className="region" style={{ left: "72%", top: "70%" }} aria-hidden="true">India</span>
             <span className="region" style={{ left: "70%", top: "24%" }} aria-hidden="true">Central Asia</span>
-            {stops.map((st, k) => (
-              <button
-                key={st.city + k}
-                className={`city ${k === a ? "on" : ""} ${k < a ? "past" : ""} lx-${st.lx}`}
-                style={{ left: `${st.x / 10}%`, top: `${st.y / 4}%` }}
-                onClick={() => go(k)}
-                aria-label={`${st.city}, ${st.year}: ${st.title}`}
-              >
-                <span className="pin" />
-                <span className="cl">{st.city}</span>
-              </button>
-            ))}
+            {pins.map((pin) => {
+              const current = pin.stopIndexes.indexOf(a);
+              const nextStop = stops[pin.stopIndexes[(current + 1) % pin.stopIndexes.length]];
+              const multi = pin.stopIndexes.length > 1;
+              return (
+                <button
+                  key={pin.label}
+                  className={`city ${current !== -1 ? "on" : ""} ${pin.stopIndexes.every((k) => k < a) ? "past" : ""} lx-${pin.lx}`}
+                  style={{ left: `${pin.x / 10}%`, top: `${pin.y / 4}%` }}
+                  onClick={() => go(pin.stopIndexes[(current + 1) % pin.stopIndexes.length])}
+                  aria-label={multi ? `${pin.label}: ${pin.stopIndexes.length} stops. Show ${nextStop.city}, ${nextStop.year}: ${nextStop.title}` : `${nextStop.city}, ${nextStop.year}: ${nextStop.title}`}
+                >
+                  <span className="pin" />
+                  {multi && <span className="count" aria-hidden="true">{pin.stopIndexes.length}</span>}
+                  <span className="cl">{current !== -1 ? stops[a].city : pin.label}</span>
+                </button>
+              );
+            })}
           </div>
           <article className="d2-card" key={a}>
             {s.photo ? (

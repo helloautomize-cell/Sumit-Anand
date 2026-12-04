@@ -76,7 +76,7 @@ export default function Journey() {
         <ol className="rj-stops">
           {stages.map((st, k) => (
             <li key={st.day} style={{ left: `${(k / (stages.length - 1)) * 100}%` }}>
-              <button className={k <= i ? "past" : ""} aria-current={k === i} onClick={() => { setPlaying(false); setI(k); }}>
+              <button className={k <= i ? "past" : ""} aria-current={k === i} aria-label={`${st.day}: ${st.title}`} onClick={() => { setPlaying(false); setI(k); }}>
                 <span className="dot" />
                 <span className="lbl">{st.day}</span>
               </button>
