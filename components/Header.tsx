@@ -5,6 +5,7 @@ import { conditions, treatmentGroups, type NavItem } from "@/lib/nav";
 import { askWa, bookWa, img, site } from "@/lib/site";
 
 const plain = [
+  { href: "/answers/", label: "Answers" },
   { href: "/about/", label: "About" },
   { href: "/plan-your-visit/", label: "Plan your visit" },
   { href: "/contact/", label: "Contact" },

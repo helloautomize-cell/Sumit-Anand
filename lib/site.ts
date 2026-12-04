@@ -12,7 +12,7 @@ export const site = {
   whatsapp: "919330393301",
   emailUser: "drsumitanandortho",
   emailDomain: "gmail.com",
-  domain: "drsumitanand.com",
+  domain: "drsumitanandortho.com",
   // 0 = Sunday. Times in minutes from midnight, Asia/Kolkata.
   hours: [
     { day: "Sun", open: 630, close: 720 },

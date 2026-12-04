@@ -1,0 +1,99 @@
+/* Hand-drawn icon set for the answer pages.
+   Each icon is drawn on a 64 x 64 grid with plain strokes. The hand-made feel comes from three layers:
+   a soft marker blob behind, a slightly displaced ink line (SVG turbulence filter) and a faint second pass
+   offset like a pencil retrace. Cobalt (.a) marks the part of the drawing the answer is about. */
+import type { ReactNode } from "react";
+
+const Knee = ({ x = 0, y = 0, s = 1 }: { x?: number; y?: number; s?: number }) => (
+  <g transform={`translate(${x} ${y}) scale(${s})`}>
+    <path d="M24 4v13c0 3-7 6-7 12 0 4 3 6 6 6 4 0 6-3 9-3s5 3 9 3c3 0 6-2 6-6 0-6-7-9-7-12V4" />
+    <path d="M17 41c6-2 24-2 30 0M20 42c3 3 4 7 4 18M44 42c-3 3-4 7-4 18" />
+  </g>
+);
+const Hip = ({ x = 0, y = 0 }: { x?: number; y?: number }) => (
+  <g transform={`translate(${x} ${y})`}>
+    <path d="M10 22c2-12 12-18 22-18s20 6 22 18" />
+    <circle cx="30" cy="25" r="9" />
+    <path d="M37 31l7 8M44 39c1 6 2 13 3 21M36 37c2 7 3 15 3 23" />
+  </g>
+);
+const Rupee = ({ x = 0, y = 0 }: { x?: number; y?: number }) => (
+  <g transform={`translate(${x} ${y})`} className="a">
+    <circle cx="12" cy="12" r="11" />
+    <path d="M7 7h10M7 11h10M10 7c4 0 6 2 6 4s-2 4-6 4h-2l7 6" />
+  </g>
+);
+
+const I: Record<string, ReactNode> = {
+  /* ---------- topics ---------- */
+  choose: <><circle cx="26" cy="24" r="14" /><path d="M36 34l14 14" className="a" /><path d="M26 18a4 4 0 1 1 0 .1M19 32c1-5 4-7 7-7s6 2 7 7" /></>,
+  specialist: <><circle cx="18" cy="16" r="6" /><path d="M8 34c1-7 5-10 10-10s9 3 10 10" /><circle cx="46" cy="16" r="6" className="a" /><path d="M36 34c1-7 5-10 10-10s9 3 10 10" className="a" /><path d="M32 40v8M32 48l-12 10M32 48l12 10" /></>,
+  second: <><path d="M6 10h28v20H18l-7 6v-6H6z" /><path d="M30 26h28v20h-5v6l-7-6H30z" className="a" /><path d="M12 16h14M12 22h9M37 33h14M37 39h9" /></>,
+  kneeQ: <><Knee x={-6} /><path d="M50 14c0-5 10-5 10 1 0 4-5 4-5 9M55 30v.5" className="a" /></>,
+  kneeCost: <><Knee x={-8} /><Rupee x={38} y={30} /></>,
+  noSurgery: <><path d="M10 50c8-2 14-10 18-20s10-18 22-20" /><path d="M12 54h40" /><path d="M40 8c6 0 12 4 12 12-8 0-12-4-12-12z" className="a" /><path d="M14 30h8M10 26v8M22 26v8" /></>,
+  elderly: <><circle cx="24" cy="10" r="5" /><path d="M24 15c-2 6-4 10-4 16l2 12-4 15M22 31l8 6 4 21M20 22l-6 10" /><path d="M42 20c4 0 4 4 4 4v34" className="a" /><path d="M42 20c-3 0-4 2-4 4" className="a" /></>,
+  twoKnees: <><Knee x={-12} s={0.95} /><Knee x={22} s={0.95} /><path d="M28 30h8" className="a" /></>,
+  recovery: <><rect x="8" y="12" width="40" height="38" rx="4" /><path d="M8 22h40M18 8v8M38 8v8" /><path d="M16 32h4M26 32h4M36 32h4M16 41h4M26 41h4" /><path d="M44 46c4 2 8 6 12 12M50 40c3 1 5 3 6 5" className="a" /></>,
+  night: <><Knee x={-8} /><path d="M54 8a10 10 0 1 0 6 16 8 8 0 0 1-6-16z" className="a" /><path d="M46 36h6M49 33v6" className="a" /></>,
+  floor: <><circle cx="32" cy="12" r="6" /><path d="M32 18v16M22 26l10 4 10-4M14 46c6-8 12-10 18-10s12 2 18 10M14 46c6 2 12 2 18 0 6 2 12 2 18 0" /><path d="M6 54h52" className="a" /></>,
+  hipQ: <><Hip x={-6} /><path d="M50 40c0-5 10-5 10 1 0 4-5 4-5 9M55 56v.5" className="a" /></>,
+  postures: <><path d="M6 56h52" /><circle cx="14" cy="12" r="4" /><path d="M14 16v20l-3 20M14 36l3 20" /><circle cx="32" cy="22" r="4" /><path d="M32 26v12h8v18M26 38h14" /><circle cx="50" cy="12" r="4" /><path d="M50 16v18l-6 22M50 34l6 22" /><path d="M14 30h0M32 38h0M50 32h0" className="a" strokeWidth="6" /></>,
+  hipCrack: <><Hip /><path d="M27 18l4 5-3 3 4 4" className="a" /></>,
+  hipCost: <><Hip x={-8} /><Rupee x={38} y={34} /></>,
+  halfKnee: <><Knee /><path d="M18 29c0 4 3 6 7 6h7V20c-6 0-9 4-14 9z" className="a" fill="currentColor" fillOpacity=".18" /><path d="M32 4v56" strokeDasharray="3 4" /></>,
+  oneSide: <><Knee x={-6} /><path d="M12 35h14" className="a" strokeWidth="4" /><path d="M44 46l5 5 10-12" className="a" /></>,
+  hemi: <><path d="M12 20c2-10 10-14 18-14" strokeDasharray="3 4" /><circle cx="30" cy="22" r="10" className="a" /><path d="M36 30l8 8c2 8 3 14 4 22h-6c-1-6-2-12-5-18" /></>,
+  target: <><circle cx="32" cy="32" r="22" /><circle cx="32" cy="32" r="12" /><path d="M32 4v12M32 48v12M4 32h12M48 32h12" /><path d="M26 18l6 14 6 14" className="a" /><circle cx="32" cy="32" r="2.5" className="a" /></>,
+  incision: <><path d="M14 4v56M50 4v56" /><path d="M14 10v44" className="a" strokeWidth="1" strokeDasharray="2 3" /><path d="M10 14h8M10 22h8M10 30h8M10 38h8M10 46h8" /><path d="M50 24v16M46 28h8M46 36h8" className="a" /></>,
+  ligament: <><path d="M10 6c4 6 4 14 10 18M54 58c-4-6-4-14-10-18" /><path d="M20 24c6 4 10 6 14 6s8 4 10 10" className="a" /><path d="M30 26l4 4M34 26l-4 4" /><path d="M10 6h10M44 58h10" /></>,
+  pop: <><Knee x={-2} /><path d="M50 22l8-4M50 30h10M50 38l8 4M14 22l-8-4M14 30H4M14 38l-8 4" className="a" /></>,
+  cricket: <><path d="M14 54L40 12l6 4-26 42z" /><path d="M40 12l4-6 6 4-4 6" /><circle cx="48" cy="46" r="7" className="a" /><path d="M43 41c3 3 7 8 10 10" className="a" /></>,
+  lock: <><path d="M10 40c0-14 10-24 22-24s22 10 22 24c-6 0-10-4-10-10 0-6-6-10-12-10s-12 4-12 10c0 6-4 10-10 10z" /><rect x="22" y="38" width="20" height="18" rx="3" className="a" /><path d="M26 38v-5a6 6 0 0 1 12 0v5M32 45v4" className="a" /></>,
+  crossroads: <><path d="M32 60V22" /><path d="M32 22h20l6 6-6 6H32" className="a" /><path d="M32 14H12l-6 6 6 6h20" /><path d="M10 14c0-6 4-10 10-10" strokeDasharray="2 4" /></>,
+  aclCost: <><path d="M8 6c4 6 4 14 10 18s10 6 14 6" /><path d="M18 24c6 4 10 6 14 6" className="a" /><Rupee x={36} y={34} /></>,
+  scope: <><circle cx="40" cy="38" r="16" /><path d="M4 8l26 22" strokeWidth="3.4" /><circle cx="40" cy="38" r="6" className="a" /><path d="M30 30l4 3" className="a" /></>,
+  keyhole: <><circle cx="32" cy="24" r="12" className="a" /><path d="M26 34l-4 22h20l-4-22" className="a" /><path d="M6 6h52v52H6z" strokeDasharray="4 5" /></>,
+  swell: <><Knee x={-8} /><path d="M10 26c-4 4-4 12 2 14M46 26c4 4 4 12-2 14" className="a" /><circle cx="52" cy="52" r="8" /><path d="M46 48l12 8M48 58l6-12" /></>,
+  run: <><path d="M6 46c8 0 14-4 22-12l8 8c4 4 10 6 20 6v8H10c-3 0-4-2-4-4z" /><path d="M28 34l-4-4M32 38l-3-4" /><path d="M38 12h18M42 8v8M52 8v8" className="a" /></>,
+
+  /* ---------- sections ---------- */
+  spark: <><path d="M36 4L14 36h16l-4 24 24-34H34z" className="a" /></>,
+  pins: <><path d="M10 14l4 4 8-8M10 32l4 4 8-8M10 50l4 4 8-8" className="a" /><path d="M30 14h24M30 32h24M30 50h18" /></>,
+  clip: <><rect x="12" y="10" width="40" height="48" rx="4" /><path d="M24 6h16v8H24z" className="a" /><path d="M20 26h24M20 34h24M20 42h14" /></>,
+  bell: <><path d="M16 44V28a16 16 0 0 1 32 0v16l4 6H12z" /><path d="M26 54a6 6 0 0 0 12 0" /><path d="M32 6v4M8 20l4 2M56 20l-4 2" className="a" /></>,
+  nib: <><path d="M32 6l14 22-14 30-14-30z" /><circle cx="32" cy="30" r="4" className="a" /><path d="M32 34v24" /><path d="M8 58c8-4 16 2 24 0" className="a" /></>,
+  ask: <><path d="M8 10h48v32H30l-12 12V42H8z" /><path d="M26 20c0-5 12-5 12 1 0 4-6 4-6 9M32 36v.5" className="a" /></>,
+  book: <><path d="M8 12c8-4 16-4 24 2v42c-8-6-16-6-24-2zM56 12c-8-4-16-4-24 2v42c8-6 16-6 24-2z" /><path d="M14 24c4-1 8-1 12 1M14 32c4-1 8-1 12 1" className="a" /></>,
+  compass: <><circle cx="32" cy="32" r="24" /><path d="M24 40l6-16 10-0-6 16z" className="a" /><path d="M32 4v6M32 54v6" /></>,
+  chat: <><path d="M32 8C18 8 8 17 8 29c0 5 2 9 5 13l-3 12 12-4c3 1 6 2 10 2 14 0 24-9 24-21S46 8 32 8z" /><path d="M24 24c0 6 6 12 12 12l4-4-4-3-3 2c-2-1-4-3-5-5l2-3-3-4z" className="a" /></>,
+  shield: <><path d="M32 6l20 8v16c0 14-9 24-20 28C21 54 12 44 12 30V14z" /><path d="M23 31l6 6 12-13" className="a" /></>,
+  cal: <><rect x="8" y="12" width="48" height="44" rx="5" /><path d="M8 24h48M20 6v10M44 6v10" /><path d="M26 40l5 5 9-10" className="a" /></>,
+  arrow: <><path d="M8 32h46M40 18l14 14-14 14" className="a" /></>,
+};
+
+const BLOBS = [
+  "M14 20c6-12 24-16 36-8s12 26 2 34-30 10-38 0-6-16 0-26z",
+  "M10 30c-2-14 14-22 28-20s20 14 16 26-20 16-30 12S12 40 10 30z",
+  "M18 12c12-6 30 0 34 12s-2 26-16 30-28-4-30-16 0-22 12-26z",
+  "M12 26c2-12 16-18 28-14s18 18 12 30-24 12-32 6-10-12-8-22z",
+];
+const hash = (s: string) => [...s].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7);
+
+export default function HIcon({ name, size = 56, blob = true, title }: { name: string; size?: number; blob?: boolean; title?: string }) {
+  const art = I[name] ?? I.ask;
+  const h = hash(name);
+  return (
+    <svg className="hi" viewBox="0 0 64 64" width={size} height={size} role={title ? "img" : undefined} aria-hidden={title ? undefined : true} aria-label={title}>
+      <defs>
+        <filter id={`hi-r${h % 3}`} x="-10%" y="-10%" width="120%" height="120%">
+          <feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="2" seed={h % 3 + 2} />
+          <feDisplacementMap in="SourceGraphic" scale="1.7" />
+        </filter>
+      </defs>
+      {blob && <path className="hi-blob" d={BLOBS[h % BLOBS.length]} transform={`rotate(${(h % 40) - 20} 32 32) translate(${(h % 5) - 2} ${(h % 4) - 1})`} />}
+      <g className="hi-ink" filter={`url(#hi-r${h % 3})`}>{art}</g>
+      <g className="hi-ink hi-ghost" transform="translate(.7 -.5)">{art}</g>
+    </svg>
+  );
+}
