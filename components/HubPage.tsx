@@ -6,27 +6,32 @@ import StatusChip from "@/components/StatusChip";
 import { HeroArt } from "@/components/HubArt";
 import { Compare, Ladder, TreatFinder } from "@/components/HubParts";
 import { hubLinks, type Hub } from "@/lib/hubs";
+import { breadcrumbNode, faqNode, graph, jsonLd as serializeLd, webpageNode } from "@/lib/schema";
 import { askWa, bookWa, img, site } from "@/lib/site";
 
 const acc = (s: string) => s.split("*").map((p, i) => (i % 2 ? <em key={i}>{p}</em> : p));
 const Arrow = () => <span aria-hidden="true">→</span>;
 
 export default function HubPage({ hub }: { hub: Hub }) {
-  const url = `https://${site.domain}${hub.path}`;
-  const jsonLd = {
-    "@context": "https://schema.org",
-    "@graph": [
-      { "@type": "MedicalWebPage", name: hub.crumb, url, lastReviewed: "2026-12-03", reviewedBy: { "@type": "Physician", name: site.name } },
-      { "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "Home", item: `https://${site.domain}/` }, { "@type": "ListItem", position: 2, name: hub.crumb, item: url }] },
-      { "@type": "FAQPage", mainEntity: hub.faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) },
-    ],
-  };
+  const breadcrumbId = `https://${site.domain}${hub.path}#breadcrumb`;
+  const jsonLd = graph([
+    webpageNode({
+      path: hub.path,
+      name: hub.metaTitle,
+      description: hub.metaDesc,
+      type: ["CollectionPage", "MedicalWebPage"],
+      lastReviewed: "2026-12-03",
+      breadcrumbId,
+    }),
+    breadcrumbNode([{ name: "Home", path: "/" }, { name: hub.crumb, path: hub.path }], breadcrumbId),
+    faqNode(hub.faqs, `https://${site.domain}${hub.path}#faq`),
+  ]);
   return (
     <>
       <a className="skip" href="#main">Skip to content</a>
       <Header />
       <main id="main" className={`hub hub-${hub.id}`}>
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: serializeLd(jsonLd) }} />
 
         {/* HERO */}
         <section className="hh">

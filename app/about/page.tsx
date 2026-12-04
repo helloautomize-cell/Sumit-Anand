@@ -8,11 +8,15 @@ import Icon from "@/components/Icon";
 import AboutStory, { accent } from "@/components/AboutStory";
 import { Pubs, Stats, Treats } from "@/components/AboutBits";
 import { aboutFaqs, keyFacts, roles, ways } from "@/lib/about";
+import { physicianRef } from "@/lib/schema";
+import { socialMeta } from "@/lib/seo";
 import { askWa, bookWa, img, site } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "About Dr. Sumit Anand | Knee and Hip Replacement Surgeon, Gurugram",
   description: "Dr. Sumit Anand, MS (Ortho), FACS: AIIMS-trained knee and hip replacement surgeon with fellowships in the USA, Germany and Switzerland. Apollo Spectra, Sector 82, Gurugram.",
+  alternates: { canonical: `https://${site.domain}/about/` },
+  ...socialMeta("About Dr. Sumit Anand | Knee and Hip Replacement Surgeon, Gurugram", "Dr. Sumit Anand, MS (Ortho), FACS: AIIMS-trained knee and hip replacement surgeon with fellowships in the USA, Germany and Switzerland. Apollo Spectra, Sector 82, Gurugram.", "/about/"),
 };
 
 const photos: Slide[] = [
@@ -30,18 +34,7 @@ const Arrow = () => <span aria-hidden="true">→</span>;
 const jsonLd = {
   "@context": "https://schema.org",
   "@graph": [
-    {
-      "@type": "Physician",
-      name: site.name,
-      url: `https://${site.domain}/about/`,
-      image: `https://${site.domain}/images/dr-sumit-anand.webp`,
-      medicalSpecialty: "Orthopedic",
-      description: "Knee and hip replacement, revision joint replacement and sports injury surgeon in Gurugram.",
-      telephone: site.phoneTel,
-      address: { "@type": "PostalAddress", streetAddress: site.address.line1, addressLocality: "Gurugram", addressRegion: "Haryana", postalCode: "122004", addressCountry: "IN" },
-      alumniOf: ["Grant Medical College, Mumbai", "Lady Hardinge Medical College, University of Delhi", "All India Institute of Medical Sciences, New Delhi"],
-      hasCredential: ["MBBS", "MS (Orthopaedics)", "FACS", site.registration],
-    },
+    physicianRef(),
     {
       "@type": "BreadcrumbList",
       itemListElement: [

@@ -6,8 +6,9 @@ import HIcon from "@/components/AnswerIcons";
 import BlogArt from "@/components/BlogArt";
 import { Md, plainMd } from "@/components/BlogMd";
 import { ChapterBar, RoomPlanner, Share, WeekPlan } from "@/components/BlogParts";
-import { categories, postMins, type BBlock, type Post } from "@/lib/blog";
+import { categories, postMins, postWords, type BBlock, type Post } from "@/lib/blog";
 import { fmtDate } from "@/lib/answers";
+import { jsonLd, organizationRef, physicianRef } from "@/lib/schema";
 import { img, site, wa } from "@/lib/site";
 
 const toneIcon = { why: "spark", ask: "ask", warn: "bell" } as const;
@@ -93,9 +94,9 @@ export function postJsonLd(p: Post) {
     "@graph": [
       { "@type": "BlogPosting", "@id": `${url}#article`, url, headline: p.title, description: p.metaDesc, inLanguage: "en-IN",
         datePublished: p.date, dateModified: p.updated ?? p.date, articleSection: p.category, keywords: p.tags.join(", "),
-        wordCount: undefined, author: { "@type": "Physician", "@id": `https://${site.domain}/#physician`, name: site.name },
-        publisher: { "@type": "Organization", name: site.name, url: `https://${site.domain}/` },
-        ...(p.reviewed ? { reviewedBy: { "@id": `https://${site.domain}/#physician` }, lastReviewed: p.reviewed } : {}) },
+        wordCount: postWords(p), author: physicianRef(),
+        publisher: organizationRef(),
+        ...(p.reviewed ? { reviewedBy: physicianRef(), lastReviewed: p.reviewed } : {}) },
       { "@type": "FAQPage", mainEntity: p.faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: plainMd(f.a) } })) },
       { "@type": "BreadcrumbList", itemListElement: [
         { "@type": "ListItem", position: 1, name: "Home", item: `https://${site.domain}/` },
@@ -203,7 +204,7 @@ export default function BlogPost({ p }: { p: Post }) {
             </section>
           </article>
         </div>
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(postJsonLd(p)) }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd(postJsonLd(p)) }} />
       </main>
       <Footer />
       <Reveal />

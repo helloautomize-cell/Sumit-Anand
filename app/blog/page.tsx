@@ -9,12 +9,14 @@ import { Md } from "@/components/BlogMd";
 import { categories, postMins, posts, upcoming } from "@/lib/blog";
 import { glossary, stages } from "@/lib/blog/hub";
 import { answers, answerIcon, fmtDate } from "@/lib/answers";
+import { socialMeta } from "@/lib/seo";
 import { site, wa } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Blog: knee, hip and sports injury guides | Dr. Sumit Anand",
   description: "Longer guides from Dr. Sumit Anand, joint replacement and sports injury surgeon in Gurugram: preparing for surgery, recovery at home, knee and hip arthritis, sport and living well with a new joint.",
   alternates: { canonical: `https://${site.domain}/blog/` },
+  ...socialMeta('Blog: knee, hip and sports injury guides | Dr. Sumit Anand', 'Longer guides from Dr. Sumit Anand, joint replacement and sports injury surgeon in Gurugram: preparing for surgery, recovery at home, knee and hip arthritis, sport and living well with a new joint.', "/blog/"),
 };
 
 export default function BlogHub() {

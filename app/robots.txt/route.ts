@@ -6,11 +6,13 @@ export const dynamic = "force-static";
 const BOTS = [
   "Googlebot",
   "Googlebot-Image",
+  "Googlebot-Video",
   "Google-Extended",
   "Bingbot",
   "Applebot",
   "Applebot-Extended",
   "DuckDuckBot",
+  "DuckAssistBot",
   "YandexBot",
   "GPTBot",
   "OAI-SearchBot",
@@ -22,6 +24,7 @@ const BOTS = [
   "PerplexityBot",
   "Perplexity-User",
   "Meta-ExternalAgent",
+  "Meta-ExternalFetcher",
   "Amazonbot",
   "CCBot",
   "cohere-ai",
@@ -29,6 +32,10 @@ const BOTS = [
   "YouBot",
   "DiffBot",
   "Bytespider",
+  "Twitterbot",
+  "LinkedInBot",
+  "WhatsApp",
+  "facebookexternalhit",
 ];
 
 export function GET() {

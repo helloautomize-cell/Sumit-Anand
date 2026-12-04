@@ -1,4 +1,6 @@
 import { aboutFaqs, chapters as aboutChapters, pubs, roles } from "./about";
+import { answers } from "./answers";
+import { posts, type BBlock, type Post } from "./blog";
 import { chapters, faqs as homeFaqs, reads, services } from "./content";
 import { cxPages } from "./cx";
 import { hubs } from "./hubs";
@@ -71,6 +73,68 @@ function bulletLinks(items: { title: string; href: string; summary: string }[]) 
 
 const tkrSummary = "Total knee replacement explained: when it is time, the parts of a new knee, muscle-sparing surgery, preparation, recovery, risks and answers to common questions.";
 
+
+function answerText(a: (typeof answers)[number]) {
+  const blockText = (b: unknown): string[] => {
+    if (!b || typeof b !== "object") return [];
+    const x = b as Record<string, unknown>;
+    if (typeof x.x === "string") return [cleanText(x.x)];
+    if (Array.isArray(x.items)) return x.items.map((i) => `- ${cleanText(String(i))}`);
+    if (Array.isArray(x.head) && Array.isArray(x.rows)) return [
+      (x.head as string[]).map(cleanText).join(" | "),
+      ...(x.rows as string[][]).map((r) => r.map(cleanText).join(" | ")),
+    ];
+    return [];
+  };
+  return [
+    a.quick,
+    "Key points:",
+    ...a.keyPoints.map((x) => `- ${x}`),
+    ...a.sections.flatMap((sec) => [`\n## ${sec.h}`, ...sec.blocks.flatMap(blockText)]),
+    "\nFrom the clinic:",
+    ...a.caseStudy,
+    "\nWhen to see a doctor:",
+    ...a.seeDoctor.map((x) => `- ${x}`),
+    "\nDoctor's note:",
+    ...a.doctorNote,
+    "\nQuestions patients ask:",
+    ...a.faqs.flatMap((f) => [`Q: ${f.q}`, `A: ${cleanText(f.a)}`]),
+    "\nSources:",
+    ...a.refs.map((x) => `- ${cleanText(x)}`),
+  ].map((x) => cleanText(x)).filter(Boolean).join("\n");
+}
+
+function blogBlockText(b: BBlock): string[] {
+  switch (b.t) {
+    case "p": return [cleanText(b.x)];
+    case "h2": return [`\n## ${b.x}`];
+    case "h3": return [`\n### ${b.x}`];
+    case "ul": return b.items.map((x) => `- ${cleanText(x)}`);
+    case "ol": return b.items.map((x, i) => `${i + 1}. ${cleanText(x)}`);
+    case "table": return [b.head.map(cleanText).join(" | "), ...b.rows.map((r) => r.map(cleanText).join(" | ")), ...(b.cap ? [cleanText(b.cap)] : [])];
+    case "quote": return [`Quote: ${cleanText(b.x)}${b.by ? ` - ${cleanText(b.by)}` : ""}`];
+    case "callout": return [`${b.title}: ${cleanText(b.x)}`];
+    case "img": return [cleanText(b.cap ?? b.label)];
+    case "stats": return b.items.map((x) => `${x.n}: ${cleanText(x.t)}`);
+    case "timeline": return [b.title, ...b.weeks.flatMap((w) => [`${w.w}: ${w.t}`, ...w.items.map((x) => `- ${cleanText(x)}`)])];
+    case "rooms": return [b.title, ...b.rooms.flatMap((r) => [`${r.t}:`, ...r.items.map((x) => `- ${cleanText(x)}`)])];
+    case "pack": return [b.title, ...b.items.map((x) => `- ${x.t}: ${cleanText(x.d)}`)];
+  }
+}
+
+function blogText(p: Post) {
+  return [
+    p.dek,
+    "In this article:",
+    ...p.summary.map((x) => `- ${cleanText(x)}`),
+    ...p.body.flatMap(blogBlockText),
+    "\nQuestions people ask:",
+    ...p.faqs.flatMap((f) => [`Q: ${f.q}`, `A: ${cleanText(f.a)}`]),
+    "\nSources:",
+    ...p.refs.map((x) => `- ${cleanText(x)}`),
+  ].map((x) => cleanText(x)).filter(Boolean).join("\n");
+}
+
 export function llmsTxt() {
   const treatments = [
     { title: "Total knee replacement", href: "/treatments/total-knee-replacement/", summary: tkrSummary },
@@ -126,6 +190,17 @@ ${bulletLinks(conditionItems)}
 ## Treatment hubs
 
 ${bulletLinks(hubItems)}
+
+## Short answers to patient questions
+
+${answers.map((a) => `- [${a.h1}](${abs(`/answers/${a.slug}/`)}), ${cleanText(a.quick)}`).join("\n")}
+
+## Long-form blog guides
+
+${posts.filter((p) => p.reviewed).map((p) => `- [${p.title}](${abs(`/blog/${p.slug}/`)}), ${cleanText(p.dek)}`).join("\n")}
+
+- [Answers index](${abs("/answers/")}), all short answers grouped by topic
+- [Blog index](${abs("/blog/")}), longer practical guides for patients and families
 
 ## About, visit and contact
 
@@ -190,6 +265,16 @@ export function llmsFullTxt() {
 
   for (const c of cxPages) {
     blocks.push(fullBlock("CONDITION", c.title, `/conditions/${c.slug}/`, c.reviewed, [c.hero.lede, structuredText(c)].join("\n\n")));
+  }
+
+  blocks.push(fullBlock("ANSWERS INDEX", "Answers to common questions", "/answers/", answers.map((a) => a.date).sort().at(-1) ?? "2026-12-04", `Thirty short, doctor-reviewed answers grouped by topic. Each answer gives the direct answer first, key points, clinic examples, warning signs, questions patients ask and sources. Index: ${abs("/answers/")}`));
+
+  for (const a of answers) {
+    blocks.push(fullBlock("ANSWER", a.h1, `/answers/${a.slug}/`, a.date, answerText(a)));
+  }
+
+  for (const p of posts.filter((post) => post.reviewed)) {
+    blocks.push(fullBlock("BLOG GUIDE", p.title, `/blog/${p.slug}/`, p.updated ?? p.reviewed ?? p.date, blogText(p)));
   }
 
   for (const p of legalPages) {

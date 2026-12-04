@@ -5,12 +5,14 @@ import Reveal from "@/components/Reveal";
 import HIcon from "@/components/AnswerIcons";
 import { AnFilter } from "@/components/AnswerParts";
 import { answers, answerIcon, clusters, fmtDate, readMins } from "@/lib/answers";
+import { socialMeta } from "@/lib/seo";
 import { site, wa } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Answers: knee, hip and sports injury questions | Dr. Sumit Anand",
   description: "Thirty plain answers from Dr. Sumit Anand, joint replacement and sports injury surgeon in Gurugram, on knee and hip replacement, ACL and meniscus injuries, costs and recovery.",
   alternates: { canonical: `https://${site.domain}/answers/` },
+  ...socialMeta('Answers: knee, hip and sports injury questions | Dr. Sumit Anand', 'Thirty plain answers from Dr. Sumit Anand, joint replacement and sports injury surgeon in Gurugram, on knee and hip replacement, ACL and meniscus injuries, costs and recovery.', "/answers/"),
 };
 
 const plain = (s: string) => s.replace(/\[([^\]]+)\]\([^)]+\)/g, "$1").replace(/\*\*/g, "");

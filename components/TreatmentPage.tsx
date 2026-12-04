@@ -7,6 +7,8 @@ import StatusChip from "@/components/StatusChip";
 import { acc } from "@/components/Acc";
 import { Count, Explore, FaqFilter, FitCards, Motion, OpTrack, Switch } from "@/components/Tx";
 import type { Block, Pic, Tx } from "@/lib/tx/types";
+import { breadcrumbNode, clinicRef, faqNode, graph, jsonLd, webpageNode } from "@/lib/schema";
+import { abs } from "@/lib/seo";
 import { askWa, bookWa, img, site } from "@/lib/site";
 
 const Arrow = () => <span aria-hidden="true">→</span>;
@@ -249,20 +251,36 @@ const blocks: Record<Block, (d: Tx) => React.ReactNode> = {
 };
 
 export function txJsonLd(d: Tx) {
-  const url = `https://${site.domain}/treatments/${d.slug}/`;
-  return {
-    "@context": "https://schema.org",
-    "@graph": [
-      { "@type": "MedicalWebPage", name: d.title, url, lastReviewed: d.reviewed, reviewedBy: { "@type": "Physician", name: site.name },
-        about: { "@type": "MedicalProcedure", name: d.title, alternateName: d.alt, bodyLocation: d.body, procedureType: d.proc ?? "Surgical" } },
-      { "@type": "BreadcrumbList", itemListElement: [
-        { "@type": "ListItem", position: 1, name: "Home", item: `https://${site.domain}/` },
-        { "@type": "ListItem", position: 2, name: d.parent.t, item: `https://${site.domain}${d.parent.href}` },
-        { "@type": "ListItem", position: 3, name: d.title, item: url },
-      ] },
-      { "@type": "FAQPage", mainEntity: d.faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) },
-    ],
-  };
+  const path = `/treatments/${d.slug}/`;
+  const url = abs(path);
+  const procedureId = `${url}#procedure`;
+  return graph([
+    webpageNode({
+      path,
+      name: d.metaTitle,
+      description: d.metaDesc,
+      type: "MedicalWebPage",
+      lastReviewed: d.reviewed,
+      about: { "@id": procedureId },
+      breadcrumbId: `${url}#breadcrumb`,
+    }),
+    {
+      "@type": "MedicalProcedure",
+      "@id": procedureId,
+      name: d.title,
+      alternateName: d.alt,
+      url,
+      bodyLocation: { "@type": "AnatomicalStructure", name: d.body },
+      procedureType: d.proc ?? "Surgical",
+      provider: clinicRef(),
+    },
+    breadcrumbNode([
+      { name: "Home", path: "/" },
+      { name: d.parent.t, path: d.parent.href },
+      { name: d.title, path },
+    ], `${url}#breadcrumb`),
+    faqNode(d.faqs, `${url}#faq`),
+  ]);
 }
 
 type TailData = { reviewed: string; faqs: { q: string; a: string }[]; related: { href: string; t: string; d: string; icon: string }[]; cta: { head: string; lede: string; topic: string } };
@@ -333,7 +351,7 @@ export default function TreatmentPage({ d }: { d: Tx }) {
       <a className="skip" href="#main">Skip to content</a>
       <Header />
       <main id="main" className={`pk pk-${d.slug}`}>
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(txJsonLd(d)) }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd(txJsonLd(d)) }} />
         <Hero d={d} />
         {d.order.map((b) => blocks[b](d))}
 

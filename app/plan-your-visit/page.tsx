@@ -7,12 +7,15 @@ import LazyMap from "@/components/LazyMap";
 import { Motion, OpTrack } from "@/components/Tx";
 import { Todo } from "@/components/Cx";
 import { PageTail, Shot } from "@/components/TreatmentPage";
+import { breadcrumbNode, clinicRef, faqNode, graph, jsonLd, webpageNode } from "@/lib/schema";
+import { socialMeta } from "@/lib/seo";
 import { bookWa, site } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Plan Your Visit | Dr. Sumit Anand, Apollo Spectra Hospital, Sector 82, Gurugram",
   description: "Everything for your first visit to Dr. Sumit Anand: how to book, what to bring, what happens on the day, getting to Apollo Spectra Sector 82, insurance, costs and planning surgery.",
   alternates: { canonical: `https://${site.domain}/plan-your-visit/` },
+  ...socialMeta("Plan Your Visit | Dr. Sumit Anand, Apollo Spectra Hospital, Sector 82, Gurugram", "Everything for your first visit to Dr. Sumit Anand: how to book, what to bring, what happens on the day, getting to Apollo Spectra Sector 82, insurance, costs and planning surgery.", "/plan-your-visit/"),
 };
 
 const before = [
@@ -80,6 +83,24 @@ const faqs = [
   { q: "Should I stop my medicines before the visit?", a: "No. Keep taking your usual medicines, including blood thinners, unless a doctor has told you otherwise. Bring the full list so Dr. Anand can review them." },
   { q: "Where can family stay if we travel from another city?", a: "There are hotels and serviced apartments in the area around Sector 82 and along the highway. The clinic team can suggest options if you ask." },
 ];
+
+function planJsonLd() {
+  const path = "/plan-your-visit/";
+  const breadcrumbId = `https://${site.domain}${path}#breadcrumb`;
+  return graph([
+    webpageNode({
+      path,
+      name: "Plan Your Visit | Dr. Sumit Anand, Apollo Spectra Hospital, Sector 82, Gurugram",
+      description: "How to book, what to bring, what happens on the day, directions, insurance, costs and surgery planning for a visit to Dr. Sumit Anand.",
+      type: "MedicalWebPage",
+      lastReviewed: "2026-12-03",
+      about: clinicRef(),
+      breadcrumbId,
+    }),
+    breadcrumbNode([{ name: "Home", path: "/" }, { name: "Plan your visit", path }], breadcrumbId),
+    faqNode(faqs, `https://${site.domain}${path}#faq`),
+  ]);
+}
 
 export default function Page() {
   return (

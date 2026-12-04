@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import LegalPage from "@/components/LegalPage";
 import { legalBySlug, legalPages } from "@/lib/legal";
+import { socialMeta } from "@/lib/seo";
 import { site } from "@/lib/site";
 
 export const dynamicParams = false;
@@ -14,6 +15,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     title: d.metaTitle,
     description: d.metaDesc,
     alternates: { canonical: `https://${site.domain}/${d.slug}/` },
+    ...socialMeta(d.metaTitle, d.metaDesc, `/${d.slug}/`),
   };
 }
 

@@ -7,6 +7,8 @@ import { Count, Motion } from "@/components/Tx";
 import { HeroArt, StoryScroll, Todo } from "@/components/Cx";
 import { PageTail, Shot } from "@/components/TreatmentPage";
 import type { Cx, CxBlock } from "@/lib/cx/types";
+import { breadcrumbNode, faqNode, graph, jsonLd, webpageNode } from "@/lib/schema";
+import { abs } from "@/lib/seo";
 import { askWa, bookWa, img, site } from "@/lib/site";
 
 const Head = ({ label, head, lede, dark }: { label?: string; head: string; lede?: string; dark?: boolean }) => (
@@ -213,19 +215,40 @@ const blocks: Record<CxBlock, (d: Cx) => React.ReactNode> = {
 };
 
 export function cxJsonLd(d: Cx) {
-  const url = `https://${site.domain}/conditions/${d.slug}/`;
-  return {
-    "@context": "https://schema.org",
-    "@graph": [
-      { "@type": "MedicalWebPage", name: d.title, url, lastReviewed: d.reviewed, reviewedBy: { "@type": "Physician", name: site.name },
-        about: { "@type": "MedicalCondition", name: d.title, alternateName: d.alt,
-          signOrSymptom: d.feels.items.map((f) => ({ "@type": "MedicalSignOrSymptom", name: f.t })),
-          riskFactor: [...d.why.can, ...d.why.cannot].map((r) => ({ "@type": "MedicalRiskFactor", name: r })),
-          possibleTreatment: d.ladder.steps.map((s) => ({ "@type": "MedicalTherapy", name: s.t.replace(/\*/g, "") })) } },
-      { "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "Home", item: `https://${site.domain}/` }, { "@type": "ListItem", position: 2, name: d.parent.t, item: `https://${site.domain}${d.parent.href}` }, { "@type": "ListItem", position: 3, name: d.title, item: url }] },
-      { "@type": "FAQPage", mainEntity: d.faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) },
-    ],
-  };
+  const path = `/conditions/${d.slug}/`;
+  const url = abs(path);
+  const conditionId = `${url}#condition`;
+  return graph([
+    webpageNode({
+      path,
+      name: d.metaTitle,
+      description: d.metaDesc,
+      type: "MedicalWebPage",
+      lastReviewed: d.reviewed,
+      about: { "@id": conditionId },
+      breadcrumbId: `${url}#breadcrumb`,
+    }),
+    {
+      "@type": "MedicalCondition",
+      "@id": conditionId,
+      name: d.title,
+      alternateName: d.alt,
+      url,
+      signOrSymptom: d.feels.items.map((f) => ({ "@type": "MedicalSignOrSymptom", name: f.t })),
+      riskFactor: [...d.why.can, ...d.why.cannot].map((r) => ({ "@type": "MedicalRiskFactor", name: r })),
+      possibleTreatment: d.ladder.steps.map((x) => ({
+        "@type": "MedicalTherapy",
+        name: x.t.replace(/\*/g, ""),
+        url: x.href ? abs(x.href) : undefined,
+      })),
+    },
+    breadcrumbNode([
+      { name: "Home", path: "/" },
+      { name: d.parent.t, path: d.parent.href },
+      { name: d.title, path },
+    ], `${url}#breadcrumb`),
+    faqNode(d.faqs, `${url}#faq`),
+  ]);
 }
 
 export default function ConditionPage({ d }: { d: Cx }) {
@@ -234,7 +257,7 @@ export default function ConditionPage({ d }: { d: Cx }) {
       <a className="skip" href="#main">Skip to content</a>
       <Header />
       <main id="main" className={`cx cx-${d.slug}`}>
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(cxJsonLd(d)) }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd(cxJsonLd(d)) }} />
         <Hero d={d} />
         {d.order.map((b) => blocks[b](d))}
         <section className="sec cx-doc">

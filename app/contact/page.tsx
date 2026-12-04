@@ -10,12 +10,15 @@ import { MsgBuilder } from "@/components/Core";
 import { Motion } from "@/components/Tx";
 import { PageTail, Shot } from "@/components/TreatmentPage";
 import { acc } from "@/components/Acc";
+import { socialMeta } from "@/lib/seo";
 import { askWa, bookWa, site } from "@/lib/site";
+import { breadcrumbNode, clinicRef, faqNode, graph, jsonLd, physicianRef, webpageNode } from "@/lib/schema";
 
 export const metadata: Metadata = {
   title: "Contact Dr. Sumit Anand | Orthopaedic Surgeon, Apollo Spectra, Sector 82, Gurugram",
   description: "Book a consultation with Dr. Sumit Anand on WhatsApp or by phone. Clinic hours, address at Apollo Spectra Hospital, Sector 82, Gurugram, second opinions and help for patients travelling from other cities.",
   alternates: { canonical: `https://${site.domain}/contact/` },
+  ...socialMeta('Contact Dr. Sumit Anand | Orthopaedic Surgeon, Apollo Spectra, Sector 82, Gurugram', 'Book a consultation with Dr. Sumit Anand on WhatsApp or by phone. Clinic hours, address at Apollo Spectra Hospital, Sector 82, Gurugram, second opinions and help for patients travelling from other cities.', "/contact/"),
 };
 
 const email = `${site.emailUser}@${site.emailDomain}`;
@@ -56,17 +59,31 @@ const faqs = [
   { q: "Is Dr. Anand available for online consultations?", a: "Please ask the clinic team on WhatsApp. A first look at your reports can often guide whether an in-person visit is needed." },
 ];
 
+function contactJsonLd() {
+  const path = "/contact/";
+  const breadcrumbId = `https://${site.domain}${path}#breadcrumb`;
+  return graph([
+    webpageNode({
+      path,
+      name: "Contact Dr. Sumit Anand",
+      description: "WhatsApp and phone booking, clinic hours, address, directions and visit planning for Dr. Sumit Anand at Apollo Spectra Hospital, Gurugram.",
+      type: "ContactPage",
+      dateModified: "2026-12-03",
+      about: [physicianRef(), clinicRef()],
+      breadcrumbId,
+    }),
+    breadcrumbNode([{ name: "Home", path: "/" }, { name: "Contact", path }], breadcrumbId),
+    faqNode(faqs, `https://${site.domain}${path}#faq`),
+  ]);
+}
+
 export default function Page() {
   return (
     <>
       <a className="skip" href="#main">Skip to content</a>
       <Header />
       <main id="main" className="cv ct">
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
-          "@context": "https://schema.org", "@type": "ContactPage", name: "Contact Dr. Sumit Anand", url: `https://${site.domain}/contact/`,
-          about: { "@type": "Physician", name: site.name, telephone: site.phoneTel, medicalSpecialty: "Orthopedic",
-            address: { "@type": "PostalAddress", streetAddress: site.address.line1, addressLocality: "Gurugram", addressRegion: "Haryana", postalCode: "122004", addressCountry: "IN" } },
-        }) }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd(contactJsonLd()) }} />
         <section className="ct-hero">
           <div className="wrap ct-hero-grid">
             <div>

@@ -63,7 +63,7 @@ export default function Footer() {
           </div>
           <div className="ftr-bottom">
             <p>© 2026 Dr. Sumit Anand · {site.registration}. Information on this website is for education and does not replace a consultation.</p>
-            <p>Built &amp; Marketed by <a href={site.credit.href} target="_blank" rel="noopener">{site.credit.label}</a></p>
+            <p>Powered by <a href={site.credit.href} target="_blank" rel="noopener">{site.credit.label}</a></p>
           </div>
         </div>
       </footer>

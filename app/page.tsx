@@ -13,6 +13,8 @@ import Footer from "@/components/Footer";
 import HeroCreds from "@/components/HeroCreds";
 import Doctor from "@/components/Doctor";
 import { faqs, reads } from "@/lib/content";
+import { faqNode, graph, jsonLd, clinicRef, physicianRef, webpageNode } from "@/lib/schema";
+import { SITE_URL } from "@/lib/seo";
 import { askWa, bookWa, img, site, wa } from "@/lib/site";
 
 const marquee = [
@@ -35,6 +37,31 @@ const training: Slide[] = [
 ];
 
 
+const homeTitle = "Dr. Sumit Anand | Knee and Hip Replacement Surgeon, Gurugram";
+const homeDescription = "Knee and hip replacement, revision surgery and sports injury care by Dr. Sumit Anand, MS (Ortho), FACS, at Apollo Spectra Hospital, Sector 82, Gurugram.";
+
+export const metadata = {
+  title: homeTitle,
+  description: homeDescription,
+  alternates: { canonical: "/" },
+  openGraph: { title: homeTitle, description: homeDescription, url: "/" },
+};
+
+function homeJsonLd() {
+  return graph([
+    webpageNode({
+      path: "/",
+      name: homeTitle,
+      description: homeDescription,
+      type: ["WebPage", "MedicalWebPage"],
+      dateModified: "2026-12-02",
+      about: [physicianRef(), clinicRef()],
+      primaryImage: "/images/dr-sumit-anand.webp",
+    }),
+    faqNode(faqs, `${SITE_URL}/#faq`),
+  ]);
+}
+
 const Arrow = () => <span aria-hidden="true">→</span>;
 
 export default function Home() {
@@ -43,6 +70,7 @@ export default function Home() {
       <a className="skip" href="#main">Skip to content</a>
       <Header />
       <main id="main">
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd(homeJsonLd()) }} />
         {/* HERO */}
         <section className="hero" id="top">
           <div className="wrap hero-grid">

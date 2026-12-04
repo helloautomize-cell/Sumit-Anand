@@ -5,6 +5,7 @@ import Reveal from "@/components/Reveal";
 import HIcon from "@/components/AnswerIcons";
 import { AnRail, CopyAnswer } from "@/components/AnswerParts";
 import { answers, answerIcon, clusters, fmtDate, readMins, type Answer, type Block } from "@/lib/answers";
+import { jsonLd, physicianRef } from "@/lib/schema";
 import { img, site, wa } from "@/lib/site";
 
 /* Inline Markdown used in the supplied answers: [text](href) and **bold**. */
@@ -48,16 +49,13 @@ const urgent = (s: string) => /same-day|urgent|emergency|immediately|straight aw
 
 export function anJsonLd(a: Answer) {
   const url = `https://${site.domain}/answers/${a.slug}/`;
-  const doc = { "@type": "Physician", "@id": `https://${site.domain}/#physician`, name: site.name, medicalSpecialty: "Orthopedic", telephone: site.phoneTel,
-    address: { "@type": "PostalAddress", streetAddress: `${site.address.line1}, ${site.address.line2}`, addressLocality: "Gurugram", addressRegion: "Haryana", postalCode: "122004", addressCountry: "IN" } };
   return {
     "@context": "https://schema.org",
     "@graph": [
       { "@type": "MedicalWebPage", "@id": `${url}#webpage`, url, name: a.title, headline: a.h1, description: a.description, inLanguage: "en-IN",
         datePublished: a.date, dateModified: a.date, lastReviewed: a.date, audience: { "@type": "MedicalAudience", audienceType: "Patient" },
-        author: { "@id": doc["@id"] }, reviewedBy: { "@id": doc["@id"] }, about: { "@type": "Thing", name: a.keyword },
+        author: physicianRef(), reviewedBy: physicianRef(), about: { "@type": "Thing", name: a.keyword },
         speakable: { "@type": "SpeakableSpecification", cssSelector: [".an-quick-txt"] } },
-      doc,
       { "@type": "FAQPage", "@id": `${url}#faq`, mainEntity: a.faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: plain(f.a) } })) },
       { "@type": "BreadcrumbList", itemListElement: [
         { "@type": "ListItem", position: 1, name: "Home", item: `https://${site.domain}/` },
@@ -235,7 +233,7 @@ export default function AnswerPage({ a }: { a: Answer }) {
             </nav>
           </article>
         </div>
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(anJsonLd(a)) }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd(anJsonLd(a)) }} />
       </main>
       <Footer />
       <Reveal />
