@@ -8,7 +8,7 @@ import { Md, plainMd } from "@/components/BlogMd";
 import { ChapterBar, RoomPlanner, Share, WeekPlan } from "@/components/BlogParts";
 import { categories, postMins, postWords, type BBlock, type Post } from "@/lib/blog";
 import { fmtDate } from "@/lib/answers";
-import { jsonLd, organizationRef, physicianRef } from "@/lib/schema";
+import { breadcrumbNode, faqNode, graph, jsonLd, organizationRef, physicianRef, webpageNode } from "@/lib/schema";
 import { img, site, wa } from "@/lib/site";
 
 const toneIcon = { why: "spark", ask: "ask", warn: "bell" } as const;
@@ -88,22 +88,46 @@ function Block({ b, slug }: { b: BBlock; slug: string }) {
 }
 
 export function postJsonLd(p: Post) {
-  const url = `https://${site.domain}/blog/${p.slug}/`;
-  return {
-    "@context": "https://schema.org",
-    "@graph": [
-      { "@type": "BlogPosting", "@id": `${url}#article`, url, headline: p.title, description: p.metaDesc, inLanguage: "en-IN",
-        datePublished: p.date, dateModified: p.updated ?? p.date, articleSection: p.category, keywords: p.tags.join(", "),
-        wordCount: postWords(p), author: physicianRef(),
-        publisher: organizationRef(),
-        ...(p.reviewed ? { reviewedBy: physicianRef(), lastReviewed: p.reviewed } : {}) },
-      { "@type": "FAQPage", mainEntity: p.faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: plainMd(f.a) } })) },
-      { "@type": "BreadcrumbList", itemListElement: [
-        { "@type": "ListItem", position: 1, name: "Home", item: `https://${site.domain}/` },
-        { "@type": "ListItem", position: 2, name: "Blog", item: `https://${site.domain}/blog/` },
-        { "@type": "ListItem", position: 3, name: p.title, item: url } ] },
-    ],
-  };
+  const path = `/blog/${p.slug}/`;
+  const url = `https://${site.domain}${path}`;
+  const articleId = `${url}#article`;
+  const breadcrumbId = `${url}#breadcrumb`;
+  return graph([
+    webpageNode({
+      path,
+      name: p.metaTitle,
+      description: p.metaDesc,
+      type: "MedicalWebPage",
+      datePublished: p.date,
+      dateModified: p.updated ?? p.date,
+      lastReviewed: p.reviewed ?? undefined,
+      mainEntity: { "@id": articleId },
+      breadcrumbId,
+    }),
+    {
+      "@type": "BlogPosting",
+      "@id": articleId,
+      url,
+      headline: p.title,
+      description: p.metaDesc,
+      inLanguage: "en-IN",
+      datePublished: p.date,
+      dateModified: p.updated ?? p.date,
+      articleSection: p.category,
+      keywords: p.tags.join(", "),
+      wordCount: postWords(p),
+      author: physicianRef(),
+      publisher: organizationRef(),
+      mainEntityOfPage: { "@id": `${url}#webpage` },
+      isPartOf: { "@id": `https://${site.domain}/blog/#blog` },
+    },
+    breadcrumbNode([
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blog/" },
+      { name: p.title, path },
+    ], breadcrumbId),
+    faqNode(p.faqs.map((f) => ({ q: f.q, a: plainMd(f.a) })), `${url}#faq`),
+  ]);
 }
 
 export default function BlogPost({ p }: { p: Post }) {

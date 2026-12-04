@@ -6,37 +6,44 @@ import Journey from "@/components/Journey";
 import Icon from "@/components/Icon";
 import { Implant, KneeCompare, SelfCheck, Toc } from "@/components/Tkr";
 import { how, options, prepare, related, risks, tkrFaqs, urgent } from "@/lib/tkr";
+import { breadcrumbNode, faqNode, graph, jsonLd as serializeLd, webpageNode } from "@/lib/schema";
+import { abs, socialMeta } from "@/lib/seo";
 import { askWa, bookWa, img, site } from "@/lib/site";
 
-const url = `https://${site.domain}/treatments/total-knee-replacement/`;
+const path = "/treatments/total-knee-replacement/";
+const url = abs(path);
 export const metadata: Metadata = {
   title: "Total Knee Replacement in Gurugram | Dr. Sumit Anand",
   description: "Total knee replacement explained: who it is for, the surgery, recovery week by week and risks. Dr. Sumit Anand, MS (Ortho), FACS, Apollo Spectra, Sector 82, Gurugram.",
   alternates: { canonical: url },
+  ...socialMeta("Total Knee Replacement in Gurugram | Dr. Sumit Anand", "Total knee replacement explained: who it is for, the surgery, recovery week by week and risks. Dr. Sumit Anand, MS (Ortho), FACS, Apollo Spectra, Sector 82, Gurugram.", path),
 };
 
-const jsonLd = {
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "MedicalWebPage",
-      name: "Total knee replacement",
-      url,
-      lastReviewed: "2026-12-02",
-      reviewedBy: { "@type": "Physician", name: site.name },
-      about: { "@type": "MedicalProcedure", name: "Total knee replacement", alternateName: "Total knee arthroplasty", bodyLocation: "Knee", procedureType: "Surgical" },
-    },
-    {
-      "@type": "BreadcrumbList",
-      itemListElement: [
-        { "@type": "ListItem", position: 1, name: "Home", item: `https://${site.domain}/` },
-        { "@type": "ListItem", position: 2, name: "Treatments", item: `https://${site.domain}/treatments/` },
-        { "@type": "ListItem", position: 3, name: "Total knee replacement", item: url },
-      ],
-    },
-    { "@type": "FAQPage", mainEntity: tkrFaqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) },
-  ],
-};
+const jsonLd = graph([
+  webpageNode({
+    path,
+    name: "Total Knee Replacement in Gurugram | Dr. Sumit Anand",
+    description: "Total knee replacement explained: who it is for, the surgery, recovery week by week and risks.",
+    type: "MedicalWebPage",
+    lastReviewed: "2026-12-02",
+    about: { "@id": `${url}#procedure` },
+    breadcrumbId: `${url}#breadcrumb`,
+  }),
+  {
+    "@type": "SurgicalProcedure",
+    "@id": `${url}#procedure`,
+    name: "Total knee replacement",
+    alternateName: "Total knee arthroplasty",
+    url,
+    bodyLocation: "Knee",
+  },
+  breadcrumbNode([
+    { name: "Home", path: "/" },
+    { name: "Treatments", path: "/treatments/" },
+    { name: "Total knee replacement", path },
+  ], `${url}#breadcrumb`),
+  faqNode(tkrFaqs, `${url}#faq`),
+]);
 
 const facts = [
   { b: "1.5 to 2", s: "hours in theatre" },
@@ -53,7 +60,7 @@ export default function TotalKnee() {
       <a className="skip" href="#main">Skip to content</a>
       <Header />
       <main id="main" className="tx">
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: serializeLd(jsonLd) }} />
 
         {/* HERO */}
         <section className="svc-hero">

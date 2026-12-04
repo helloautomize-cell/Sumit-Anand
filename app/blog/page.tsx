@@ -27,7 +27,7 @@ export default function BlogHub() {
   const ld = {
     "@context": "https://schema.org",
     "@graph": [
-      { "@type": "Blog", name: "Dr. Sumit Anand: guides for patients", url: `https://${site.domain}/blog/`, inLanguage: "en-IN",
+      { "@type": "Blog", "@id": `https://${site.domain}/blog/#blog`, name: "Dr. Sumit Anand: guides for patients", url: `https://${site.domain}/blog/`, inLanguage: "en-IN",
         blogPost: posts.map((p) => ({ "@type": "BlogPosting", headline: p.title, url: `https://${site.domain}/blog/${p.slug}/`, datePublished: p.date })) },
       { "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "Home", item: `https://${site.domain}/` }, { "@type": "ListItem", position: 2, name: "Blog", item: `https://${site.domain}/blog/` }] },
     ],

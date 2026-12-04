@@ -77,7 +77,7 @@ export function organizationNode(): JsonNode {
 
 export function clinicNode(): JsonNode {
   return {
-    "@type": ["MedicalClinic", "LocalBusiness", "MedicalOrganization"],
+    "@type": ["MedicalClinic", "LocalBusiness"],
     "@id": ids.clinic,
     name: `${site.name} at ${site.hospital}`,
     alternateName: `${site.hospital}, Sector 82, Gurugram`,
@@ -101,8 +101,7 @@ export function clinicNode(): JsonNode {
       opens: hm(h.open),
       closes: hm(h.close),
     })),
-    medicalSpecialty: ["Orthopedic", "SportsMedicine"],
-    availableLanguage: ["English", "Hindi"],
+    medicalSpecialty: ["Musculoskeletal", "Surgical"],
     areaServed: [
       { "@type": "City", name: "Gurugram" },
       { "@type": "State", name: "Haryana" },
@@ -117,14 +116,12 @@ export function clinicNode(): JsonNode {
         "@id": `${abs("/treatments/total-knee-replacement/")}#procedure`,
         name: "Total knee replacement",
         url: abs("/treatments/total-knee-replacement/"),
-        provider: ref(ids.clinic),
       },
       ...txPages.map((t) => ({
       "@type": "MedicalProcedure",
       "@id": `${abs(`/treatments/${t.slug}/`)}#procedure`,
       name: t.title,
       url: abs(`/treatments/${t.slug}/`),
-      provider: ref(ids.clinic),
       })),
     ],
   };
@@ -132,7 +129,7 @@ export function clinicNode(): JsonNode {
 
 export function physicianNode(): JsonNode {
   return {
-    "@type": "Physician",
+    "@type": ["Physician", "Person"],
     "@id": ids.physician,
     name: site.name,
     honorificSuffix: site.degrees,
@@ -143,7 +140,7 @@ export function physicianNode(): JsonNode {
     telephone: site.phoneTel,
     email: `${site.emailUser}@${site.emailDomain}`,
     identifier: { "@type": "PropertyValue", propertyID: "Delhi Medical Council registration", value: "55866" },
-    medicalSpecialty: ["Orthopedic", "SportsMedicine"],
+    medicalSpecialty: ["Musculoskeletal", "Surgical"],
     worksFor: clinicRef(),
     memberOf: organizationRef(),
     address: {

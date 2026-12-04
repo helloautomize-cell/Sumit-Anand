@@ -7,7 +7,7 @@ import StatusChip from "@/components/StatusChip";
 import { acc } from "@/components/Acc";
 import { Count, Explore, FaqFilter, FitCards, Motion, OpTrack, Switch } from "@/components/Tx";
 import type { Block, Pic, Tx } from "@/lib/tx/types";
-import { breadcrumbNode, clinicRef, faqNode, graph, jsonLd, webpageNode } from "@/lib/schema";
+import { breadcrumbNode, faqNode, graph, jsonLd, webpageNode } from "@/lib/schema";
 import { abs } from "@/lib/seo";
 import { askWa, bookWa, img, site } from "@/lib/site";
 
@@ -265,14 +265,13 @@ export function txJsonLd(d: Tx) {
       breadcrumbId: `${url}#breadcrumb`,
     }),
     {
-      "@type": "MedicalProcedure",
+      "@type": d.proc === "Noninvasive" ? "MedicalProcedure" : "SurgicalProcedure",
       "@id": procedureId,
       name: d.title,
       alternateName: d.alt,
       url,
-      bodyLocation: { "@type": "AnatomicalStructure", name: d.body },
-      procedureType: d.proc ?? "Surgical",
-      provider: clinicRef(),
+      bodyLocation: d.body,
+      ...(d.proc === "Noninvasive" ? { procedureType: "NoninvasiveProcedure" } : {}),
     },
     breadcrumbNode([
       { name: "Home", path: "/" },

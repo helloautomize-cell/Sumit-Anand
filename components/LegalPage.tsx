@@ -3,6 +3,7 @@ import Footer from "@/components/Footer";
 import Reveal from "@/components/Reveal";
 import type { LegalPageData, LegalSection } from "@/lib/legal";
 import { legalPages } from "@/lib/legal";
+import { jsonLd as serializeLd, physicianRef } from "@/lib/schema";
 import { askWa, site } from "@/lib/site";
 
 const Arrow = () => <span aria-hidden="true">→</span>;
@@ -60,7 +61,7 @@ export default function LegalPage({ d }: { d: LegalPageData }) {
         description: d.metaDesc,
         dateModified: d.lastUpdated,
         inLanguage: "en-IN",
-        about: { "@type": "Physician", name: site.name, medicalSpecialty: "Orthopedic", telephone: site.phoneTel },
+        about: physicianRef(),
       },
       {
         "@type": "BreadcrumbList",
@@ -77,7 +78,7 @@ export default function LegalPage({ d }: { d: LegalPageData }) {
       <a className="skip" href="#main">Skip to content</a>
       <Header />
       <main id="main" className={`lg lg-${d.slug}`}>
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: serializeLd(jsonLd) }} />
         <section className="lg-hero">
           <div className="wrap">
             <nav className="crumbs" aria-label="Breadcrumb">
