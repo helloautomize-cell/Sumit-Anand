@@ -55,6 +55,16 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en-IN" className={`${display.variable} ${body.variable}`}>
       <body>
+        <svg width="0" height="0" aria-hidden="true" focusable="false" style={{ position: "absolute" }}>
+          <defs>
+            {[0, 1, 2].map((n) => (
+              <filter key={n} id={`hi-r${n}`} x="-10%" y="-10%" width="120%" height="120%">
+                <feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="2" seed={n + 2} />
+                <feDisplacementMap in="SourceGraphic" scale="1.7" />
+              </filter>
+            ))}
+          </defs>
+        </svg>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd(sitewideGraph()) }} />
         {children}
         <Consent />

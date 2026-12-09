@@ -161,7 +161,7 @@ export default function Page() {
           </div>
         </section>
 
-        <OpTrack d={day} label="On the day" />
+        <section className="pk-op" aria-label="On the day"><OpTrack d={day} label="On the day" /></section>
 
         <section className="sec pv-bring" id="bring">
           <div className="wrap cx-todo-grid">
@@ -204,7 +204,7 @@ export default function Page() {
             <ol className="pv-surg-list">
               {surgery.map((s, i) => (
                 <li key={s.t} data-reveal style={{ transitionDelay: `${i * 80}ms` }}>
-                  <b>{s.n}</b><h3 className="h3">{s.t}</h3><p>{s.d}</p>
+                  <b aria-hidden="true">{s.n}</b><h3 className="h3">{s.t}</h3><p>{s.d}</p>
                 </li>
               ))}
             </ol>

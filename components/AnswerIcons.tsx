@@ -85,12 +85,6 @@ export default function HIcon({ name, size = 56, blob = true, title }: { name: s
   const h = hash(name);
   return (
     <svg className="hi" viewBox="0 0 64 64" width={size} height={size} role={title ? "img" : undefined} aria-hidden={title ? undefined : true} aria-label={title}>
-      <defs>
-        <filter id={`hi-r${h % 3}`} x="-10%" y="-10%" width="120%" height="120%">
-          <feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="2" seed={h % 3 + 2} />
-          <feDisplacementMap in="SourceGraphic" scale="1.7" />
-        </filter>
-      </defs>
       {blob && <path className="hi-blob" d={BLOBS[h % BLOBS.length]} transform={`rotate(${(h % 40) - 20} 32 32) translate(${(h % 5) - 2} ${(h % 4) - 1})`} />}
       <g className="hi-ink" filter={`url(#hi-r${h % 3})`}>{art}</g>
       <g className="hi-ink hi-ghost" transform="translate(.7 -.5)">{art}</g>

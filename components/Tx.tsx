@@ -234,7 +234,7 @@ export function OpTrack({ d, label = "Inside the operation" }: { d: Tx["op"]; la
           </div>
           <div className="op-prog" aria-hidden="true"><i style={{ transform: `scaleX(${p})` }} /><span>{String(Math.min(steps.length, Math.floor(p * steps.length) + 1)).padStart(2, "0")} / {String(steps.length).padStart(2, "0")}</span></div>
         </div>
-        <ol className="op-track" ref={track}>
+        <ol className="op-track" ref={track} tabIndex={0} aria-label="Operation steps">
           {steps.map((s, i) => (
             <li key={s.t} className="op-card">
               <Ph label={s.img} tone="dark" className="op-ph" />

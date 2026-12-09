@@ -40,10 +40,10 @@ function Hero({ d }: { d: Cx }) {
             {h.chips.map((c, i) => <span key={c} className={`cx-chip c${i}`}>{c}</span>)}
           </div>
           <figure className="cx-inset" data-reveal><Shot p={h.pic} /></figure>
-          <dl className="cx-quick" data-reveal>
+          <div className="cx-quick" data-reveal>
             <p className="label accent">In short</p>
-            {h.quick.map((q) => <div key={q.k}><dt>{q.k}</dt><dd>{q.v}</dd></div>)}
-          </dl>
+            <dl>{h.quick.map((q) => <div key={q.k}><dt>{q.k}</dt><dd>{q.v}</dd></div>)}</dl>
+          </div>
         </div>
       </div>
     </section>
@@ -113,7 +113,7 @@ const blocks: Record<CxBlock, (d: Cx) => React.ReactNode> = {
         <ul className="cx-alike-list">
           {d.alike.items.map((a, i) => (
             <li key={a.t} data-reveal style={{ transitionDelay: `${i * 80}ms` }}>
-              <span className="cx-alike-n">0{i + 1}</span>
+              <span className="cx-alike-n" aria-hidden="true">0{i + 1}</span>
               <h3 className="h3">{a.t}</h3>
               <p className="cx-clue"><Icon name="search" size={16} />{a.clue}</p>
               <p>{a.d}</p>
@@ -151,7 +151,7 @@ const blocks: Record<CxBlock, (d: Cx) => React.ReactNode> = {
                 <span className="cx-stair-tag">{st.tag}</span>
                 <h3 className="h3">{st.t}</h3>
                 <p>{st.d}</p>
-                {st.href && <a href={st.href} className="cx-stair-go">Read more <Icon name="arrow" size={16} /></a>}
+                {st.href && <a href={st.href} className="cx-stair-go" aria-label={`Read more about ${st.t}`}>Read more <Icon name="arrow" size={16} /></a>}
               </div>
             </li>
           ))}

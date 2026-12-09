@@ -35,7 +35,7 @@ export default function Services() {
                   <span className="pm" aria-hidden="true" />
                 </button>
               </h3>
-              <div id={`svc-${x.slug}`} className="svc-body" hidden={!isOpen ? undefined : undefined} data-open={isOpen}>
+              <div id={`svc-${x.slug}`} className="svc-body" inert={!isOpen} data-open={isOpen}>
                 <div className="svc-body-in">
                   <p>{x.line}</p>
                   <p className="label">Often for</p>

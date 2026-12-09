@@ -88,7 +88,7 @@ function SportHero() {
 
 function BodyHero() {
   return (
-    <svg viewBox="-70 -10 580 480" className="ha" aria-hidden="true">
+    <svg viewBox="-70 -10 580 480" className="ha" role="group" aria-label="Body area links">
       <g className="ha-draw">
         <circle cx={220} cy={46} r={28} pathLength={1} />
         <P d="M206 74 V88 M234 74 V88" />

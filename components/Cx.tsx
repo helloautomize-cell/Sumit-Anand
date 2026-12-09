@@ -1,5 +1,5 @@
 "use client";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useId, useRef, useState } from "react";
 import { acc } from "@/components/Acc";
 import type { Cx, Stage } from "@/lib/cx/types";
 
@@ -7,19 +7,21 @@ const v = (n: number | undefined, d = 0) => (n ?? d);
 
 /* Storytelling joint drawing. Each Stage value (0..1) fades or moves one layer, with CSS transitions. */
 export function JointArt({ joint, s, className = "" }: { joint: Cx["joint"]; s: Stage; className?: string }) {
+  const uid = useId().replace(/:/g, "");
+  const hot = `${joint === "hip" ? "jaHot" : "jaHotK"}-${uid}`;
   const cart = v(s.cart, 1), imp = v(s.implant);
   const sw = (2 + 7 * cart) * (1 - imp);
   if (joint === "hip") {
     const dx = -(1 - cart) * 5, dy = -(1 - cart) * 8;
     return (
       <svg viewBox="0 0 400 420" className={`ja ${className}`} role="img" aria-label="Drawing of the hip joint">
-        <defs><radialGradient id="jaHot"><stop offset="0" stopColor="#B3261E" stopOpacity=".55" /><stop offset="1" stopColor="#B3261E" stopOpacity="0" /></radialGradient></defs>
+        <defs><radialGradient id={hot}><stop offset="0" stopColor="#B3261E" stopOpacity=".55" /><stop offset="1" stopColor="#B3261E" stopOpacity="0" /></radialGradient></defs>
         <path className="ja-soft" d="M10 40 C120 14 270 14 390 28" />
         <path className="ja-bone" d="M87 143 C62 118 40 92 12 84 M220 120 C252 92 300 74 390 64" />
         <path className="ja-bone" d="M87 143 A78 78 0 0 1 220 120" />
         <path className="ja-cart" d="M90 140 A74 74 0 0 1 216 123" style={{ strokeWidth: sw }} />
         <g className="ja-spur" style={{ opacity: v(s.spur) }}><path d="M87 143 l-6 16 l14 -6 Z" /><path d="M220 120 l16 4 l-10 10 Z" /></g>
-        <ellipse className="ja-hot" cx="160" cy="170" rx="120" ry="100" fill="url(#jaHot)" style={{ opacity: v(s.hot) }} />
+        <ellipse className="ja-hot" cx="160" cy="170" rx="120" ry="100" fill={`url(#${hot})`} style={{ opacity: v(s.hot) }} />
         <g className="ja-move" style={{ transform: `translate(${dx}px, ${dy}px)` }}>
           <path className="ja-bone ja-fill" d="M206 132 C230 150 250 176 278 182 C300 170 324 186 322 214 C320 240 306 256 300 290 L298 420 L240 420 L232 316 C216 312 212 296 222 280 C220 258 206 240 192 222 Z" />
           <circle className="ja-bone ja-fill" cx="160" cy="170" r="60" style={{ opacity: 1 - v(s.flat) }} />
@@ -35,8 +37,8 @@ export function JointArt({ joint, s, className = "" }: { joint: Cx["joint"]; s: 
   const ty = -(1 - cart) * 12 * (1 - imp);
   return (
     <svg viewBox="0 0 400 420" className={`ja ${className}`} role="img" aria-label="Drawing of the knee joint">
-      <defs><radialGradient id="jaHotK"><stop offset="0" stopColor="#B3261E" stopOpacity=".55" /><stop offset="1" stopColor="#B3261E" stopOpacity="0" /></radialGradient></defs>
-      <ellipse className="ja-hot" cx="200" cy="245" rx="170" ry="90" fill="url(#jaHotK)" style={{ opacity: v(s.hot) }} />
+      <defs><radialGradient id={hot}><stop offset="0" stopColor="#B3261E" stopOpacity=".55" /><stop offset="1" stopColor="#B3261E" stopOpacity="0" /></radialGradient></defs>
+      <ellipse className="ja-hot" cx="200" cy="245" rx="170" ry="90" fill={`url(#${hot})`} style={{ opacity: v(s.hot) }} />
       <path className="ja-bone ja-fill" d="M150 0 V120 C150 150 104 162 98 196 C94 222 116 236 150 234 C172 233 186 226 200 222 C214 226 228 233 250 234 C284 236 306 222 302 196 C296 162 250 150 250 120 V0 Z" />
       <path className="ja-cart" d="M100 206 C104 228 124 236 150 234 C172 233 186 226 200 222 C214 226 228 233 250 234 C276 236 296 228 300 206" style={{ strokeWidth: sw }} />
       <g className="ja-spur" style={{ opacity: v(s.spur) }}><path d="M98 196 l-14 8 l12 8 Z" /><path d="M302 196 l14 8 l-12 8 Z" /></g>
