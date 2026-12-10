@@ -17,16 +17,6 @@ import { faqNode, graph, jsonLd, clinicRef, physicianRef, webpageNode } from "@/
 import { SITE_URL } from "@/lib/seo";
 import { askWa, bookWa, img, site, wa } from "@/lib/site";
 
-const marquee = [
-  ["MS ", "Orthopaedics", ", New Delhi"],
-  ["Arthroplasty training, ", "AIIMS", ""],
-  ["Fellowship, ", "Englewood", ", USA"],
-  ["Fellowship, ", "Dresden", ", Germany"],
-  ["Fellowship, ", "Schulthess", ", Zurich"],
-  ["Fellow, American College of ", "Surgeons", ""],
-  ["Faculty, ", "IRCAD", " India"],
-];
-
 const training: Slide[] = [
   { src: "englewood-knee-replacement-theatre.webp", place: "Englewood Hospital, New Jersey, USA", caption: "Knee replacement in theatre with the arthroplasty team", w: 1200, h: 900 },
   { src: "dresden-fellowship-certificate.webp", place: "Carl Gustav Carus, Dresden, Germany", caption: "Receiving the fellowship certificate", w: 1200, h: 900 },
@@ -112,16 +102,6 @@ export default function Home() {
             </div>
           </div>
         </section>
-
-        {/* MARQUEE */}
-        <div className="marquee" aria-label="Training and credentials">
-          <ul className="mq">
-            {marquee.map((m, i) => <li key={i}>{m[0]}<em>{m[1]}</em>{m[2]}</li>)}
-          </ul>
-          <ul className="mq" aria-hidden="true">
-            {marquee.map((m, i) => <li key={i}>{m[0]}<em>{m[1]}</em>{m[2]}</li>)}
-          </ul>
-        </div>
 
         {/* FINDER */}
         <section className="sec finder-sec" id="start">

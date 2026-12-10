@@ -20,7 +20,37 @@ export default function Journey() {
   const [kind, setKind] = useState<"knee" | "hip">("knee");
   const [playing, setPlaying] = useState(false);
   const timer = useRef<ReturnType<typeof setInterval> | null>(null);
+  const root = useRef<HTMLDivElement>(null);
+  const userPaused = useRef(false);
   const s = stages[i];
+
+  const pauseByUser = () => {
+    userPaused.current = true;
+    setPlaying(false);
+  };
+  const togglePlay = () => {
+    if (playing) {
+      pauseByUser();
+      return;
+    }
+    userPaused.current = false;
+    if (i >= stages.length - 1) setI(0);
+    setPlaying(true);
+  };
+
+  useEffect(() => {
+    const el = root.current;
+    if (!el || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    const io = new IntersectionObserver(([entry]) => {
+      if (entry.isIntersecting) {
+        if (!userPaused.current) setPlaying(true);
+      } else {
+        setPlaying(false);
+      }
+    }, { threshold: 0.2 });
+    io.observe(el);
+    return () => io.disconnect();
+  }, []);
 
   useEffect(() => {
     if (!playing) return;
@@ -31,7 +61,7 @@ export default function Journey() {
   const pct = (i / (stages.length - 1)) * 100;
 
   return (
-    <div className="wrap rj">
+    <div className="wrap rj" ref={root}>
       <div className="rj-head" data-reveal>
         <div>
           <p className="label">Knee and hip replacement · what to expect</p>
@@ -42,7 +72,7 @@ export default function Journey() {
             <button aria-pressed={kind === "knee"} onClick={() => setKind("knee")}>Knee</button>
             <button aria-pressed={kind === "hip"} onClick={() => setKind("hip")}>Hip</button>
           </div>
-          <button className="round play" onClick={() => { if (i >= stages.length - 1) setI(0); setPlaying(!playing); }} aria-label={playing ? "Pause the journey" : "Play the journey"}>
+          <button className="round play" onClick={togglePlay} aria-label={playing ? "Pause the journey" : "Play the journey"}>
             {playing ? <svg viewBox="0 0 24 24"><path d="M8 5v14M16 5v14" /></svg> : <svg viewBox="0 0 24 24"><path d="M7 5l12 7-12 7z" /></svg>}
           </button>
         </div>
@@ -70,13 +100,13 @@ export default function Journey() {
         <div className="rj-rail"><span style={{ width: `${pct}%` }} /></div>
         <input
           type="range" min={0} max={stages.length - 1} step={1} value={i}
-          onChange={(e) => { setPlaying(false); setI(Number(e.target.value)); }}
+          onChange={(e) => { pauseByUser(); setI(Number(e.target.value)); }}
           aria-label="Recovery stage" aria-valuetext={`${s.day}: ${s.title}`}
         />
         <ol className="rj-stops">
           {stages.map((st, k) => (
             <li key={st.day} style={{ left: `${(k / (stages.length - 1)) * 100}%` }}>
-              <button className={k <= i ? "past" : ""} aria-current={k === i} aria-label={`${st.day}: ${st.title}`} onClick={() => { setPlaying(false); setI(k); }}>
+              <button className={k <= i ? "past" : ""} aria-current={k === i} aria-label={`${st.day}: ${st.title}`} onClick={() => { pauseByUser(); setI(k); }}>
                 <span className="dot" />
                 <span className="lbl">{st.day}</span>
               </button>

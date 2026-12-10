@@ -6,7 +6,8 @@ import { ServiceSpot } from "./Spots";
 
 export default function Services() {
   const [open, setOpen] = useState(0);
-  const s = services[open];
+  const [preview, setPreview] = useState(0);
+  const s = services[preview];
   return (
     <div className="svc">
       <aside className="svc-card" aria-hidden="true">
@@ -26,9 +27,9 @@ export default function Services() {
         {services.map((x, i) => {
           const isOpen = open === i;
           return (
-            <li key={x.slug} className={`svc-row ${isOpen ? "open" : ""}`}>
+            <li key={x.slug} className={`svc-row ${isOpen ? "open" : ""}`} onMouseEnter={() => setPreview(i)}>
               <h3>
-                <button aria-expanded={isOpen} aria-controls={`svc-${x.slug}`} onClick={() => setOpen(isOpen ? -1 : i)}>
+                <button aria-expanded={isOpen} aria-controls={`svc-${x.slug}`} onFocus={() => setPreview(i)} onClick={() => setOpen(isOpen ? -1 : i)}>
                   <span className="svc-n">{String(i + 1).padStart(2, "0")}</span>
                   <span className="svc-t">{x.title}</span>
                   <span className="svc-g">{x.group}</span>
