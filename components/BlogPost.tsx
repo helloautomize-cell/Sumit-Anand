@@ -159,10 +159,14 @@ export default function BlogPost({ p }: { p: Post }) {
                     : <span className="bp-rev wait"><HIcon name="shield" size={22} blob={false} /> Awaiting medical review</span>}
                 </div>
               </div>
-              <div className="bp-hero-art"><BlogArt name={p.art} /></div>
+              <div className="bp-hero-art">
+                {p.icon
+                  ? <div className="bp-hero-icon"><HIcon name={p.icon} size={180} /></div>
+                  : <BlogArt name={p.art} />}
+              </div>
             </div>
           </div>
-          <div className="wrap bp-hero-img" data-reveal><Ph label={p.hero.label} /></div>
+          {!p.icon && p.hero && <div className="wrap bp-hero-img" data-reveal><Ph label={p.hero.label} /></div>}
         </header>
 
         <div className="wrap bp-grid">
@@ -219,11 +223,13 @@ export default function BlogPost({ p }: { p: Post }) {
               </div>
             </section>
 
-            <section className="an-refs" aria-labelledby="refs-h">
-              <details>
-                <summary><HIcon name="book" size={28} blob={false} /><span id="refs-h">Sources ({p.refs.length})</span></summary>
-                <ol>{p.refs.map((r, i) => <li key={i}><Md s={r} /></li>)}</ol>
-              </details>
+            <section className="an-refs" aria-labelledby={p.refs.length > 0 ? "refs-h" : undefined} aria-label={p.refs.length === 0 ? "Medical disclaimer" : undefined}>
+              {p.refs.length > 0 && (
+                <details>
+                  <summary><HIcon name="book" size={28} blob={false} /><span id="refs-h">Sources ({p.refs.length})</span></summary>
+                  <ol>{p.refs.map((r, i) => <li key={i}><Md s={r} /></li>)}</ol>
+                </details>
+              )}
               <p className="an-disc">This article is general information and does not replace a personal consultation. {p.reviewed ? `Medically reviewed by Dr. Sumit Anand on ${fmtDate(p.reviewed)}.` : "It is awaiting medical review by Dr. Sumit Anand."} {site.registration}.</p>
             </section>
           </article>

@@ -53,7 +53,11 @@ export default function BlogHub() {
         {lead && (
           <section className="wrap bh-feat-wrap" aria-label="Featured guide">
             <a href={`/blog/${lead.slug}/`} className="bh-feat" data-reveal>
-              <div className="bh-feat-img"><Ph label={lead.hero.label} /><BlogArt name={lead.art} className="bh-feat-art" /></div>
+              <div className="bh-feat-img">
+                {lead.icon
+                  ? <div className="bh-icon-stage bh-icon-feat"><HIcon name={lead.icon} size={140} /></div>
+                  : <><Ph label={lead.hero?.label ?? lead.title} /><BlogArt name={lead.art} className="bh-feat-art" /></>}
+              </div>
               <div className="bh-feat-txt">
                 <p className="bh-feat-k"><span>Featured guide</span>{lead.category}</p>
                 <h2>{lead.title}</h2>
@@ -72,7 +76,11 @@ export default function BlogHub() {
             <div className="bh-cards">
               {rest.map((p) => (
                 <a key={p.slug} href={`/blog/${p.slug}/`} className="bh-card" data-reveal>
-                  <div className="bh-card-img"><Ph label={p.hero.label} /></div>
+                  <div className="bh-card-img">
+                    {p.icon
+                      ? <div className="bh-icon-stage"><HIcon name={p.icon} size={96} /></div>
+                      : <Ph label={p.hero?.label ?? p.title} />}
+                  </div>
                   <small>{p.category}</small><b>{p.title}</b>
                   <span className="bh-meta">{fmtDate(p.date)} · {postMins(p)} min read</span>
                 </a>

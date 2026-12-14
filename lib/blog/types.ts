@@ -29,8 +29,9 @@ export type Post = {
   author: string;
   /** Date Dr. Anand reviewed it; null shows "awaiting medical review" and keeps the page out of the sitemap. */
   reviewed: string | null;
-  hero: { label: string };
+  hero?: { label: string };
   art: "prep" | "knee" | "hip" | "sport"; // hand-drawn cover illustration
+  icon?: string; // hand-drawn HIcon name used instead of a hero/card photo
   summary: string[]; // "In this article" key takeaways
   body: BBlock[];
   faqs: { q: string; a: string }[];

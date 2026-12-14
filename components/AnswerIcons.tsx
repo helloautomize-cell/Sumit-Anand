@@ -70,6 +70,19 @@ const I: Record<string, ReactNode> = {
   shield: <><path d="M32 6l20 8v16c0 14-9 24-20 28C21 54 12 44 12 30V14z" /><path d="M23 31l6 6 12-13" className="a" /></>,
   cal: <><rect x="8" y="12" width="48" height="44" rx="5" /><path d="M8 24h48M20 6v10M44 6v10" /><path d="M26 40l5 5 9-10" className="a" /></>,
   arrow: <><path d="M8 32h46M40 18l14 14-14 14" className="a" /></>,
+
+  /* ---------- blog topics ---------- */
+  syringe: <><path d="M40 10l14 14M47 17l-6 6M22 28l14 14 11-11-14-14z" /><path d="M26 32l-10 10M16 42l-8 14 14-8" className="a" /><path d="M29 25l4 4M34 20l4 4" /></>,
+  bowLeg: <><path d="M20 8c-6 14-6 34 0 48M44 8c6 14 6 34 0 48" /><path d="M32 10v44" strokeDasharray="3 4" className="a" /><path d="M16 32h8M40 32h8" className="a" /></>,
+  scale: <><rect x="10" y="12" width="44" height="44" rx="8" /><path d="M20 26a12 12 0 0 1 24 0" /><path d="M32 26l6-8" className="a" /><circle cx="32" cy="26" r="2.5" className="a" /><path d="M18 44h28" /></>,
+  stairs: <><path d="M8 52h12V40h12V28h12V16h12" /><path d="M12 30l24-20M28 10h8v8" className="a" /></>,
+  brace: <><Knee x={-8} /><path d="M10 24h26M10 38h26" className="a" /><path d="M46 18c4 0 4 4 4 4v34M46 18c-3 0-4 2-4 4" className="a" /></>,
+  tkr: <><Knee /><path d="M18 24c4 3 10 4 14 4s10-1 14-4M18 40c6-2 22-2 28 0" className="a" strokeWidth="3.5" /></>,
+  anaesthesia: <><path d="M32 6v52" /><path d="M24 14h16M23 24h18M24 34h16M25 44h14" /><circle cx="32" cy="34" r="14" className="a" strokeDasharray="4 4" /></>,
+  implant: <><Knee x={-10} /><circle cx="46" cy="44" r="12" className="a" /><path d="M46 38v6l4 3" className="a" /></>,
+  circulation: <><path d="M22 8c-2 16-2 32 2 48M36 8c2 16 2 32-2 48" /><path d="M29 14v36" className="a" /><path d="M24 26l5-6 5 6M24 42l5-6 5 6" className="a" /></>,
+  painRelief: <><path d="M32 8l18 8v14c0 12-8 20-18 24C22 50 14 42 14 30V16z" /><path d="M32 22v16M24 30h16" className="a" /></>,
+  heartCheck: <><path d="M32 52S10 39 10 23a12 12 0 0 1 22-6 12 12 0 0 1 22 6c0 16-22 29-22 29z" /><path d="M16 30h8l4-8 6 14 4-6h10" className="a" /></>,
 };
 
 const BLOBS = [

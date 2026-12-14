@@ -2858,6 +2858,10 @@ html.js .cx-myth-list li.in .cx-fact { opacity: 1; transform: none; }
 .bp-rev.wait { background: #FFF4E0; color: #7A4B00; }
 .bp-rev .hi { color: currentColor; }
 .bp-hero-art { position: relative; }
+.bp-hero-icon { display: grid; place-items: center; padding: clamp(24px, 4vw, 48px); border-radius: var(--radius-lg); background: linear-gradient(160deg, #EEF3FF, #fff 75%); border: 1px solid var(--line); }
+.bh-icon-stage { width: 100%; height: 100%; display: grid; place-items: center; background: linear-gradient(160deg, #EEF3FF, #fff 75%); border: 1px solid var(--line); border-radius: inherit; transition: transform .6s var(--ease); }
+.bh-icon-feat { border: 0; border-radius: 0; }
+.bh-card:hover .bh-icon-stage .hi, .bh-feat:hover .bh-icon-stage .hi { transform: scale(1.06); transition: transform .5s var(--ease); }
 .bp-art { width: 100%; height: auto; display: block; overflow: visible; }
 .bp-art-blob { fill: var(--accent); opacity: .08; }
 .bp-art-ink { fill: none; stroke: var(--ink); stroke-width: 3.2; stroke-linecap: round; stroke-linejoin: round; }
