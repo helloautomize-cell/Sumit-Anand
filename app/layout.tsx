@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import localFont from "next/font/local";
 import "./globals.css";
 import Consent from "@/components/Consent";
+import { DesktopQuickActions } from "@/components/DesktopQuickActions";
 import { jsonLd, sitewideGraph } from "@/lib/schema";
 import { IS_INDEXABLE, SITE_URL } from "@/lib/seo";
 import { site } from "@/lib/site";
@@ -67,6 +68,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         </svg>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd(sitewideGraph()) }} />
         {children}
+        <DesktopQuickActions />
         <Consent />
       </body>
     </html>
