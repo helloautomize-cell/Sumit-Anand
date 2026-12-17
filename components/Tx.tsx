@@ -42,7 +42,7 @@ function KneeFront({ on }: { on: string }) {
   return (
     <svg viewBox="0 0 400 420" className="km-svg" aria-hidden="true">
       <defs>
-        <radialGradient id="kmGlow"><stop offset="0" stopColor="#1D4ED8" stopOpacity=".55" /><stop offset="1" stopColor="#1D4ED8" stopOpacity="0" /></radialGradient>
+        <radialGradient id="kmGlow"><stop offset="0" stopColor="#E7C121" stopOpacity=".55" /><stop offset="1" stopColor="#E7C121" stopOpacity="0" /></radialGradient>
       </defs>
       <path className="km-bone" d="M150 0 V120 C150 150 104 162 98 196 C94 222 116 236 150 234 C172 233 186 226 200 222 C214 226 228 233 250 234 C284 236 306 222 302 196 C296 162 250 150 250 120 V0" />
       <path className="km-bone" d="M92 268 C92 256 308 256 308 268 L302 296 C296 318 268 330 260 350 V420 M140 420 V350 C132 330 104 318 98 296 Z" />

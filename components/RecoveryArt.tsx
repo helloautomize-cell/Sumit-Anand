@@ -13,9 +13,9 @@ type Kind = "knee" | "hip";
 
 const C = {
   skin: "#B9785A", skinB: "#9E6247", hair: "#231F1C",
-  top: "#1D4ED8", topB: "#173FAE", trou: "#2B3245", trouB: "#1B2130",
-  gown: "#D7E4FF", gownB: "#B4C9F3", gownDot: "#A9BFEF",
-  shoe: "#101114", sneaker: "#FFFFFF", sole: "#C9D3EA",
+  top: "#E7C121", topB: "#C9A417", trou: "#45402B", trouB: "#2F2B1C",
+  gown: "#FAF4DC", gownB: "#F2E4B5", gownDot: "#EFDFA9",
+  shoe: "#101114", sneaker: "#FFFFFF", sole: "#E8E2CB",
 };
 
 function useMotion() {
@@ -53,11 +53,11 @@ function Leg({ back, outfit, mode, anim, dur, kind, stage, shoes }: { back?: boo
         <g>
           {anim && <Rot v={`0;0;${knee};0`} kt="0;0.45;0.75;1" dur={dur} begin={begin} />}
           <path d="M0 0 L0 44" stroke={shinCol} strokeWidth={bare ? 13 : 18} strokeLinecap="round" />
-          {bare && <path d="M0 40 L0 47" stroke={back ? "#C9D3EA" : "#E8EEF9"} strokeWidth={13} strokeLinecap="round" />}
+          {bare && <path d="M0 40 L0 47" stroke={back ? "#E8E2CB" : "#F8F5E9"} strokeWidth={13} strokeLinecap="round" />}
           {/* shoe */}
           <path d="M-5 50 Q-5 44 2 44 L14 46 Q20 48 20 52 L-5 52 Z" fill={shoes === "sneaker" ? C.sneaker : C.shoe} stroke={shoes === "sneaker" ? C.sole : "none"} strokeWidth={2} />
           {/* bandage on the operated knee, first days */}
-          {!back && kind === "knee" && stage <= 3 && <rect x={-9} y={-8} width={18} height={12} rx={3} fill="#fff" stroke="#C9D3EA" strokeWidth={1.5} />}
+          {!back && kind === "knee" && stage <= 3 && <rect x={-9} y={-8} width={18} height={12} rx={3} fill="#fff" stroke="#E8E2CB" strokeWidth={1.5} />}
           {!back && kind === "knee" && <Glow />}
         </g>
       </g>
@@ -114,7 +114,7 @@ function Torso({ outfit }: { outfit: Outfit }) {
     <g>
       <path d="M-13 -76 C-17 -46 -17 -16 -14 6 L18 6 C20 -16 20 -46 17 -76 C9 -82 -6 -82 -13 -76 Z" fill={C.top} />
       <path d="M-13 -76 C-17 -46 -17 -16 -14 6 L-4 6 C-6 -20 -6 -50 -2 -79 Z" fill={C.topB} opacity=".6" />
-      <path d="M-4 -78 Q4 -70 12 -78" stroke="#8FB0FF" strokeWidth={2} fill="none" />
+      <path d="M-4 -78 Q4 -70 12 -78" stroke="#F0D24C" strokeWidth={2} fill="none" />
       <path d="M-14 2 L18 2" stroke={C.trou} strokeWidth={8} strokeLinecap="round" />
     </g>
   );
@@ -127,7 +127,7 @@ function Figure({ x, outfit, mode, kind, stage, anim }: { x: number; outfit: Out
   const lean = mode === "walker" ? 8 : mode === "stick" ? 3 : mode === "stride" ? 4 : 2;
   return (
     <g transform={`translate(${x} 158)`}>
-      <ellipse cx={8} cy={104} rx={46} ry={6} fill="#0D1324" opacity=".08" />
+      <ellipse cx={8} cy={104} rx={46} ry={6} fill="#0E0F10" opacity=".08" />
       <g>
         {anim && <animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0" dur={`${dur / 2}s`} repeatCount="indefinite" />}
         <g transform={`translate(-4 -70) rotate(${lean}) translate(4 70)`}>
@@ -146,18 +146,18 @@ function Figure({ x, outfit, mode, kind, stage, anim }: { x: number; outfit: Out
       </g>
       {mode === "walker" && (
         <g className="ra-walker">
-          <path d="M36 -4 H88" stroke="#7D8AA8" strokeWidth={6} strokeLinecap="round" />
-          <path d="M40 -4 L34 104 M84 -4 L92 104" stroke="#9AA6C2" strokeWidth={6} strokeLinecap="round" />
-          <path d="M46 -4 L44 104 M78 -4 L82 104" stroke="#7D8AA8" strokeWidth={4} strokeLinecap="round" opacity=".7" />
-          <path d="M37 40 H90" stroke="#9AA6C2" strokeWidth={4} strokeLinecap="round" />
-          <rect x={30} y={-9} width={14} height={10} rx={4} fill="#1D4ED8" />
-          <circle cx={34} cy={104} r={4} fill="#1D4ED8" /><circle cx={92} cy={104} r={4} fill="#1D4ED8" />
+          <path d="M36 -4 H88" stroke="#A89E7D" strokeWidth={6} strokeLinecap="round" />
+          <path d="M40 -4 L34 104 M84 -4 L92 104" stroke="#C2B99A" strokeWidth={6} strokeLinecap="round" />
+          <path d="M46 -4 L44 104 M78 -4 L82 104" stroke="#A89E7D" strokeWidth={4} strokeLinecap="round" opacity=".7" />
+          <path d="M37 40 H90" stroke="#C2B99A" strokeWidth={4} strokeLinecap="round" />
+          <rect x={30} y={-9} width={14} height={10} rx={4} fill="#E7C121" />
+          <circle cx={34} cy={104} r={4} fill="#E7C121" /><circle cx={92} cy={104} r={4} fill="#E7C121" />
         </g>
       )}
       {mode === "stick" && (
         <g>
-          <path d="M44 -10 Q44 -18 36 -18" stroke="#1D4ED8" strokeWidth={6} strokeLinecap="round" fill="none" />
-          <path d="M44 -10 L48 104" stroke="#3B4A6B" strokeWidth={5} strokeLinecap="round" />
+          <path d="M44 -10 Q44 -18 36 -18" stroke="#E7C121" strokeWidth={6} strokeLinecap="round" fill="none" />
+          <path d="M44 -10 L48 104" stroke="#685F3E" strokeWidth={5} strokeLinecap="round" />
           <rect x={43} y={100} width={10} height={6} rx={2} fill="#101114" />
         </g>
       )}
@@ -166,41 +166,41 @@ function Figure({ x, outfit, mode, kind, stage, anim }: { x: number; outfit: Out
 }
 
 /* ---------- scenes ---------- */
-const Ground = ({ y = 262, tone = "#C9D3EA" }: { y?: number; tone?: string }) => <path d={`M0 ${y} H420`} stroke={tone} strokeWidth={2} />;
+const Ground = ({ y = 262, tone = "#E8E2CB" }: { y?: number; tone?: string }) => <path d={`M0 ${y} H420`} stroke={tone} strokeWidth={2} />;
 
 function Clinic({ kind, anim }: { kind: Kind; anim: boolean }) {
   return (
     <g>
-      <rect x={0} y={262} width={420} height={38} fill="#E9EEF8" />
+      <rect x={0} y={262} width={420} height={38} fill="#F7F5EA" />
       {/* light box with X-ray */}
       <g transform="translate(250 60)">
-        <rect width={130} height={150} rx={12} fill="#0D1324" />
-        <rect x={8} y={8} width={114} height={134} rx={7} fill="#16203A" />
+        <rect width={130} height={150} rx={12} fill="#0E0F10" />
+        <rect x={8} y={8} width={114} height={134} rx={7} fill="#322E1E" />
         {kind === "knee" ? (
-          <g fill="#DCE6FB" opacity=".92">
+          <g fill="#F9F4DE" opacity=".92">
             <path d="M48 8 V52 C48 64 36 66 35 74 C34 82 42 86 52 85 C58 84 62 81 65 79 C68 81 72 84 78 85 C88 86 96 82 95 74 C94 66 82 64 82 52 V8 Z" />
             <path d="M36 92 C36 88 94 88 94 92 L92 100 C89 108 80 111 78 118 V142 H52 V118 C50 111 41 108 38 100 Z" />
           </g>
         ) : (
-          <g fill="#DCE6FB" opacity=".92">
+          <g fill="#F9F4DE" opacity=".92">
             <path d="M14 20 C40 14 70 22 88 40 C92 50 84 58 72 54 C60 50 50 40 30 40 Z" />
             <circle cx={84} cy={64} r={14} />
             <path d="M80 76 L70 142 H84 L94 78 Z" />
           </g>
         )}
-        <circle cx={kind === "knee" ? 65 : 84} cy={kind === "knee" ? 88 : 64} r={16} fill="none" stroke="#8FB0FF" strokeWidth={2.5} strokeDasharray="4 4">
+        <circle cx={kind === "knee" ? 65 : 84} cy={kind === "knee" ? 88 : 64} r={16} fill="none" stroke="#F0D24C" strokeWidth={2.5} strokeDasharray="4 4">
           {anim && <animateTransform attributeName="transform" type="rotate" values={`0 ${kind === "knee" ? 65 : 84} ${kind === "knee" ? 88 : 64};360 ${kind === "knee" ? 65 : 84} ${kind === "knee" ? 88 : 64}`} dur="8s" repeatCount="indefinite" />}
         </circle>
-        <rect x={50} y={150} width={30} height={52} fill="#C9D3EA" />
+        <rect x={50} y={150} width={30} height={52} fill="#E8E2CB" />
       </g>
       {/* plant */}
       <g transform="translate(40 200)">
-        <path d="M10 62 L4 30 H36 L30 62 Z" fill="#fff" stroke="#C9D3EA" strokeWidth={2} />
-        <path d="M20 30 C10 10 2 6 -6 2 C6 0 16 8 20 22 C22 6 30 -4 42 -6 C34 2 26 12 22 30" fill="#9DB4EC" />
+        <path d="M10 62 L4 30 H36 L30 62 Z" fill="#fff" stroke="#E8E2CB" strokeWidth={2} />
+        <path d="M20 30 C10 10 2 6 -6 2 C6 0 16 8 20 22 C22 6 30 -4 42 -6 C34 2 26 12 22 30" fill="#ECDA9D" />
       </g>
       {/* chair + seated patient */}
       <g transform="translate(130 0)">
-        <path d="M0 200 H64 M6 200 V262 M58 200 V262 M0 200 V136" stroke="#9AA6C2" strokeWidth={6} strokeLinecap="round" fill="none" />
+        <path d="M0 200 H64 M6 200 V262 M58 200 V262 M0 200 V136" stroke="#C2B99A" strokeWidth={6} strokeLinecap="round" fill="none" />
         <g transform="translate(28 190)">
           {/* back leg */}
           <path d="M-4 0 L44 2" stroke={C.trouB} strokeWidth={20} strokeLinecap="round" />
@@ -220,9 +220,9 @@ function Clinic({ kind, anim }: { kind: Kind; anim: boolean }) {
       </g>
       {/* speech card */}
       <g transform="translate(176 40)" className="ra-bubble">
-        <rect width={64} height={40} rx={12} fill="#fff" stroke="#DCE1EA" strokeWidth={1.5} />
-        <path d="M14 40 L10 52 L26 40" fill="#fff" stroke="#DCE1EA" strokeWidth={1.5} />
-        <path d="M14 15 H50 M14 25 H40" stroke="#1D4ED8" strokeWidth={3} strokeLinecap="round" />
+        <rect width={64} height={40} rx={12} fill="#fff" stroke="#E9E7DD" strokeWidth={1.5} />
+        <path d="M14 40 L10 52 L26 40" fill="#fff" stroke="#E9E7DD" strokeWidth={1.5} />
+        <path d="M14 15 H50 M14 25 H40" stroke="#E7C121" strokeWidth={3} strokeLinecap="round" />
       </g>
     </g>
   );
@@ -231,44 +231,44 @@ function Clinic({ kind, anim }: { kind: Kind; anim: boolean }) {
 function Theatre({ kind, anim }: { kind: Kind; anim: boolean }) {
   return (
     <g>
-      <rect x={0} y={262} width={420} height={38} fill="#E9EEF8" />
+      <rect x={0} y={262} width={420} height={38} fill="#F7F5EA" />
       {/* monitor */}
       <g transform="translate(300 40)">
-        <rect width={92} height={64} rx={10} fill="#0D1324" />
+        <rect width={92} height={64} rx={10} fill="#0E0F10" />
         <path d="M8 34 H28 L34 20 L40 48 L46 26 L50 34 H84" stroke="#5EE0A0" strokeWidth={2.5} fill="none" strokeLinejoin="round" pathLength={1} className={anim ? "ra-ecg" : ""} />
-        <text x={84} y={20} textAnchor="end" fill="#8FB0FF" fontSize={11} fontWeight={600} fontFamily="Inter, sans-serif">72</text>
-        <path d="M46 64 V96 M30 96 H62" stroke="#9AA6C2" strokeWidth={4} strokeLinecap="round" />
+        <text x={84} y={20} textAnchor="end" fill="#F0D24C" fontSize={11} fontWeight={600} fontFamily="Inter, sans-serif">72</text>
+        <path d="M46 64 V96 M30 96 H62" stroke="#C2B99A" strokeWidth={4} strokeLinecap="round" />
       </g>
       {/* drip */}
       <g transform="translate(60 30)">
-        <path d="M10 0 V232 M-6 232 H26" stroke="#9AA6C2" strokeWidth={4} strokeLinecap="round" />
-        <path d="M0 14 H20" stroke="#9AA6C2" strokeWidth={3} strokeLinecap="round" />
-        <rect x={-2} y={18} width={24} height={40} rx={8} fill="#E3EAFB" stroke="#9DB4EC" strokeWidth={2} />
-        <path d="M10 58 V70" stroke="#9DB4EC" strokeWidth={2} />
-        <circle cx={10} cy={74} r={2.5} fill="#1D4ED8" className={anim ? "ra-drop" : ""} />
-        <path d="M10 80 C10 120 50 130 80 150" stroke="#9DB4EC" strokeWidth={2} fill="none" />
+        <path d="M10 0 V232 M-6 232 H26" stroke="#C2B99A" strokeWidth={4} strokeLinecap="round" />
+        <path d="M0 14 H20" stroke="#C2B99A" strokeWidth={3} strokeLinecap="round" />
+        <rect x={-2} y={18} width={24} height={40} rx={8} fill="#FAF5E4" stroke="#ECDA9D" strokeWidth={2} />
+        <path d="M10 58 V70" stroke="#ECDA9D" strokeWidth={2} />
+        <circle cx={10} cy={74} r={2.5} fill="#E7C121" className={anim ? "ra-drop" : ""} />
+        <path d="M10 80 C10 120 50 130 80 150" stroke="#ECDA9D" strokeWidth={2} fill="none" />
       </g>
       {/* bed */}
       <g transform="translate(70 150)">
-        <rect x={0} y={60} width={280} height={18} rx={6} fill="#fff" stroke="#C9D3EA" strokeWidth={2} />
-        <path d="M14 78 V112 M266 78 V112" stroke="#9AA6C2" strokeWidth={6} strokeLinecap="round" />
-        <circle cx={14} cy={112} r={5} fill="#1D4ED8" /><circle cx={266} cy={112} r={5} fill="#1D4ED8" />
-        <path d="M0 60 V20 Q0 10 10 10 H20 V60" fill="#E3EAFB" stroke="#C9D3EA" strokeWidth={2} />
-        <rect x={22} y={34} width={58} height={24} rx={12} fill="#F4F7FE" stroke="#DCE1EA" strokeWidth={1.5} />
+        <rect x={0} y={60} width={280} height={18} rx={6} fill="#fff" stroke="#E8E2CB" strokeWidth={2} />
+        <path d="M14 78 V112 M266 78 V112" stroke="#C2B99A" strokeWidth={6} strokeLinecap="round" />
+        <circle cx={14} cy={112} r={5} fill="#E7C121" /><circle cx={266} cy={112} r={5} fill="#E7C121" />
+        <path d="M0 60 V20 Q0 10 10 10 H20 V60" fill="#FAF5E4" stroke="#E8E2CB" strokeWidth={2} />
+        <rect x={22} y={34} width={58} height={24} rx={12} fill="#FEFCF5" stroke="#E9E7DD" strokeWidth={1.5} />
         {/* patient */}
         <circle cx={52} cy={26} r={16} fill={C.skin} />
         <path d="M36 26 C34 8 54 2 66 12 C58 12 50 14 46 22 C44 26 40 30 36 26 Z" fill={C.hair} />
         <path d="M58 24 Q62 26 66 24" stroke={C.skinB} strokeWidth={1.8} fill="none" strokeLinecap="round" />
-        <path d="M66 46 C90 32 140 36 160 40 C190 30 216 30 240 40 L262 46 L262 60 H66 Z" fill="#C7D6F8" />
-        <path d="M66 46 C90 32 140 36 160 40" stroke="#A9BFEF" strokeWidth={2} fill="none" />
+        <path d="M66 46 C90 32 140 36 160 40 C190 30 216 30 240 40 L262 46 L262 60 H66 Z" fill="#F6EDC9" />
+        <path d="M66 46 C90 32 140 36 160 40" stroke="#EFDFA9" strokeWidth={2} fill="none" />
         <path d="M110 40 Q140 44 170 40" stroke="#fff" strokeWidth={2} fill="none" opacity=".7" />
-        <g className={anim ? "ra-breathe" : ""}><path d="M72 50 C90 38 110 38 124 44" stroke="#B0C4F2" strokeWidth={10} strokeLinecap="round" fill="none" /></g>
+        <g className={anim ? "ra-breathe" : ""}><path d="M72 50 C90 38 110 38 124 44" stroke="#F1E2B1" strokeWidth={10} strokeLinecap="round" fill="none" /></g>
         {kind === "knee" ? <Glow x={196} y={34} /> : <Glow x={146} y={42} />}
       </g>
       {/* lamp */}
       <g transform="translate(180 0)">
-        <path d="M20 0 V30" stroke="#9AA6C2" strokeWidth={4} />
-        <path d="M-6 30 H46 L36 46 H4 Z" fill="#DCE6FB" stroke="#9DB4EC" strokeWidth={2} />
+        <path d="M20 0 V30" stroke="#C2B99A" strokeWidth={4} />
+        <path d="M-6 30 H46 L36 46 H4 Z" fill="#F9F4DE" stroke="#ECDA9D" strokeWidth={2} />
         <path d="M4 46 L-30 140 H70 L36 46 Z" fill="url(#ra-light)" opacity=".5" />
       </g>
     </g>
@@ -279,17 +279,17 @@ function Room({ variant }: { variant: "ward" | "home" | "clinic" | "park" | "cit
   if (variant === "ward")
     return (
       <g>
-        <rect x={0} y={262} width={420} height={38} fill="#E9EEF8" />
-        <rect x={40} y={40} width={110} height={120} rx={8} fill="#E3EAFB" stroke="#C9D3EA" strokeWidth={2} />
-        <path d="M95 40 V160 M40 100 H150" stroke="#C9D3EA" strokeWidth={2} />
+        <rect x={0} y={262} width={420} height={38} fill="#F7F5EA" />
+        <rect x={40} y={40} width={110} height={120} rx={8} fill="#FAF5E4" stroke="#E8E2CB" strokeWidth={2} />
+        <path d="M95 40 V160 M40 100 H150" stroke="#E8E2CB" strokeWidth={2} />
         <circle cx={124} cy={70} r={14} fill="#FFFFFF" opacity=".9" />
-        <path d="M270 262 V196 Q270 186 280 186 H380 Q390 186 390 196 V262" fill="#fff" stroke="#C9D3EA" strokeWidth={2} />
-        <path d="M300 186 V172 H360 V186" fill="none" stroke="#C9D3EA" strokeWidth={2} />
+        <path d="M270 262 V196 Q270 186 280 186 H380 Q390 186 390 196 V262" fill="#fff" stroke="#E8E2CB" strokeWidth={2} />
+        <path d="M300 186 V172 H360 V186" fill="none" stroke="#E8E2CB" strokeWidth={2} />
         {/* physio clipboard on wall */}
         <g transform="translate(330 60)">
-          <rect width={50} height={64} rx={6} fill="#fff" stroke="#C9D3EA" strokeWidth={2} />
-          <path d="M10 18 H40 M10 30 H34 M10 42 H38" stroke="#9DB4EC" strokeWidth={3} strokeLinecap="round" />
-          <path d="M10 52 l4 4 l8 -8" stroke="#1D4ED8" strokeWidth={3} fill="none" strokeLinecap="round" strokeLinejoin="round" />
+          <rect width={50} height={64} rx={6} fill="#fff" stroke="#E8E2CB" strokeWidth={2} />
+          <path d="M10 18 H40 M10 30 H34 M10 42 H38" stroke="#ECDA9D" strokeWidth={3} strokeLinecap="round" />
+          <path d="M10 52 l4 4 l8 -8" stroke="#E7C121" strokeWidth={3} fill="none" strokeLinecap="round" strokeLinejoin="round" />
         </g>
       </g>
     );
@@ -300,43 +300,43 @@ function Room({ variant }: { variant: "ward" | "home" | "clinic" | "park" | "cit
         <rect x={0} y={0} width={420} height={262} fill="#FBF8F3" opacity=".7" />
         {/* door */}
         <rect x={30} y={90} width={74} height={172} rx={4} fill="#fff" stroke="#DCD3C6" strokeWidth={2} />
-        <circle cx={92} cy={180} r={4} fill="#1D4ED8" />
+        <circle cx={92} cy={180} r={4} fill="#E7C121" />
         {/* sofa */}
         <g transform="translate(290 196)">
-          <rect x={0} y={18} width={120} height={36} rx={10} fill="#C7D6F8" />
-          <rect x={8} y={0} width={104} height={30} rx={10} fill="#DCE6FB" />
-          <path d="M12 54 V66 M108 54 V66" stroke="#9AA6C2" strokeWidth={5} strokeLinecap="round" />
+          <rect x={0} y={18} width={120} height={36} rx={10} fill="#F6EDC9" />
+          <rect x={8} y={0} width={104} height={30} rx={10} fill="#F9F4DE" />
+          <path d="M12 54 V66 M108 54 V66" stroke="#C2B99A" strokeWidth={5} strokeLinecap="round" />
         </g>
         {/* frame + lamp */}
         <rect x={310} y={90} width={70} height={50} rx={4} fill="#fff" stroke="#DCD3C6" strokeWidth={2} />
-        <path d="M318 132 L338 112 L352 124 L362 114 L374 132 Z" fill="#9DB4EC" />
+        <path d="M318 132 L338 112 L352 124 L362 114 L374 132 Z" fill="#ECDA9D" />
         <path d="M150 30 V70" stroke="#C9BFAF" strokeWidth={2} />
         <path d="M134 70 H166 L160 86 H140 Z" fill="#F3E3C3" />
         {/* bag */}
-        <g transform="translate(120 228)"><rect width={40} height={34} rx={6} fill="#1D4ED8" /><path d="M10 0 Q20 -14 30 0" stroke="#173FAE" strokeWidth={4} fill="none" /></g>
+        <g transform="translate(120 228)"><rect width={40} height={34} rx={6} fill="#E7C121" /><path d="M10 0 Q20 -14 30 0" stroke="#C9A417" strokeWidth={4} fill="none" /></g>
       </g>
     );
   if (variant === "clinic")
     return (
       <g>
-        <rect x={0} y={262} width={420} height={38} fill="#E9EEF8" />
+        <rect x={0} y={262} width={420} height={38} fill="#F7F5EA" />
         {/* calendar showing 15 */}
         <g transform="translate(300 50)">
-          <rect width={86} height={92} rx={12} fill="#fff" stroke="#C9D3EA" strokeWidth={2} />
-          <rect width={86} height={26} rx={12} fill="#1D4ED8" />
-          <rect y={14} width={86} height={12} fill="#1D4ED8" />
+          <rect width={86} height={92} rx={12} fill="#fff" stroke="#E8E2CB" strokeWidth={2} />
+          <rect width={86} height={26} rx={12} fill="#E7C121" />
+          <rect y={14} width={86} height={12} fill="#E7C121" />
           <text x={43} y={74} textAnchor="middle" fontFamily="Playfair Display, Georgia, serif" fontSize={36} fontWeight={600} fill="#101114">15</text>
           <circle cx={22} cy={13} r={3} fill="#fff" /><circle cx={64} cy={13} r={3} fill="#fff" />
         </g>
-        <path d="M40 120 H200" stroke="#DCE1EA" strokeWidth={10} strokeLinecap="round" />
-        <path d="M40 120 H130" stroke="#8FB0FF" strokeWidth={10} strokeLinecap="round" />
+        <path d="M40 120 H200" stroke="#E9E7DD" strokeWidth={10} strokeLinecap="round" />
+        <path d="M40 120 H130" stroke="#F0D24C" strokeWidth={10} strokeLinecap="round" />
         <text x={40} y={104} fontFamily="Inter, sans-serif" fontSize={11} fontWeight={600} fill="#4C5260" letterSpacing="1.5">KNEE BEND</text>
-        <path d="M330 262 V210 H392 V262" fill="#fff" stroke="#C9D3EA" strokeWidth={2} />
+        <path d="M330 262 V210 H392 V262" fill="#fff" stroke="#E8E2CB" strokeWidth={2} />
       </g>
     );
   return (
     <g>
-      <rect x={0} y={0} width={420} height={262} fill={variant === "city" ? "#EAF1FF" : "#EEF5FF"} />
+      <rect x={0} y={0} width={420} height={262} fill={variant === "city" ? "#FCF9ED" : "#FDFAF0"} />
       <circle cx={variant === "city" ? 340 : 320} cy={variant === "city" ? 54 : 70} r={26} fill="#FFE4A8" />
       <path d="M0 210 C80 180 160 200 230 190 C300 180 360 196 420 186 V262 H0 Z" fill="#DCEBDF" />
       <rect x={0} y={262} width={420} height={38} fill="#D7E4D7" />
@@ -351,7 +351,7 @@ function Room({ variant }: { variant: "ward" | "home" | "clinic" | "park" | "cit
         </g>
       ) : (
         <g>
-          <path d="M20 210 V140 H60 V210 M70 210 V110 H110 V210 M300 196 V128 H346 V196" fill="#DCE6FB" stroke="#C9D3EA" strokeWidth={2} />
+          <path d="M20 210 V140 H60 V210 M70 210 V110 H110 V210 M300 196 V128 H346 V196" fill="#F9F4DE" stroke="#E8E2CB" strokeWidth={2} />
           {[150, 170].map((y) => [30, 44, 80, 94].map((x) => <rect key={`${x}${y}`} x={x} y={y} width={8} height={10} fill="#fff" />))}
           <g className="ra-birds" fill="none" stroke="#4C5260" strokeWidth={2} strokeLinecap="round">
             <path d="M200 50 q6 -6 12 0 q6 -6 12 0" /><path d="M236 70 q5 -5 10 0 q5 -5 10 0" />
