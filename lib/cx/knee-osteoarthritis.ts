@@ -71,7 +71,7 @@ const d: Cx = {
       { tag: "Step 2", t: "Physio and pain relief", d: "A guided physio plan, plus pain gels or tablets for bad spells, used safely." },
       { tag: "Step 3", t: "Injections and braces", d: "A steroid injection can calm a flare for weeks. An unloader brace or walking stick can take pressure off." },
       { tag: "Step 4", t: "Partial knee replacement", d: "When wear is limited to one part of the knee, only that part is replaced.", href: "/treatments/partial-knee-replacement/" },
-      { tag: "Step 5", t: "Total knee replacement", d: "For advanced wear across the knee, when pain limits daily life.", href: "/treatments/total-knee-replacement/" },
+      { tag: "Step 5", t: "Total knee resurfacing", d: "For advanced wear across the knee, when pain limits daily life.", href: "/treatments/total-knee-replacement/" },
     ],
   },
   myths: {
@@ -115,7 +115,7 @@ const d: Cx = {
   ],
   related: [
     { href: "/treatments/partial-knee-replacement/", t: "Partial knee replacement", d: "When only one part of the knee is worn.", icon: "knee" },
-    { href: "/treatments/total-knee-replacement/", t: "Total knee replacement", d: "For advanced wear across the knee.", icon: "knee" },
+    { href: "/treatments/total-knee-replacement/", t: "Total knee resurfacing", d: "For advanced wear across the knee.", icon: "knee" },
     { href: "/conditions/meniscus-tear/", t: "Meniscus tear", d: "A common cause of knee pain that can look similar.", icon: "scope" },
   ],
   cta: { head: "Knee pain *slowing* you down?", lede: "Send a line about your knee and bring any X-rays. You will leave with a plan for your stage, starting with what you can do yourself.", topic: "knee arthritis" },

@@ -1,7 +1,7 @@
 // Data shape for every treatment page built on components/TreatmentPage.tsx.
 // Text with *word* renders that word as the italic cobalt accent.
 export type Pic = { src?: string; ph?: string; alt?: string; cap?: string }; // src = real photo in /images, ph = placeholder label
-export type Block = "what" | "explore" | "vs" | "fit" | "op" | "recovery" | "evidence" | "risks" | "doctor";
+export type Block = "what" | "explore" | "vs" | "fit" | "case" | "op" | "recovery" | "evidence" | "risks" | "doctor";
 export type Tx = {
   proc?: string; // schema.org procedureType, default "Surgical"
   slug: string; title: string; alt?: string[]; body: string; metaTitle: string; metaDesc: string;
@@ -15,6 +15,8 @@ export type Tx = {
     items: { id: string; t: string; tech: string; share: string; d: string; img: string }[] };
   vs?: { label: string; head: string; lede: string; a: string; b: string; art?: "knee"; pics?: [string, string];
     rows: { k: string; a: string; b: string; av: number; bv: number }[] };
+  case?: { label: string; head: string; lede: string; before: string; after: string; beforeAlt: string; afterAlt: string;
+    points: { icon: string; t: string; d: string }[]; note: string };
   fit: { label: string; head: string; lede: string; items: { icon: string; t: string; f: string; b: string }[];
     tests: (Pic & { t: string; d: string })[]; wa: string };
   op: { head: string; steps: { t: string; d: string; img: string }[]; end: string };

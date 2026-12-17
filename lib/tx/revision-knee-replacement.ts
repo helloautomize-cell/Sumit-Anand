@@ -123,8 +123,8 @@ const d: Tx = {
   ],
   related: [
     { href: "/treatments/revision-hip-replacement/", t: "Revision hip replacement", d: "Redoing a failed hip replacement.", icon: "revision" },
-    { href: "/treatments/total-knee-replacement/", t: "Total knee replacement", d: "The first knee replacement explained.", icon: "knee" },
-    { href: "/treatments/navigation-knee-replacement/", t: "Navigation-assisted knee replacement", d: "Computer-measured alignment for difficult knees.", icon: "scan" },
+    { href: "/treatments/total-knee-replacement/", t: "Total knee resurfacing", d: "The first knee replacement explained.", icon: "knee" },
+    { href: "/treatments/navigation-knee-replacement/", t: "Robot/navigation knee replacement", d: "Computer-measured alignment for difficult knees.", icon: "scan" },
   ],
   cta: { head: "Problem with a knee *replacement*?", lede: "Bring your old operation notes, implant details and every X-ray you have. You leave with a clear idea of what is wrong and what can be done.", topic: "a problem with my knee replacement" },
 };

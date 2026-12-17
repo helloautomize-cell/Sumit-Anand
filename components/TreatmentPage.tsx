@@ -4,6 +4,7 @@ import Reveal from "@/components/Reveal";
 import Icon from "@/components/Icon";
 import Ph from "@/components/Ph";
 import StatusChip from "@/components/StatusChip";
+import BeforeAfter from "@/components/BeforeAfter";
 import { acc } from "@/components/Acc";
 import { Count, Explore, FaqFilter, FitCards, Motion, OpTrack, Switch } from "@/components/Tx";
 import type { Block, Pic, Tx } from "@/lib/tx/types";
@@ -139,6 +140,26 @@ const blocks: Record<Block, (d: Tx) => React.ReactNode> = {
       <div className="wrap">
         <div className="sec-head" data-reveal><p className="label">{d.vs.label}</p><h2 className="h2">{acc(d.vs.head)}</h2><p className="lede">{d.vs.lede}</p></div>
         <div data-reveal><Switch d={d.vs} /></div>
+      </div>
+    </section>
+  ),
+  case: (d) => d.case && (
+    <section className="sec" id="case" key="case">
+      <div className="panel">
+        <div className="case">
+          <div data-reveal>
+            <p className="label on-dark">{d.case.label}</p>
+            <h2 className="h2 on-dark">{acc(d.case.head)}</h2>
+            <p className="on-dark-soft lede">{d.case.lede}</p>
+            <ul className="case-list">
+              {d.case.points.map((p) => <li key={p.t}><span><Icon name={p.icon} size={22} /></span><div className="on-dark-soft"><b>{p.t}</b>{p.d}</div></li>)}
+            </ul>
+            <p className="fine on-dark-soft" style={{ marginTop: 20 }}>{d.case.note}</p>
+          </div>
+          <div data-reveal="clip">
+            <BeforeAfter before={d.case.before} after={d.case.after} beforeAlt={d.case.beforeAlt} afterAlt={d.case.afterAlt} />
+          </div>
+        </div>
       </div>
     </section>
   ),

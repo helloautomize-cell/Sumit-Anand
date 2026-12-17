@@ -54,7 +54,7 @@ const questionLinks: [string, string][] = [
   ["When is knee pain worth seeing a surgeon for", "/conditions/knee-osteoarthritis/"],
   ["What is the difference between partial and total knee replacement", "/treatments/partial-knee-replacement/"],
   ["How long does a total knee replacement last", "/treatments/total-knee-replacement/"],
-  ["What does computer navigation do in knee replacement", "/treatments/navigation-knee-replacement/"],
+  ["What does robot/navigation do in knee replacement", "/treatments/navigation-knee-replacement/"],
   ["Why does a knee or hip replacement become painful years later", "/conditions/painful-joint-replacement/"],
   ["What happens in revision knee replacement", "/treatments/revision-knee-replacement/"],
   ["What is avascular necrosis of the hip", "/conditions/avascular-necrosis-hip/"],
@@ -137,7 +137,7 @@ function blogText(p: Post) {
 
 export function llmsTxt() {
   const treatments = [
-    { title: "Total knee replacement", href: "/treatments/total-knee-replacement/", summary: tkrSummary },
+    { title: "Total knee resurfacing", href: "/treatments/total-knee-replacement/", summary: tkrSummary },
     ...txPages.map((t) => ({ title: t.title, href: `/treatments/${t.slug}/`, summary: t.hero.lede })),
   ];
   const conditionItems = cxPages.map((c) => ({ title: c.title, href: `/conditions/${c.slug}/`, summary: c.hero.lede }));

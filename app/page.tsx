@@ -12,6 +12,9 @@ import Reveal from "@/components/Reveal";
 import Footer from "@/components/Footer";
 import HeroCreds from "@/components/HeroCreds";
 import Doctor from "@/components/Doctor";
+import MainProcedures from "@/components/MainProcedures";
+import WhyChoose from "@/components/WhyChoose";
+import FlexGallery from "@/components/FlexGallery";
 import { faqs, reads } from "@/lib/content";
 import { faqNode, graph, jsonLd, clinicRef, physicianRef, webpageNode } from "@/lib/schema";
 import { SITE_URL } from "@/lib/seo";
@@ -102,6 +105,20 @@ export default function Home() {
           </div>
         </section>
 
+        {/* MAIN PROCEDURES */}
+        <section className="sec mp-sec" id="main-procedures">
+          <div className="wrap">
+            <div className="sec-head split" data-reveal>
+              <div>
+                <p className="label">Three main procedures</p>
+                <h2 className="h2">The work he is <em>known</em> for.</h2>
+              </div>
+              <p className="lede">Most of Dr. Anand&apos;s operating time goes to three procedures. Start here if your problem is a worn knee, a worn hip or a torn ligament.</p>
+            </div>
+            <MainProcedures />
+          </div>
+        </section>
+
         {/* FINDER */}
         <section className="sec finder-sec" id="start">
           <div className="wrap">
@@ -111,6 +128,32 @@ export default function Home() {
               <p className="lede">Tap the joint, then the problem you notice most. You will see what it often means, what Dr. Anand checks, and where to read more.</p>
             </div>
             <div data-reveal><Finder /></div>
+          </div>
+        </section>
+
+        {/* WHY CHOOSE */}
+        <section className="sec paper-2 rounded-top" id="why">
+          <div className="wrap">
+            <div className="sec-head" data-reveal>
+              <p className="label">Why patients choose Dr. Anand</p>
+              <h2 className="h2">A knee replacement that keeps more of <em>you</em>.</h2>
+              <p className="lede">Total knee resurfacing is his minimally invasive way of doing a knee replacement. Scroll through what that means inside your knee.</p>
+            </div>
+            <WhyChoose />
+          </div>
+        </section>
+
+        {/* CROSS-LEGGED GALLERY */}
+        <section className="sec fg-sec" id="cross-legged">
+          <div className="wrap">
+            <div className="sec-head split" data-reveal>
+              <div>
+                <p className="label">After total knee resurfacing</p>
+                <h2 className="h2">Back to sitting <em>cross-legged</em>.</h2>
+              </div>
+              <p className="lede">Sitting on the floor matters in Indian homes, at prayer and at meals. These are Dr. Anand&apos;s own patients, after surgery.</p>
+            </div>
+            <FlexGallery />
           </div>
         </section>
 

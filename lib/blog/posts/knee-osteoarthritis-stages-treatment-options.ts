@@ -251,7 +251,7 @@ export const post: Post = {
     },
     {
       "t": "p",
-      "x": "In Dr. Anand's usual plan, total knee replacement takes about 1.5 to 2 hours under spinal anaesthesia, with a muscle-sparing approach where the knee allows. Computer navigation may be used for a badly bent knee or difficult alignment, to help balance the ligaments; it is a planning aid and does not guarantee a perfect result. These are practice details and not a promise for any one person."
+      "x": "In Dr. Anand's usual plan, total knee replacement takes about 1.5 to 2 hours under spinal anaesthesia, with a muscle-sparing approach where the knee allows. Robot/navigation may be used for a badly bent knee or difficult alignment, to help balance the ligaments; it is a planning aid and does not guarantee a perfect result. These are practice details and not a promise for any one person."
     },
     {
       "t": "p",

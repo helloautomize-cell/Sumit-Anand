@@ -86,7 +86,7 @@ export const post: Post = {
     },
     {
       "t": "p",
-      "x": "Dr. Anand's practice describes computer navigation as an option for badly bent knees or difficult alignment. It helps measure alignment during surgery and does not guarantee a perfect result. Read more about [navigation-assisted knee replacement accuracy](/answers/navigation-assisted-knee-replacement-accuracy/) and [partial or total knee replacement](/answers/partial-vs-total-knee-replacement/)."
+      "x": "Dr. Anand's practice describes robot/navigation as an option for badly bent knees or difficult alignment. It helps measure alignment during surgery and does not guarantee a perfect result. Read more about [robot/navigation knee replacement accuracy](/answers/navigation-assisted-knee-replacement-accuracy/) and [partial or total knee replacement](/answers/partial-vs-total-knee-replacement/)."
     },
     {
       "t": "h2",
@@ -161,7 +161,7 @@ export const post: Post = {
       "kind": "Answer"
     },
     {
-      "t": "Navigation-assisted knee replacement accuracy",
+      "t": "Robot/navigation knee replacement accuracy",
       "href": "/answers/navigation-assisted-knee-replacement-accuracy/",
       "kind": "Answer"
     }

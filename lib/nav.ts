@@ -4,9 +4,9 @@ export type NavGroup = { t: string; href: string; icon: string; items: NavItem[]
 
 export const treatmentGroups: NavGroup[] = [
   { t: "Knee", href: "/knee/", icon: "knee", items: [
-    { href: "/treatments/total-knee-replacement/", t: "Total knee replacement", d: "New surfaces for a worn knee", icon: "tkr" },
+    { href: "/treatments/total-knee-replacement/", t: "Total knee resurfacing", d: "Less bone cut, high-flex knee", icon: "tkr" },
     { href: "/treatments/partial-knee-replacement/", t: "Partial knee replacement", d: "Replace only the worn part", icon: "pkr" },
-    { href: "/treatments/navigation-knee-replacement/", t: "Navigation knee replacement", d: "Computer-guided alignment", icon: "nav" },
+    { href: "/treatments/navigation-knee-replacement/", t: "Robot/navigation knee replacement", d: "Computer-guided alignment", icon: "nav" },
     { href: "/treatments/revision-knee-replacement/", t: "Revision knee replacement", d: "Redoing a failed knee", icon: "rkr" },
   ] },
   { t: "Hip", href: "/hip/", icon: "hip", items: [
@@ -19,6 +19,7 @@ export const treatmentGroups: NavGroup[] = [
     { href: "/treatments/meniscus-repair/", t: "Meniscus repair", d: "Save the knee's cushion", icon: "men" },
     { href: "/treatments/arthroscopy/", t: "Knee arthroscopy", d: "Keyhole surgery", icon: "scope" },
     { href: "/treatments/sports-medicine/", t: "Sports injury care", d: "Rehab and return to play", icon: "sport" },
+    { href: "/athletes/", t: "Professional athletes", d: "Synthetic graft ACL and LET", icon: "acl" },
   ] },
 ];
 

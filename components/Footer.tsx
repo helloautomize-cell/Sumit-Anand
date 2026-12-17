@@ -20,7 +20,8 @@ export default function Footer() {
             <nav aria-label="Treatments">
               <p className="label">Knee and hip</p>
               <ul>
-                <li><a href="/treatments/total-knee-replacement/">Total knee replacement</a></li>
+                <li><a href="/treatments/total-knee-replacement/">Total knee resurfacing</a></li>
+                <li><a href="/treatments/navigation-knee-replacement/">Robot/navigation knee replacement</a></li>
                 <li><a href="/treatments/partial-knee-replacement/">Partial knee replacement</a></li>
                 <li><a href="/treatments/total-hip-replacement/">Total hip replacement</a></li>
                 <li><a href="/treatments/revision-knee-replacement/">Revision surgery</a></li>
@@ -33,6 +34,7 @@ export default function Footer() {
                 <li><a href="/treatments/meniscus-repair/">Meniscus repair</a></li>
                 <li><a href="/treatments/arthroscopy/">Arthroscopy</a></li>
                 <li><a href="/treatments/sports-medicine/">Sports injury care</a></li>
+                <li><a href="/athletes/">Professional athletes</a></li>
               </ul>
             </nav>
             <nav aria-label="Conditions">
@@ -52,6 +54,7 @@ export default function Footer() {
                 <li><a href="/blog/">Blog: guides for patients</a></li>
                 <li><a href="/answers/">Answers to common questions</a></li>
                 <li><a href="/plan-your-visit/">Plan your visit</a></li>
+                <li><a href="/international-patients/">International patients</a></li>
                 <li><a href="/contact/">Contact</a></li>
                 <li><a href="/privacy/">Privacy Policy</a></li>
                 <li><a href="/terms/">Terms of Use</a></li>

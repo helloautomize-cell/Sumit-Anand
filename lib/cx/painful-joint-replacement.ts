@@ -116,7 +116,7 @@ const d: Cx = {
   related: [
     { href: "/treatments/revision-knee-replacement/", t: "Revision knee replacement", d: "Redoing a failed knee replacement.", icon: "revision" },
     { href: "/treatments/revision-hip-replacement/", t: "Revision hip replacement", d: "Redoing a failed hip replacement.", icon: "revision" },
-    { href: "/treatments/total-knee-replacement/", t: "Total knee replacement", d: "How the first operation is done.", icon: "knee" },
+    { href: "/treatments/total-knee-replacement/", t: "Total knee resurfacing", d: "How the first operation is done.", icon: "knee" },
   ],
   cta: { head: "Your replacement *still* hurts?", lede: "Send your X-ray and a line about the pain on WhatsApp. You will get a clear plan to find the cause.", topic: "pain after a joint replacement" },
 };

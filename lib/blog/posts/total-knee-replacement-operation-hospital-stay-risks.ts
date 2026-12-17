@@ -119,7 +119,7 @@ export const post: Post = {
     },
     {
       "t": "p",
-      "x": "For a badly bent knee or difficult alignment, computer navigation may be used. Navigation uses a computer to help measure alignment and balance the ligaments during surgery. It is a planning aid, it is not robotic surgery, and no technology guarantees a perfect result. Our Answers page on [navigation-assisted knee replacement accuracy](/answers/navigation-assisted-knee-replacement-accuracy/) gives more detail."
+      "x": "For a badly bent knee or difficult alignment, robot/navigation may be used. Robot/navigation uses a computer to help measure alignment and balance the ligaments during surgery. The surgeon stays in control, and no technology guarantees a perfect result. Our Answers page on [robot/navigation knee replacement accuracy](/answers/navigation-assisted-knee-replacement-accuracy/) gives more detail."
     },
     {
       "t": "h2",
@@ -168,11 +168,11 @@ export const post: Post = {
     {
       "t": "h2",
       "id": "does-a-minimally-invasive-or-navigated-operation",
-      "x": "Does a \"minimally invasive\" or navigated operation change the result?"
+      "x": "Does a \"minimally invasive\" or robot/navigation operation change the result?"
     },
     {
       "t": "p",
-      "x": "You may see these terms in advertisements. Minimally invasive knee replacement generally means a smaller cut or less disturbance of the muscles around the knee, and a muscle-sparing approach is used where the knee allows. A smaller cut is not automatically better if it makes the implants harder to position well. Computer navigation helps measure alignment and balance the ligaments, and the practice uses it for badly bent knees or difficult alignment. Neither guarantees a better outcome for every person, and the practice states that studies have not shown robotic surgery to last longer or feel better than careful standard surgery. See [minimally invasive vs traditional knee replacement](/answers/minimally-invasive-vs-traditional-knee-replacement/) for more detail."
+      "x": "You may see these terms in advertisements. Minimally invasive knee replacement generally means a smaller cut or less disturbance of the muscles around the knee, and a muscle-sparing approach is used where the knee allows. A smaller cut is not automatically better if it makes the implants harder to position well. Robot/navigation helps measure alignment and balance the ligaments, and the practice uses it for badly bent knees or difficult alignment. Neither guarantees a better outcome for every person; the plan for your knee matters more than any single tool. See [minimally invasive vs traditional knee replacement](/answers/minimally-invasive-vs-traditional-knee-replacement/) for more detail."
     },
     {
       "t": "h2",

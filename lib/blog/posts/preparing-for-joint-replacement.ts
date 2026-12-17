@@ -219,7 +219,7 @@ export const post: Post = {
   related: [
     { t: "How long does it take to recover from knee replacement?", href: "/answers/knee-replacement-recovery-time/", kind: "Answer" },
     { t: "Can I sit on the floor or squat after knee replacement?", href: "/answers/sitting-on-floor-after-knee-replacement/", kind: "Answer" },
-    { t: "Total knee replacement", href: "/treatments/total-knee-replacement/", kind: "Treatment" },
+    { t: "Total knee resurfacing", href: "/treatments/total-knee-replacement/", kind: "Treatment" },
     { t: "Total hip replacement", href: "/treatments/total-hip-replacement/", kind: "Treatment" },
     { t: "Plan your visit", href: "/plan-your-visit/", kind: "Guide" },
   ],

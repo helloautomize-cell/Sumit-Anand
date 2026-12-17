@@ -11,8 +11,8 @@ export const services: Service[] = [
   {
     slug: "total-knee-replacement",
     group: "Knee",
-    title: "Total knee replacement",
-    line: "The worn surfaces of the whole knee are capped with metal and a smooth plastic insert, keeping your own ligaments wherever they are healthy.",
+    title: "Total knee resurfacing",
+    line: "Dr. Anand's minimally invasive knee replacement. Only thin layers of worn surface are replaced, the posterior cruciate ligament is kept and a high-flex implant lets the knee bend deeply.",
     often: ["Knee arthritis", "Bow legs", "Pain on stairs", "Night pain"],
     path: ["Standing X-rays, fitness check", "1.5 to 2 hours, spinal anaesthesia", "Walking with support from day 1"],
   },
@@ -27,7 +27,7 @@ export const services: Service[] = [
   {
     slug: "navigation-knee-replacement",
     group: "Knee",
-    title: "Computer-navigated knee replacement",
+    title: "Robot/navigation knee replacement",
     line: "A navigation system measures the leg's alignment during surgery, so each cut and the ligament balance can be checked and adjusted as the surgeon goes.",
     often: ["Marked deformity", "Previous fracture near the knee", "Alignment planning"],
     path: ["Long-leg alignment planning", "Live measurements in theatre", "Same recovery path as a total knee"],
@@ -323,7 +323,7 @@ export const faqs = [
 
 export const reads = [
   { tag: "Knee", title: "When does a meniscus tear need surgery", mins: 6, art: "meniscus", href: "/conditions/meniscus-tear/" },
-  { tag: "Knee replacement", title: "Is robotic knee replacement really better", mins: 7, art: "robot", href: "/treatments/navigation-knee-replacement/" },
+  { tag: "Knee replacement", title: "Robot/navigation knee replacement: when it helps most", mins: 7, art: "robot", href: "/treatments/navigation-knee-replacement/" },
   { tag: "Joint pain", title: "When does joint pain need medical attention", mins: 5, art: "pain", href: "/conditions/knee-osteoarthritis/" },
 ];
 

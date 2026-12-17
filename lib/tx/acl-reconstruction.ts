@@ -17,7 +17,7 @@ const d: Tx = {
     kept: { t: "What the plan aims for", items: ["A stable knee for turning and landing", "Protection for the meniscus and cartilage", "A safe, tested return to sport", "Lower risk of a second injury"] },
     stat: { n: 9, suffix: "+", t: "months before cutting and contact sport, to lower the risk of re-injury" },
   },
-  ribbon: ["Keyhole surgery, 3 to 4 small cuts", "Day care or one night", "Graft from your own tendon", "Walking with crutches the same day", "Running at around 3 to 4 months", "Sport at 9 to 12 months, once tests are passed"],
+  ribbon: ["Keyhole surgery, 3 to 4 small cuts", "Day care or one night", "Own-tendon or synthetic graft", "Walking with crutches the same day", "Running at around 3 to 4 months", "Sport at 9 to 12 months, once tests are passed"],
   order: ["what", "vs", "explore", "fit", "op", "recovery", "evidence", "risks", "doctor"],
   what: {
     head: "Rebuilding the knee's *steering* ligament.",
@@ -39,11 +39,12 @@ const d: Tx = {
     ],
   },
   explore: {
-    label: "Graft choices", head: "Which tendon becomes your new *ACL*?", lede: "Each graft has strengths. The choice depends on your sport, age, knee shape and any previous surgery.",
+    label: "Graft choices", head: "Which graft becomes your new *ACL*?", lede: "Each graft has strengths. The choice depends on your sport, age, knee shape and any previous surgery.",
     caption: "ACL graft options",
     items: [
       { id: "ham", t: "Hamstring tendons", tech: "Semitendinosus and gracilis", share: "Very widely used", d: "Two tendons from the inner back of the thigh are folded into a strong graft. The cut is small and kneeling is usually comfortable afterwards. Hamstring strength takes some months to fully return.", img: "Folded hamstring tendon graft before passing" },
       { id: "bptb", t: "Patellar tendon", tech: "Bone-patellar tendon-bone", share: "Often chosen for high-demand athletes", d: "The middle third of the tendon below the kneecap is taken with a small block of bone at each end, which heals strongly into the tunnels. Kneeling can be uncomfortable for some time afterwards.", img: "Patellar tendon graft with bone blocks" },
+      { id: "syn", t: "Synthetic graft", tech: "Artificial ligament", share: "Chosen for some athletes", d: "A strong artificial ligament made of medical-grade fibres replaces the torn ACL. No tendon is taken from your leg, so there is no donor-site pain or weakness, and suitable patients can often follow a faster early rehab. It suits fresh tears best and is not right for every knee. Often combined with LET for pivoting sport.", img: "Synthetic ACL graft before it is passed into the knee" },
       { id: "quad", t: "Quadriceps tendon", tech: "Quadriceps tendon graft", share: "Increasingly used", d: "A strip of the thick tendon above the kneecap gives a large, strong graft with less kneeling pain. It is a good option for revision surgery or when hamstrings are small.", img: "Quadriceps tendon graft being prepared" },
     ],
   },
@@ -113,6 +114,8 @@ const d: Tx = {
     text: "Dr. Sumit Anand treats sports injuries alongside joint replacement, with keyhole surgery for the ACL and meniscus. He teaches arthroscopy as IRCAD faculty and trained at AIIMS, New Delhi, and in fellowships in the USA, Germany and Switzerland. He plans your surgery and your return to sport together.",
   },
   faqs: [
+    { q: "What is LET, and do I need it?", a: "LET (lateral extra-articular tenodesis) adds a small strip of tissue on the outer side of the knee to control twisting. In a large trial of young, high-risk athletes, adding LET to ACL reconstruction lowered the rate of graft failure. It is often advised for pivoting sport, a very loose knee or a repeat tear." },
+    { q: "Is a synthetic (artificial) ACL graft a good option?", a: "For some patients, yes. No tendon is taken from your leg, and a faster early rehab is often possible. It works best for a fresh tear and is not suitable for every knee. Dr. Anand explains whether your knee suits a synthetic or an own-tendon graft." },
     { q: "Can a torn ACL heal by itself?", a: "A completely torn ACL usually does not heal back in a way that restores stability. Some partial tears and some people with lower demands do well with rehab alone. The examination, MRI and how the knee behaves decide." },
     { q: "How soon after the injury should surgery be done?", a: "Most surgeons wait until the swelling has settled, the knee straightens fully and the thigh muscle is working, usually a few weeks. A locked knee from a meniscus tear may need earlier surgery." },
     { q: "When can I return to football or badminton?", a: "Usually at 9 to 12 months, once strength and hop tests are close to the other leg and you are confident. Returning earlier raises the risk of tearing the graft or the other knee." },
@@ -123,6 +126,7 @@ const d: Tx = {
     { q: "Is it covered by insurance?", a: "Most health insurance policies cover ACL reconstruction for a torn ligament. The hospital gives a written estimate after your consultation." },
   ],
   related: [
+    { href: "/athletes/", t: "Professional athletes", d: "Synthetic graft and LET for pivoting sport.", icon: "sport" },
     { href: "/treatments/meniscus-repair/", t: "Meniscus repair", d: "Saving the knee's shock absorber.", icon: "scope" },
     { href: "/treatments/arthroscopy/", t: "Knee arthroscopy", d: "What keyhole surgery can and cannot fix.", icon: "scope" },
     { href: "/treatments/sports-medicine/", t: "Sports injury care", d: "Rehab, prevention and return to sport.", icon: "sport" },

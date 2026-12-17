@@ -13,16 +13,16 @@ import { askWa, bookWa, img, site } from "@/lib/site";
 const path = "/treatments/total-knee-replacement/";
 const url = abs(path);
 export const metadata: Metadata = {
-  title: "Total Knee Replacement in Gurugram | Dr. Sumit Anand",
+  title: "Total Knee Resurfacing (Knee Replacement) in Gurugram | Dr. Sumit Anand",
   description: "Total knee replacement explained: who it is for, the surgery, recovery week by week and risks. Dr. Sumit Anand, MS (Ortho), FACS, Apollo Spectra, Sector 82, Gurugram.",
   alternates: { canonical: url },
-  ...socialMeta("Total Knee Replacement in Gurugram | Dr. Sumit Anand", "Total knee replacement explained: who it is for, the surgery, recovery week by week and risks. Dr. Sumit Anand, MS (Ortho), FACS, Apollo Spectra, Sector 82, Gurugram.", path),
+  ...socialMeta("Total Knee Resurfacing (Knee Replacement) in Gurugram | Dr. Sumit Anand", "Total knee replacement explained: who it is for, the surgery, recovery week by week and risks. Dr. Sumit Anand, MS (Ortho), FACS, Apollo Spectra, Sector 82, Gurugram.", path),
 };
 
 const jsonLd = graph([
   webpageNode({
     path,
-    name: "Total Knee Replacement in Gurugram | Dr. Sumit Anand",
+    name: "Total Knee Resurfacing (Knee Replacement) in Gurugram | Dr. Sumit Anand",
     description: "Total knee replacement explained: who it is for, the surgery, recovery week by week and risks.",
     type: "MedicalWebPage",
     lastReviewed: "2026-12-02",
@@ -32,15 +32,15 @@ const jsonLd = graph([
   {
     "@type": "SurgicalProcedure",
     "@id": `${url}#procedure`,
-    name: "Total knee replacement",
-    alternateName: "Total knee arthroplasty",
+    name: "Total knee resurfacing",
+    alternateName: ["Total knee replacement", "Total knee arthroplasty"],
     url,
     bodyLocation: "Knee",
   },
   breadcrumbNode([
     { name: "Home", path: "/" },
     { name: "Treatments", path: "/treatments/" },
-    { name: "Total knee replacement", path },
+    { name: "Total knee resurfacing", path },
   ], `${url}#breadcrumb`),
   faqNode(tkrFaqs, `${url}#faq`),
 ]);
@@ -66,14 +66,14 @@ export default function TotalKnee() {
         <section className="svc-hero">
           <div className="wrap">
             <nav className="crumbs" aria-label="Breadcrumb">
-              <ol><li><a href="/">Home</a></li><li><a href="/treatments/">Treatments</a></li><li aria-current="page">Total knee replacement</li></ol>
+              <ol><li><a href="/">Home</a></li><li><a href="/treatments/">Treatments</a></li><li aria-current="page">Total knee resurfacing</li></ol>
             </nav>
             <div className="svc-hero-grid">
               <div>
                 <p className="label eyebrow"><span className="ey-dot" aria-hidden="true" />Knee · Joint replacement</p>
-                <h1 className="h1 svc-h1">Total knee <em>replacement</em>.</h1>
+                <h1 className="h1 svc-h1">Total knee <em>resurfacing</em>.</h1>
                 <p className="lede">
-                  A total knee replacement resurfaces a knee worn out by arthritis with metal and a smooth plastic insert. It is for people whose knee pain keeps limiting walking, stairs or sleep after medicines, exercises and other steps have stopped helping. Dr. Sumit Anand plans each knee on standing X-rays and operates at Apollo Spectra Hospital, Sector 82, Gurugram.
+                  Total knee resurfacing is Dr. Anand's minimally invasive way of doing a total knee replacement. Only thin layers of worn surface are replaced with metal and a smooth plastic insert, using a cruciate-retaining, high-flex implant and a muscle-sparing approach. It is for people whose knee pain keeps limiting walking, stairs or sleep after medicines, exercises and other steps have stopped helping. Dr. Sumit Anand plans each knee on standing X-rays and operates at Apollo Spectra Hospital, Sector 82, Gurugram.
                 </p>
                 <div className="cta-row">
                   <a className="btn btn-primary btn-split" href={bookWa} target="_blank" rel="noopener">Book on WhatsApp <span className="ico"><Arrow /></span></a>

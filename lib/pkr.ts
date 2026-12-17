@@ -85,13 +85,13 @@ export const faqs = [
   { q: "Can a partial knee be changed to a total knee later?", a: "Yes. Because healthy bone was kept the first time, converting a partial knee to a total knee is usually more straightforward than redoing a total knee. Results after conversion are generally good, though not always quite as good as a first total knee." },
   { q: "Will I be able to sit cross-legged or squat?", a: "Partial knees often bend further than total knees, and some people do sit on the floor again. Deep squatting and sitting cross-legged for long periods put heavy load on the implant, so Dr. Anand discusses what is sensible for your knee rather than giving one rule for everyone." },
   { q: "Am I too young or too heavy for a partial knee?", a: "Older guidance set strict limits on age and weight. Newer evidence shows many younger and heavier people do well when the knee itself is suitable. Your activity level, weight and expectations are discussed openly, because they affect how long any implant lasts." },
-  { q: "Is the operation done with a robot or computer?", a: "Partial knees are done with precise instrument guides, and some surgeons add computer navigation or a robotic arm. What matters most is correct patient selection and accurate placement. Ask Dr. Anand which method he plans for your knee and why." },
+  { q: "Is the operation done with a robot or computer?", a: "Partial knees are done with precise instrument guides, and some surgeons add robot/navigation or a robotic arm. What matters most is correct patient selection and accurate placement. Ask Dr. Anand which method he plans for your knee and why." },
   { q: "How painful is the recovery?", a: "Most people find the pain after a partial knee milder and shorter than after a total knee. A nerve block, regular tablets, ice and early walking keep it manageable. Night aching can last a few weeks and settles gradually." },
   { q: "What does a partial knee replacement cost, and does insurance cover it?", a: "The cost depends on the implant, the room category and your insurance. Most health insurance policies cover knee replacement when it is medically needed. The hospital gives a written estimate after your consultation, so you know the figure before deciding." },
 ];
 
 export const related = [
-  { href: "/treatments/total-knee-replacement/", t: "Total knee replacement", d: "When wear is spread across the knee.", icon: "knee" },
-  { href: "/treatments/navigation-knee-replacement/", t: "Navigation-assisted knee replacement", d: "Computer-measured alignment for difficult knees.", icon: "scan" },
+  { href: "/treatments/total-knee-replacement/", t: "Total knee resurfacing", d: "When wear is spread across the knee.", icon: "knee" },
+  { href: "/treatments/navigation-knee-replacement/", t: "Robot/navigation knee replacement", d: "Computer-measured alignment for difficult knees.", icon: "scan" },
   { href: "/knee/", t: "Knee care overview", d: "Every knee treatment, in the order they are tried.", icon: "route" },
 ];

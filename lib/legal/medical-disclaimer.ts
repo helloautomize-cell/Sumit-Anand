@@ -45,7 +45,7 @@ const d: LegalPageData = {
       id: "medicines-and-devices",
       title: "Medicines, injections and implants",
       paras: [
-        "This website does not promote a medicine brand, injection product or implant brand. References to types of treatment, such as physiotherapy, injections, partial replacement or navigation-assisted surgery, are educational.",
+        "This website does not promote a medicine brand, injection product or implant brand. References to types of treatment, such as physiotherapy, injections, partial replacement or robot/navigation-assisted surgery, are educational.",
         "A treatment mentioned on the site may not be suitable or available for every patient. The final choice is made after consultation, clinical assessment and informed consent.",
       ],
     },

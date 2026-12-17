@@ -95,7 +95,7 @@ export const treats = [
   {
     id: "knee", icon: "knee", label: "Knee",
     lead: "Knee arthritis is the most common reason people see him. Most start with exercises and medicines; some go on to replacement.",
-    items: ["Knee osteoarthritis", "Total knee replacement", "Partial (unicondylar) knee replacement", "Computer-navigated knee replacement", "Bow legs and knock knees from arthritis", "Knee pain that has not settled with medicines"],
+    items: ["Knee osteoarthritis", "Total knee replacement", "Partial (unicondylar) knee replacement", "Robot/navigation knee replacement", "Bow legs and knock knees from arthritis", "Knee pain that has not settled with medicines"],
   },
   {
     id: "hip", icon: "hip", label: "Hip",
@@ -116,7 +116,7 @@ export const treats = [
 
 export type Pub = { y: string; t: string; j: string; tag: "Knee" | "Hip" | "Trauma" | "Case report" };
 export const pubs: Pub[] = [
-  { y: "2024", t: "Influence of preoperative deformity on flexion gap asymmetry in measured resection technique: a theoretical study in navigated gap-balancing total knee arthroplasties for varus knee osteoarthritis", j: "J Am Acad Orthop Surg Glob Res Rev", tag: "Knee" },
+  { y: "2024", t: "Influence of preoperative deformity on flexion gap asymmetry in measured resection technique: a theoretical study in robot/navigation gap-balancing total knee arthroplasties for varus knee osteoarthritis", j: "J Am Acad Orthop Surg Glob Res Rev", tag: "Knee" },
   { y: "2023", t: "Cruciate-retaining total knee arthroplasty has a better 10-year survival than posterior-stabilized total knee arthroplasty: a systematic review and meta-analysis", j: "Journal of Experimental Orthopaedics, 10:19", tag: "Knee" },
   { y: "2020", t: "Letter to the Editor: Age and prosthetic design as risk factors for secondary patella resurfacing", j: "Journal of Arthroplasty, 35(10)", tag: "Knee" },
   { y: "2019", t: "A novel single myocapsular sleeve (SMS) repair technique to reduce dislocation in posterior approach to the hip: a clinico-radiographic study", j: "Journal of Clinical Orthopaedics and Trauma", tag: "Hip" },

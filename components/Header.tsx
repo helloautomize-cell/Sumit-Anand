@@ -85,6 +85,7 @@ export default function Header() {
           </p>
           <p className="u-mid">{site.hoursText}</p>
           <p className="u-right">
+            <a href="/international-patients/" className="u-intl">International patients</a>
             <a href={`tel:${site.phoneTel}`}>{site.phoneDisplay}</a>
             <span className="textsize" role="group" aria-label="Text size">
               <button aria-pressed={!big} onClick={() => setBig(false)}>A</button>
@@ -165,7 +166,7 @@ export default function Header() {
             <ul>{conditions.map((it, i) => <Item key={it.href} it={it} i={i} onGo={close} />)}</ul>
           </details>
           <ul className="sh-plain">
-            {plain.map((l) => <li key={l.href}><a href={l.href} onClick={close}>{l.label}</a></li>)}
+            {[...plain, { href: "/international-patients/", label: "International patients" }].map((l) => <li key={l.href}><a href={l.href} onClick={close}>{l.label}</a></li>)}
           </ul>
         </div>
         <div className="sheet-foot">
