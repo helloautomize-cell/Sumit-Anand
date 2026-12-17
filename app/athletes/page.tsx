@@ -29,7 +29,7 @@ const compare = [
   { k: "Tendon taken from your leg", a: "Yes: hamstring, patellar or quadriceps", b: "No", av: 80, bv: 10 },
   { k: "Donor-site pain or weakness", a: "Possible for some months", b: "None", av: 60, bv: 5 },
   { k: "Early rehab", a: "Protected while the graft heals", b: "Often faster in suitable knees", av: 45, bv: 80 },
-  { k: "Best suited to", a: "Most tears, including old ones", b: "Fresh tears with a healthy ACL stump", av: 85, bv: 55 },
+  { k: "Suits", a: "Most tears, including old ones", b: "Fresh tears with a healthy ACL stump", av: 85, bv: 55 },
   { k: "Long-term research", a: "Decades of data", b: "Fewer long-term studies", av: 90, bv: 50 },
 ];
 
@@ -43,7 +43,7 @@ const rts = [
 
 const faqs = [
   { q: "What is a synthetic ACL graft?", a: "It is an artificial ligament made of strong medical-grade fibres. It replaces the torn ACL without taking a tendon from your own leg, so there is no donor-site pain or weakness." },
-  { q: "Who is suited to a synthetic graft?", a: "It works best for a fresh tear where the remaining ACL tissue is healthy, often in athletes who want to avoid a tendon harvest. It is not right for every knee. Dr. Anand explains whether your knee suits a synthetic or an own-tendon graft after examining you and reviewing your MRI." },
+  { q: "Who is suited to a synthetic graft?", a: "It suits a fresh tear where the remaining ACL tissue is healthy, often in athletes who want to avoid a tendon harvest. It is not right for every knee. Dr. Anand explains whether your knee suits a synthetic or an own-tendon graft after examining you and reviewing your MRI." },
   { q: "What is LET?", a: "LET (lateral extra-articular tenodesis) uses a narrow strip of the iliotibial band on the outer side of the knee, re-anchored to the thigh bone. It controls the twisting movement that strains a new ACL." },
   { q: "Does LET lower the risk of a re-tear?", a: "In a large randomised trial of young, high-risk patients (the STABILITY study, 2020), adding LET to ACL reconstruction lowered the graft rupture rate from about 11 in 100 to about 4 in 100. It is most often advised for pivoting sport, a very loose knee or a repeat tear." },
   { q: "When can I play again?", a: "When you pass the return-to-sport tests: strength, hop and movement tests close to the other leg, plus confidence on the field. Some athletes with a synthetic graft get there sooner; others need longer. Dr. Anand and your physio decide together, never by the calendar alone." },

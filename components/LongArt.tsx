@@ -84,9 +84,9 @@ const arts: Record<string, (p: string) => React.ReactNode> = {
         const tone = i < 2 ? "#F1EDDF" : i < 6 ? "#E7C121" : i === 14 ? "#0E0F10" : "#FBF4C4";
         return <rect key={i} x={x} y={y} width="34" height="44" rx="8" fill={tone} className="la-pop" style={{ animationDelay: `${i * 40}ms` }} />;
       })}
-      <text x="117" y="162" textAnchor="middle" fontSize="10" fill="#111" fontWeight="700">TESTS</text>
-      <text x="201" y="162" textAnchor="middle" fontSize="10" fill="#111" fontWeight="700">SURGERY</text>
-      <text x="117" y="270" textAnchor="middle" fontSize="10" fill="#E7C121" fontWeight="700">REVIEW</text>
+      <text x="117" y="162" textAnchor="middle" fontSize="7" fill="#111" fontWeight="700">TESTS</text>
+      <text x="201" y="162" textAnchor="middle" fontSize="7" fill="#111" fontWeight="700">SURGERY</text>
+      <text x="117" y="270" textAnchor="middle" fontSize="7" fill="#E7C121" fontWeight="700">REVIEW</text>
     </>
   ),
   video: (p) => (

@@ -1,46 +1,165 @@
-import { intlA } from "./intl-a";
-import { intlB } from "./intl-b";
-import { askSurgeon, conditions, homeEx, insideOp, prehab, risks } from "./intl-c";
+import type { Chapter } from "./types";
 
-const [isRight, firstMsg, choose, price, visa, plan, arrival] = intlA;
-const [surgery, recover, fly, follow, companion, gurugram, glossary] = intlB;
+// International patients: five short, visual chapters that sit between the journey and the FAQ.
+export const intlChapters: Chapter[] = [
+  {
+    id: "first-message",
+    nav: "What to send",
+    kicker: "From home",
+    tone: "light",
+    title: "Your first message and the *video call*",
+    intro: "A real consultation before you buy a ticket, so you travel with a clear plan.",
+    blocks: [
+      {
+        type: "split",
+        art: "video",
+        caption: "Your X-rays reviewed with you, on screen",
+        head: "A consultation, *not a sales call*",
+        paras: [
+          "Dr. Anand goes through your X-rays with you, asks about your pain, walking and general health, and tells you plainly whether surgery is likely to help. If it is not, he says so.",
+          "If you go ahead, you receive a written plan, a written estimate in US dollars and the letter you need for your medical visa.",
+        ],
+      },
+      {
+        type: "checklist",
+        title: "What to send on WhatsApp",
+        cols: true,
+        items: [
+          "**Standing X-rays** of the joint, front and side, from the last six months",
+          "Any **MRI or CT** reports",
+          "**Age, where it hurts, for how long** and how far you can walk",
+          "A list of **all your medicines**",
+          "Recent **blood tests**, especially sugar (HbA1c) and blood count",
+          "Any **heart reports** or letters from your cardiologist",
+        ],
+      },
+    ],
+  },
+  {
+    id: "estimate",
+    nav: "Your written estimate",
+    kicker: "Costs in USD",
+    tone: "yellow",
+    title: "Read your estimate *before you fly*",
+    intro: "A package price is only useful when you know exactly what it covers.",
+    blocks: [
+      {
+        type: "split",
+        art: "wallet",
+        caption: "Confirmed in writing before you travel",
+        flip: true,
+        head: "What moves the *price*",
+        paras: [
+          "Three things: the **joint** (a hip costs more than a knee), **one side or both**, and **standard or robotic** surgery. Robot/navigation adds equipment, so it is priced separately, and Dr. Anand tells you whether it adds anything for your joint.",
+          "Flights, visas, hotel and food are outside the package. Budget for them separately, with a small reserve in case a few extra days are needed.",
+        ],
+      },
+      {
+        type: "checklist",
+        title: "Six questions to ask about your estimate",
+        cols: true,
+        items: [
+          "Which **room type** and how many **nights** are included?",
+          "Which **implant** is included?",
+          "Are **tests, medicines and physiotherapy** included?",
+          "How are **extra nights or treatment** charged?",
+          "Which **payment methods** are accepted, and when?",
+          "What happens if surgery is **postponed on medical grounds**?",
+        ],
+      },
+    ],
+  },
+  {
+    id: "visa",
+    nav: "Visa in brief",
+    kicker: "Paperwork",
+    tone: "dark",
+    title: "Your *medical visa*, in brief",
+    intro: "India offers an e-Medical visa for patients and an e-Medical Attendant visa for family members travelling with them.",
+    blocks: [
+      {
+        type: "split",
+        art: "passport",
+        caption: "e-Medical visa for you, e-Medical Attendant visa for family",
+        head: "Simple, if you *start early*",
+        paras: [
+          "You apply online with a passport valid for at least six months and a letter from the hospital describing your treatment. The team provides this letter once you decide to go ahead. Up to two attendants are usually allowed.",
+          "Rules, fees and processing times change, so always check the official Government of India e-Visa website and apply only there.",
+        ],
+      },
+      {
+        type: "steps",
+        items: [
+          { when: "4 to 6 weeks before", t: "Confirm your date", d: "Agree a provisional surgery date after the video call." },
+          { when: "3 to 5 weeks before", t: "Get the hospital letter", d: "Send clear passport scans so every name matches exactly." },
+          { when: "Then", t: "Apply online", d: "Patient and attendants apply on the official e-Visa site." },
+          { when: "Travel day", t: "Carry it all", d: "Visa printout, hospital letter, reports and medicines in hand luggage." },
+        ],
+      },
+    ],
+  },
+  {
+    id: "recovery",
+    nav: "Recovering in Gurugram",
+    kicker: "Days 5 to 21",
+    tone: "cream",
+    title: "The *recovery weeks* near the hospital",
+    intro: "Most of the result is earned here: daily physiotherapy, a steady routine, and knowing which signs need a call.",
+    blocks: [
+      {
+        type: "split",
+        art: "calendar",
+        caption: "A typical 21-day plan",
+        head: "Why *about three weeks*",
+        paras: [
+          "A day or two for tests, surgery, three or four days in hospital, then daily physiotherapy near the hospital. Around day 15 the wound and the bend are checked. A few more days of exercise, a final review, and you are ready to fly.",
+          "Stay close to Sector 82, in a room with a lift, a walk-in shower and a chair with arms.",
+        ],
+      },
+      {
+        type: "bento",
+        items: [
+          { icon: "alert", t: "Call the same day", d: "Fever above 38°C, a red or leaking wound, or pain that suddenly gets much worse.", size: "big", tone: "dark" },
+          { icon: "blood", t: "Go to emergency", d: "A painful swollen calf, sudden breathlessness or chest pain." },
+          { icon: "check", t: "Normal", d: "Warmth, bruising, swelling to the ankle, and clicking from the knee." },
+          { icon: "knee", t: "Knee target", d: "Fully straight, and a bend of about 90 degrees by the end of week two." },
+          { icon: "clock", t: "Rest counts", d: "Leg raised and ice for 15 to 20 minutes after each exercise session." },
+        ],
+      },
+    ],
+  },
+  {
+    id: "fly-home",
+    nav: "Flying home",
+    kicker: "Around day 21",
+    tone: "dark",
+    title: "Flying home *safely*, then follow-up by video",
+    intro: "The main risk of a long flight after joint replacement is a blood clot. Most of what prevents it is simple.",
+    blocks: [
+      {
+        type: "steps",
+        items: [
+          { when: "At booking", t: "Aisle seat and assistance", d: "Extra legroom if you can, and free wheelchair assistance at both airports." },
+          { when: "On the day", t: "Medicine and stockings", d: "Take your blood thinner as prescribed, and wear stockings if advised." },
+          { when: "In the air", t: "Move often", d: "Ankle pumps every half hour, a walk up the aisle every hour or two, plenty of water." },
+          { when: "Back home", t: "Video reviews", d: "Typically at six weeks, three months, six months and a year, with X-rays taken near you." },
+        ],
+      },
+      {
+        type: "callout",
+        tone: "warn",
+        title: "Do not fly earlier without a review",
+        text: "If you need to change your return date, talk to the team first. Your final review checks the wound and your walking before you travel.",
+      },
+    ],
+  },
+];
 
-export const intlChapters = [isRight, firstMsg, prehab, conditions, choose, insideOp, price, visa, plan, arrival, surgery, risks, recover, fly, follow, homeEx, companion, gurugram, askSurgeon, glossary];
 export const intlNav = intlChapters.map((c) => ({ id: c.id, nav: c.nav }));
 
-// Extra questions for the FAQ section and its schema.
+// A few extra questions for the FAQ section and its schema.
 export const intlFaqs = [
-  { q: "Which airport should I fly into?", a: "Fly into Indira Gandhi International Airport in New Delhi. The hospital in Sector 82, Gurugram, is usually about an hour away by road, depending on traffic. Arrange a taxi in advance or use an app-based taxi from the official pick-up points." },
-  { q: "How soon can I have surgery after I arrive?", a: "Usually a day or two after arrival, once your blood tests, ECG, chest X-ray and anaesthetic review are done and your results are fine. If the tests find something that needs treatment first, surgery may move by a few days." },
-  { q: "Do I need an MRI before travelling?", a: "Not usually for arthritis. Recent standing X-rays tell most of the story. An MRI helps when X-rays look fairly normal but pain is severe, or when a ligament or meniscus problem is suspected. Dr. Anand will tell you on the video call if you need one." },
-  { q: "What kind of anaesthetic will I have?", a: "Most knee and hip replacements are done under spinal anaesthesia, which numbs you from the waist down, often with a nerve block for extra pain relief and light sedation. The anaesthetist reviews you before surgery and explains the plan that suits your health." },
-  { q: "How long is the operation?", a: "Typically one and a half to two hours for one knee or hip, and longer when both knees are done in one sitting. You spend extra time in the anaesthetic room before and in the recovery area afterwards." },
-  { q: "When will I start walking?", a: "Most people stand and take their first steps with a walker on the day after surgery, with a physiotherapist beside them. Walking further, the bathroom and a few steps follow over the next two to three days." },
-  { q: "Will I have stitches or clips?", a: "That depends on the closure used. Your discharge papers say what was used and when it will be checked or removed, which is usually at the review around day 15 before you fly." },
-  { q: "Can I shower after surgery?", a: "Usually yes, with the waterproof dressing in place, and without soaking the wound. Do not take a bath or swim until the wound has fully healed and you have been told it is safe." },
-  { q: "When can I fly home?", a: "Most people fly around three weeks after arrival, after the wound has been checked and walking is safe. The exact day is confirmed at your final review, together with your clot prevention plan for the flight." },
-  { q: "Will the implant set off airport security?", a: "It may. Tell the security officer you have a joint replacement; you may be checked with a hand scanner. Carrying your discharge summary can help, though a special card is not usually needed." },
-  { q: "How do I prevent blood clots on the flight?", a: "Take your blood thinner as prescribed, wear compression stockings if advised, drink plenty of water, do ankle pumps every half hour and walk the aisle every hour or two. Book an aisle seat or extra legroom to make this easy." },
-  { q: "Can I travel alone?", a: "It is possible but not recommended. A companion helps with bags, the shower and daily routine in the first two weeks and on the flight home. If you cannot bring anyone, tell the team early so support can be planned." },
-  { q: "Do I need travel insurance?", a: "It is sensible. Check whether your policy covers planned treatment abroad, complications and the flight home after surgery. Some policies exclude recent surgery unless it is declared." },
-  { q: "Can my insurer at home reimburse the cost?", a: "Some insurers and employers do. Ask them before you travel which documents they need, such as an itemised bill, discharge summary and receipts, so you can request them from the hospital at the right time." },
-  { q: "What happens if there is a complication after I go home?", a: "Get local care first if it is urgent, then tell the team. Dr. Anand can review your reports and X-rays on video and advise your local doctors. Your discharge summary and implant details help any doctor treating you." },
-  { q: "Can I sit cross-legged or on the floor after knee replacement?", a: "High-flex implants are designed for deeper bending, and many patients do sit cross-legged after surgery. It takes months of steady work on the bend, and not every knee gets there; how far your knee bent before surgery also matters." },
-  { q: "How long will the new joint last?", a: "Modern knee and hip replacements commonly last many years, and large registries report that most are still working well after fifteen to twenty years. No single implant can be promised to last a lifetime, but careful surgery, a healthy weight and staying active help." },
-  { q: "Can I meet Dr. Anand before travelling to India?", a: "You can always start with a video consultation. Dr. Anand also runs a visiting OPD in Tashkent, Uzbekistan; ask the team for the next dates if meeting in person first suits you." },
-  { q: "Is partial knee replacement available for international patients?", a: "Yes, if your X-rays show that only one part of your knee is worn and the ligaments are healthy. It is not part of the standard USD packages on this page, so ask for an estimate specifically for it." },
-  { q: "Can revision surgery be done for international patients?", a: "Revision of a joint replacement that has worn, loosened or become painful is possible, but it is more complex and is planned case by case. Send all your old operation notes, implant details and recent X-rays for review." },
-  { q: "What are hip precautions, and how long do they last?", a: "Hip precautions are positions to avoid in the first weeks after hip replacement while the tissues around the new joint heal, such as bending the hip past a right angle, crossing the legs or twisting on the operated leg. Which ones apply depends on the surgical approach, and you will be told how long to follow them, often around six weeks." },
-  { q: "Will my legs be the same length after hip replacement?", a: "Restoring equal leg length is one of the main goals of the operation and is checked with trial implants during surgery. Small differences can still happen, and the leg can feel longer for a few weeks while the muscles adjust. A small shoe insert helps if a difference remains." },
-  { q: "Is there an age limit for joint replacement?", a: "There is no fixed age limit. General health, heart and lung function and the ability to take part in rehabilitation matter more than the number of years. Younger patients are counselled about the chance of revision surgery later in life." },
-  { q: "I have diabetes. Can I still have surgery?", a: "Yes, many people with diabetes have joint replacement. Good sugar control before and after surgery lowers the risk of infection. Send your recent HbA1c and sugar readings, and bring your medicines and monitoring kit." },
-  { q: "I take blood thinners for my heart. Is that a problem?", a: "It needs planning, not necessarily a delay. Blood thinners are usually paused for a set time before surgery, sometimes with injections in their place, and restarted afterwards. Bring a letter from your cardiologist explaining why you take them." },
-  { q: "How much weight can I put on the leg after surgery?", a: "Most people are allowed full weight on the leg straight away, using a walker or crutches for balance. If anything during surgery means you should limit weight for a while, you will be told clearly before discharge." },
-  { q: "What if I feel low or homesick during recovery?", a: "It is common, especially around the end of the first week. Keep to your routine, get short walks outside when it is cool, stay in touch with family at home, and tell the team if your mood does not lift." },
-  { q: "Can I bring my own physiotherapist's plan or questions?", a: "Yes. If your physiotherapist at home has questions or a preferred approach, share them with the team. A shared plan makes the handover smoother when you go home." },
-  { q: "Can I bring my child or an elderly parent as my companion?", a: "Your companion should be an adult who is fit enough to help you in the first two weeks, carry bags and handle the journey home. If the person you plan to bring needs care themselves, talk to the team about whether a second companion would help." },
-  { q: "What if my surgery date has to change?", a: "Tell the team as early as you can. Dates can usually be moved, but flights, visas and accommodation may need changing too, so a flexible ticket and booking help." },
-  { q: "Will I get copies of my reports and X-rays?", a: "Yes. Ask for your test results, operation details, implant information, discharge summary and X-rays before you leave. Keep paper and digital copies for your doctors at home and for any insurance claim." },
-  { q: "What should I eat after surgery?", a: "Regular meals with protein, such as eggs, lentils, paneer, yoghurt, fish or chicken, help healing. Drink plenty of water, add fruit and fibre to avoid constipation, and keep sugar well controlled if you have diabetes." },
-  { q: "Can I go sightseeing while recovering?", a: "Keep outings short, flat and gentle in the first three weeks, and never at the cost of physiotherapy. Crowds, stairs and long car journeys are better saved for a later visit." },
+  { q: "Which airport should I fly into?", a: "Indira Gandhi International Airport, New Delhi. The hospital in Sector 82, Gurugram, is usually about an hour away by road." },
+  { q: "Will the implant set off airport security?", a: "It may. Tell the security officer you have a joint replacement; you may be checked with a hand scanner. Carrying your discharge summary helps." },
+  { q: "Can I meet Dr. Anand before travelling?", a: "Start with a video consultation. Dr. Anand also runs a visiting OPD in Tashkent, Uzbekistan; ask the team for the next dates." },
 ];
