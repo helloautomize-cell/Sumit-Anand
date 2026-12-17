@@ -4039,3 +4039,5 @@ html:not(.js) .la .la-draw:not([stroke-dasharray]), .lg-art.in .la-draw:not([str
   .lg-quote { padding-left: 0; padding-top: 56px; }
   .lg-car-track li { min-height: 300px; padding: 24px; }
 }
+.at-photo figcaption .label { display: block; }
+.at-photo figcaption { top: 14px; bottom: auto; }

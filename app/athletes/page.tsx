@@ -86,8 +86,8 @@ export default function Page() {
               </div>
               <figure className="at-photo" data-reveal="clip">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={img("knee-arthroscopy-acl-surgery.webp")} alt="Dr. Sumit Anand performing keyhole ACL reconstruction" width={1200} height={900} />
-                <figcaption><span className="label">Keyhole ACL surgery</span>3 to 4 small cuts</figcaption>
+                <img src={img("athlete-pivot-floodlight.webp")} alt="Footballer cutting sharply on a floodlit pitch, the twisting movement a reconstructed ACL has to control" width={1373} height={1145} fetchPriority="high" />
+                <figcaption><span className="label">Built for pivoting sport</span>Cut, land and turn again</figcaption>
               </figure>
             </div>
             <ul className="at-ticker" aria-label="Key facts">

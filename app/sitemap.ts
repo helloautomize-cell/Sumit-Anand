@@ -26,7 +26,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     entry("/contact/", "2026-12-03", 0.8, "yearly", ["/images/miracles-apollo-spectra-exterior-day.webp", "/images/hospital-reception-lounge.webp"]),
     entry("/plan-your-visit/", "2026-12-03", 0.8, "yearly"),
     entry("/international-patients/", "2026-12-17", 0.85, "monthly", ["/images/tashkent-opd-xray-consultation.webp"]),
-    entry("/athletes/", "2026-12-17", 0.85, "monthly", ["/images/knee-arthroscopy-acl-surgery.webp"]),
+    entry("/athletes/", "2026-12-17", 0.85, "monthly", ["/images/athlete-pivot-floodlight.webp"]),
     entry("/answers/", answers.map((a) => a.date).sort().at(-1) ?? "2026-12-04", 0.85),
     entry("/blog/", posts.map((p) => p.updated ?? p.date).sort().at(-1) ?? "2026-12-04", 0.8),
     ...Object.values(hubs).map((h) => entry(h.path, "2026-12-03", h.id === "all" ? 0.9 : 0.85)),
