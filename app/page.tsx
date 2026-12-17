@@ -73,7 +73,6 @@ export default function Home() {
                 Every step,{" "}
                 <span className="accent-wrap">
                   <em>yours</em>
-                  <svg className="scribble" viewBox="0 0 220 24" aria-hidden="true"><path d="M4 16 C40 6 70 6 98 14 S160 22 216 8" /></svg>
                 </span>{" "}
                 again.
               </h1>
