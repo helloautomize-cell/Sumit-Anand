@@ -5,6 +5,9 @@ import Reveal from "@/components/Reveal";
 import Icon from "@/components/Icon";
 import AthleteKnee from "@/components/AthleteKnee";
 import SportPick from "@/components/SportPick";
+import { Chapters } from "@/components/Long";
+import { ChapterNav } from "@/components/LongClient";
+import { athChapters, athFaqs, athNav } from "@/lib/long/athletes";
 import { breadcrumbNode, faqNode, graph, jsonLd, physicianRef, webpageNode } from "@/lib/schema";
 import { abs, socialMeta } from "@/lib/seo";
 import { askWa, img, site } from "@/lib/site";
@@ -47,10 +50,12 @@ const faqs = [
   { q: "Will my meniscus be treated at the same time?", a: "Yes. Meniscus tears often happen with an ACL tear. Wherever the tear and its blood supply allow, it is stitched rather than removed, in the same keyhole operation." },
 ];
 
+const allFaqs = [...faqs, ...athFaqs];
+
 const ld = graph([
   webpageNode({ path, name: title, description: desc, type: "MedicalWebPage", about: [physicianRef()], breadcrumbId: `${abs(path)}#breadcrumb` }),
   breadcrumbNode([{ name: "Home", path: "/" }, { name: "Sports injuries", path: "/sports-injuries/" }, { name: "Professional athletes", path }], `${abs(path)}#breadcrumb`),
-  faqNode(faqs, `${abs(path)}#faq`),
+  faqNode(allFaqs, `${abs(path)}#faq`),
 ]);
 
 export default function Page() {
@@ -192,6 +197,12 @@ export default function Page() {
           </div>
         </section>
 
+        {/* LONG-FORM GUIDE */}
+        <ChapterNav items={athNav} />
+        <div className="lg-wrap" id="guide">
+          <Chapters chapters={athChapters} />
+        </div>
+
         {/* FAQ */}
         <section className="sec" id="faq">
           <div className="wrap faq-grid">
@@ -201,7 +212,7 @@ export default function Page() {
               <p className="lede">Related: <a className="tlink" href="/treatments/acl-reconstruction/">ACL reconstruction guide</a> · <a className="tlink" href="/treatments/meniscus-repair/">Meniscus repair</a></p>
             </div>
             <div className="faqs">
-              {faqs.map((f, i) => (
+              {allFaqs.map((f, i) => (
                 <details key={f.q} open={i === 0}>
                   <summary><span>{f.q}</span><i aria-hidden="true" /></summary>
                   <p>{f.a}</p>

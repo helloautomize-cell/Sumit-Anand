@@ -24,12 +24,16 @@ export default function AthleteKnee() {
         <svg viewBox="0 0 400 440" role="img" aria-label={`Knee diagram: ${stages[s].t}`}>
           <defs>
             <radialGradient id="akG"><stop offset="0" stopColor="#E7C121" stopOpacity=".45" /><stop offset="1" stopColor="#E7C121" stopOpacity="0" /></radialGradient>
+            <linearGradient id="akBone" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#FFFDF6" /><stop offset="1" stopColor="#DCCFB2" /></linearGradient>
+            <filter id="akSh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="12" stdDeviation="12" floodColor="#000" floodOpacity=".5" /></filter>
           </defs>
           <circle cx="200" cy="220" r="180" fill="url(#akG)" className="ak-glow" />
           <g className="ak-knee">
             <path className="ak-bone" d="M140 0 V120 C140 160 112 176 112 200 C112 222 150 230 200 230 C250 230 288 222 288 200 C288 176 260 160 260 120 V0 Z" />
             <path className="ak-bone" d="M116 440 V272 C116 256 150 248 200 248 C250 248 284 256 284 272 V440 Z" />
             <path className="ak-bone fib" d="M300 300 C312 300 316 310 316 320 V440 H296 V320 Z" />
+            <path className="ak-hi" d="M152 6 V118 C152 150 132 168 126 186 M130 440 V280" />
+            <path className="ak-cart" d="M116 204 C124 222 160 228 200 228 C240 228 276 222 284 204" />
             <path className="ak-men" d="M124 254 C140 242 168 240 186 248 M214 248 C232 240 260 242 276 254" />
             {/* torn ACL stumps */}
             <path className="ak-torn" d="M214 196 L204 214 M186 262 L192 244" />

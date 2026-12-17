@@ -1,6 +1,7 @@
 "use client";
 import Icon from "@/components/Icon";
 import { askWa } from "@/lib/site";
+import { Defs, Knee } from "@/components/LongArt";
 
 // Homepage band: the three procedures Dr. Anand wants patients to find first.
 // Each card carries a small animated illustration that plays once the card is revealed.
@@ -10,14 +11,16 @@ const Arrow = () => <span aria-hidden="true">→</span>;
 function KneeArt() {
   return (
     <svg viewBox="0 0 240 200" className="mp-art mp-knee" aria-hidden="true">
-      <path className="mp-bone" d="M88 0 V58 C88 84 70 92 70 108 C70 124 90 128 120 128 C150 128 170 124 170 108 C170 92 152 84 152 58 V0" />
-      <path className="mp-cut" d="M64 100 H176" />
-      <path className="mp-cap" d="M72 104 C72 122 92 126 120 126 C148 126 168 122 168 104" />
-      <path className="mp-bone" d="M74 200 V162 C74 150 86 146 120 146 C154 146 166 150 166 162 V200" />
-      <path className="mp-cap" d="M76 150 C90 146 150 146 164 150" />
-      <path className="mp-lig" d="M128 118 C134 132 132 140 126 156" />
-      <text className="mp-tag" x="186" y="104">thin layer</text>
-      <text className="mp-tag" x="140" y="140">PCL kept</text>
+      <Defs p="mpk" />
+      <g transform="translate(-60 -42) scale(.75)">
+        <g filter="url(#mpk-sh)"><Knee p="mpk" noMen /></g>
+        <path className="mp-cut" d="M120 174 H360" />
+        <path className="mp-cap" pathLength={220} d="M148 160 C152 186 186 198 214 180 C226 172 234 170 240 170 C246 170 254 172 266 180 C294 198 330 186 334 160" />
+        <path className="mp-cap" pathLength={220} d="M152 214 C176 206 210 206 240 212 C270 206 306 206 330 214" />
+        <path className="mp-lig" d="M228 170 C236 186 250 202 264 214" />
+        <text className="mp-tag" x="340" y="152" fontSize="15">thin layer</text>
+        <text className="mp-tag" x="272" y="246" fontSize="15">PCL kept</text>
+      </g>
     </svg>
   );
 }
@@ -25,13 +28,19 @@ function KneeArt() {
 function HipArt() {
   return (
     <svg viewBox="0 0 240 200" className="mp-art mp-hip" aria-hidden="true">
-      <path className="mp-bone" d="M20 30 C60 20 110 26 140 50 C150 58 152 70 146 80" />
-      <path className="mp-cap mp-cup" d="M96 92 A42 42 0 0 1 178 92" />
-      <g className="mp-ball">
-        <circle className="mp-head" cx="137" cy="100" r="30" />
-        <path className="mp-bone" d="M126 128 L104 168 C100 176 104 196 112 200 M150 128 L150 200" />
+      <Defs p="mph" />
+      <radialGradient id="mph-metal" cx="35%" cy="30%"><stop offset="0" stopColor="#FFFFFF" /><stop offset=".5" stopColor="#D5D8DC" /><stop offset="1" stopColor="#8E9399" /></radialGradient>
+      <g filter="url(#mph-sh)">
+        <path d="M0 26 C50 6 120 8 162 38 C182 52 192 72 188 96 C176 86 160 84 148 92 C132 70 104 62 72 66 C40 70 14 58 0 26 Z" fill="url(#mph-bone)" stroke="#B9AE93" strokeWidth="1.2" />
+        <g className="mp-ball">
+          <path d="M124 116 C116 132 104 140 96 152 C88 164 92 182 98 204 H152 C148 176 150 152 158 136 C164 124 162 112 150 106 Z" fill="url(#mph-bone)" stroke="#B9AE93" strokeWidth="1.2" />
+          <path d="M136 108 L120 150 L126 204" stroke="#C3C7CC" strokeWidth="7" strokeLinecap="round" fill="none" />
+          <circle cx="137" cy="100" r="27" fill="url(#mph-metal)" stroke="#8E9399" strokeWidth="1" />
+          <ellipse cx="128" cy="90" rx="8" ry="5" fill="#fff" opacity=".8" />
+        </g>
       </g>
-      <circle className="mp-orbit" cx="137" cy="100" r="48" />
+      <path className="mp-cap mp-cup" d="M96 96 A42 42 0 0 1 178 96" />
+      <circle className="mp-orbit" cx="137" cy="100" r="50" />
     </svg>
   );
 }
@@ -39,14 +48,14 @@ function HipArt() {
 function AclArt() {
   return (
     <svg viewBox="0 0 240 200" className="mp-art mp-acl" aria-hidden="true">
-      <path className="mp-bone" d="M70 0 V60 C70 86 84 96 120 96 C156 96 170 86 170 60 V0" />
-      <path className="mp-bone" d="M66 200 V146 C66 132 90 126 120 126 C150 126 174 132 174 146 V200" />
-      <path className="mp-men" d="M78 130 C90 120 106 120 112 128" />
-      <path className="mp-men" d="M128 128 C136 120 152 120 162 130" />
-      <path className="mp-stitch" d="M94 120 v8 M104 121 v8 M142 121 v8 M152 122 v8" />
-      <path className="mp-graft" d="M104 78 C112 100 126 116 140 150" />
-      <circle className="mp-dot" cx="104" cy="78" r="5" />
-      <circle className="mp-dot" cx="140" cy="150" r="5" />
+      <Defs p="mpa" />
+      <g transform="translate(-60 -42) scale(.75)">
+        <g filter="url(#mpa-sh)"><Knee p="mpa" /></g>
+        <path className="mp-graft" pathLength={120} d="M258 166 C252 182 238 198 224 212" />
+        <path className="mp-stitch" pathLength={10} d="M176 204 v14 M192 202 v14 M208 203 v14" />
+        <circle className="mp-dot" cx="258" cy="166" r="6" />
+        <circle className="mp-dot" cx="224" cy="212" r="6" />
+      </g>
     </svg>
   );
 }

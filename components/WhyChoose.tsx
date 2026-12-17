@@ -39,6 +39,10 @@ function KneeStory({ s }: { s: number }) {
     <svg viewBox="0 0 360 420" className={`wc-svg s${s}`} role="img" aria-label={`Knee illustration: ${steps[s].k}`}>
       <defs>
         <radialGradient id="wcGlow"><stop offset="0" stopColor="#E7C121" stopOpacity=".55" /><stop offset="1" stopColor="#E7C121" stopOpacity="0" /></radialGradient>
+        <linearGradient id="wcBone" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#FFFDF6" /><stop offset="1" stopColor="#DCCFB2" /></linearGradient>
+        <linearGradient id="wcBoneG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#FFF6C9" /><stop offset="1" stopColor="#E7C121" /></linearGradient>
+        <linearGradient id="wcMus" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stopColor="#B4513F" /><stop offset=".5" stopColor="#D9826D" /><stop offset="1" stopColor="#B4513F" /></linearGradient>
+        <filter id="wcSh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="10" stdDeviation="10" floodColor="#000" floodOpacity=".45" /></filter>
       </defs>
       <circle className="wc-glow" cx="180" cy="200" r="150" fill="url(#wcGlow)" />
       {/* quadriceps muscle and tendon on the front of the thigh */}
@@ -47,11 +51,13 @@ function KneeStory({ s }: { s: number }) {
       <path className="wc-route" d="M86 60 C80 110 86 150 112 196" />
       {/* femur */}
       <path className="wc-femur" d="M140 10 V140 C140 170 120 184 120 204 C120 226 146 236 180 236 C214 236 240 226 240 204 C240 184 220 170 220 140 V10 Z" />
+      <path className="wc-hi" d="M150 14 V136 C150 160 136 174 130 188" />
       <path className="wc-ghost" d="M116 182 H244 M116 214 H244" />
       <path className="wc-cut" d="M118 206 C122 226 146 234 180 234 C214 234 238 226 242 206" />
       {/* tibia, rotates in the high-flex step */}
       <g className="wc-shin">
         <path className="wc-tibia" d="M128 262 C128 250 146 246 180 246 C214 246 232 250 232 262 V410 H144 Z" />
+        <path className="wc-hi" d="M140 262 C140 300 150 360 154 404" />
         <path className="wc-cut" d="M128 260 C146 250 214 250 232 260" />
         <path className="wc-ghost" d="M124 276 H236" />
       </g>

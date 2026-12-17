@@ -4,6 +4,9 @@ import Footer from "@/components/Footer";
 import Reveal from "@/components/Reveal";
 import Icon from "@/components/Icon";
 import IntlPrices from "@/components/IntlPrices";
+import { Chapters } from "@/components/Long";
+import { ChapterNav } from "@/components/LongClient";
+import { intlChapters, intlFaqs, intlNav } from "@/lib/long/intl";
 import { prices } from "@/lib/intl";
 import { breadcrumbNode, faqNode, graph, jsonLd, physicianRef, webpageNode } from "@/lib/schema";
 import { abs, socialMeta } from "@/lib/seo";
@@ -50,10 +53,12 @@ const faqs = [
   { q: "What if I need help after I go home?", a: "Follow-up continues over video at the planned intervals. You can share X-rays taken near you, and message the team on WhatsApp if anything worries you." },
 ];
 
+const allFaqs = [...faqs, ...intlFaqs];
+
 const ld = graph([
   webpageNode({ path, name: title, description: desc, type: "MedicalWebPage", about: [physicianRef()], breadcrumbId: `${abs(path)}#breadcrumb` }),
   breadcrumbNode([{ name: "Home", path: "/" }, { name: "International patients", path }], `${abs(path)}#breadcrumb`),
-  faqNode(faqs, `${abs(path)}#faq`),
+  faqNode(allFaqs, `${abs(path)}#faq`),
 ]);
 
 export default function Page() {
@@ -86,11 +91,21 @@ export default function Page() {
                 <svg viewBox="0 0 420 420">
                   <defs>
                     <radialGradient id="ixG" cx="40%" cy="35%"><stop offset="0" stopColor="#2A2B2E" /><stop offset="1" stopColor="#0E0F10" /></radialGradient>
+                    <radialGradient id="ixHi" cx="34%" cy="26%" r="55%"><stop offset="0" stopColor="#fff" stopOpacity=".2" /><stop offset="1" stopColor="#fff" stopOpacity="0" /></radialGradient>
+                    <linearGradient id="ixRim" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#E7C121" stopOpacity=".1" /><stop offset="1" stopColor="#E7C121" stopOpacity=".8" /></linearGradient>
+                    <pattern id="ixDots" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="4.5" cy="4.5" r="1.3" fill="#E7C121" fillOpacity=".22" /></pattern>
+                    <clipPath id="ixClip"><circle cx="210" cy="210" r="170" /></clipPath>
+                    <filter id="ixSh" x="-20%" y="-20%" width="140%" height="160%"><feDropShadow dx="0" dy="12" stdDeviation="12" floodColor="#000" floodOpacity=".5" /></filter>
                     <path id="ixA1" d="M60 150 C120 40 250 60 262 196" />
                     <path id="ixA2" d="M330 90 C350 140 320 180 262 196" />
                     <path id="ixA3" d="M90 320 C140 260 210 240 262 196" />
                   </defs>
                   <circle cx="210" cy="210" r="170" fill="url(#ixG)" className="ix-earth" />
+                  <g clipPath="url(#ixClip)">
+                    <path d="M70 120 C100 90 150 84 170 110 C186 132 160 150 172 176 C186 206 150 220 120 206 C92 194 96 160 78 150 C66 142 62 130 70 120 Z M230 70 C270 60 320 80 336 120 C346 146 320 150 300 140 C280 130 262 150 250 132 C240 116 214 86 230 70 Z M240 210 C270 196 310 210 330 240 C350 270 330 320 290 330 C262 336 250 300 256 270 C260 248 226 226 240 210 Z M120 260 C150 250 180 270 176 300 C172 330 140 346 116 330 C96 316 100 270 120 260 Z" fill="url(#ixDots)" />
+                  </g>
+                  <circle cx="210" cy="210" r="170" fill="url(#ixHi)" />
+                  <circle cx="210" cy="210" r="170" fill="none" stroke="url(#ixRim)" strokeWidth="2" />
                   <g className="ix-grid">
                     <ellipse cx="210" cy="210" rx="170" ry="60" /><ellipse cx="210" cy="210" rx="170" ry="120" />
                     <ellipse cx="210" cy="210" rx="60" ry="170" /><ellipse cx="210" cy="210" rx="120" ry="170" />
@@ -104,6 +119,20 @@ export default function Page() {
                   <circle cx="262" cy="196" r="22" className="ix-pulse" />
                   <circle cx="262" cy="196" r="8" className="ix-pin" />
                   <text x="280" y="226" className="ix-city">Gurugram</text>
+                  <g className="ix-pass" filter="url(#ixSh)">
+                    <g transform="translate(-6 312) rotate(-5)">
+                      <rect width="236" height="84" rx="14" fill="#F4F4F2" />
+                      <rect x="184" width="52" height="84" rx="14" fill="#E7C121" />
+                      <rect x="184" width="16" height="84" fill="#E7C121" />
+                      <path d="M184 8 V76" stroke="#111" strokeOpacity=".3" strokeDasharray="3 4" />
+                      <text x="16" y="22" className="ix-pass-k">E-MEDICAL VISA</text>
+                      <text x="16" y="56" className="ix-pass-c">DEL</text>
+                      <path d="M78 48 h34 m-7 -6 7 6 -7 6" stroke="#111" strokeWidth="2" fill="none" strokeLinecap="round" />
+                      <text x="120" y="56" className="ix-pass-c">GGN</text>
+                      <text x="16" y="74" className="ix-pass-s">Patient + 1 companion</text>
+                      <path d="M210 31 v22 M199 42 h22" stroke="#111" strokeWidth="3" strokeLinecap="round" />
+                    </g>
+                  </g>
                 </svg>
               </div>
             </div>
@@ -167,6 +196,12 @@ export default function Page() {
           </div>
         </section>
 
+        {/* LONG-FORM GUIDE */}
+        <ChapterNav items={intlNav} />
+        <div className="lg-wrap" id="guide">
+          <Chapters chapters={intlChapters} />
+        </div>
+
         {/* WHY */}
         <section className="sec" id="why">
           <div className="wrap">
@@ -204,7 +239,7 @@ export default function Page() {
               </dl>
             </div>
             <div className="faqs">
-              {faqs.map((f, i) => (
+              {allFaqs.map((f, i) => (
                 <details key={f.q} open={i === 0}>
                   <summary><span>{f.q}</span><i aria-hidden="true" /></summary>
                   <p>{f.a}</p>
