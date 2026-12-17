@@ -12,6 +12,18 @@ import { post as implantMaterials } from "./posts/knee-implant-materials-how-lon
 import { post as bloodClots } from "./posts/blood-clots-after-joint-replacement";
 import { post as painControl } from "./posts/pain-control-after-knee-replacement";
 import { post as chronicConditions } from "./posts/knee-replacement-diabetes-bp-heart-disease";
+import { post as physiotherapy } from "./posts/physiotherapy-after-knee-hip-replacement";
+import { post as swellingClicking } from "./posts/swelling-numbness-clicking-after-knee-replacement";
+import { post as sleeping } from "./posts/sleeping-after-knee-or-hip-replacement";
+import { post as dailyLife } from "./posts/driving-stairs-intimacy-work-after-joint-replacement";
+import { post as firstTwoWeeks } from "./posts/first-two-weeks-home-after-knee-replacement";
+import { post as jointActivities } from "./posts/golf-cycling-swimming-yoga-after-joint-replacement";
+import { post as totalHip } from "./posts/total-hip-replacement-approaches-implants-recovery";
+import { post as hipApproaches } from "./posts/hip-replacement-approaches-anterior-posterior-lateral";
+import { post as hipImplants } from "./posts/hip-implant-bearings-cemented-uncemented";
+import { post as hipPrecautions } from "./posts/hip-precautions-dislocation-after-replacement";
+import { post as legLength } from "./posts/leg-length-limp-after-hip-replacement";
+import { post as hipUnder50 } from "./posts/hip-replacement-under-50";
 export type { Post, BBlock } from "./types";
 
 /** All posts, newest first. Add a new post file in lib/blog/posts/ and list it here. */
@@ -29,6 +41,18 @@ export const posts: Post[] = [
   bloodClots,
   painControl,
   chronicConditions,
+  physiotherapy,
+  swellingClicking,
+  sleeping,
+  dailyLife,
+  firstTwoWeeks,
+  jointActivities,
+  totalHip,
+  hipApproaches,
+  hipImplants,
+  hipPrecautions,
+  legLength,
+  hipUnder50,
 ].sort((a, b) => b.date.localeCompare(a.date));
 export const postBySlug = (slug: string) => posts.find((p) => p.slug === slug);
 
@@ -58,7 +82,6 @@ export const postMins = (p: Post) => Math.max(4, Math.round(postWords(p) / 230))
 
 /** Planned topics shown as "coming soon" cards on the hub until the posts exist. Delete an entry once its post is live. */
 export const upcoming: { t: string; category: string; d: string }[] = [
-  { t: "The first two weeks at home after knee replacement, day by day", category: "Recovery", d: "Pain, sleep, swelling, exercises and wound care for each of the first fourteen days, with a short list of signs that mean you should call the clinic." },
   { t: "Avascular necrosis of the hip: why young adults get it and what helps", category: "Hip", d: "How steroids, alcohol and some illnesses cut the blood supply to the ball of the hip, and why finding it early widens the choices." },
   { t: "ACL rehab for cricketers and footballers: the nine-month road back", category: "Sport", d: "What happens in each phase of rehab after ACL reconstruction, the tests used before a return to play, and how to lower the chance of a second tear." },
   { t: "Travelling, flying and airport scanners with a joint replacement", category: "Living well", d: "Long flights, clot prevention, metal detectors, travel insurance and what to carry in your hand luggage after a knee or hip replacement." },
