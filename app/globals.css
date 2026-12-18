@@ -4041,3 +4041,34 @@ html:not(.js) .la .la-draw:not([stroke-dasharray]), .lg-art.in .la-draw:not([str
 }
 .at-photo figcaption .label { display: block; }
 .at-photo figcaption { top: 14px; bottom: auto; }
+
+/* ── Premium CTA kit (Dec 2026): split chip with arrow launch, gold gleam, rising ghost fill, floating dark dock ── */
+@keyframes sa-launch { 0% { transform: translateX(0); } 45% { transform: translateX(180%); } 45.1% { transform: translateX(-180%); } 100% { transform: translateX(0); } }
+@keyframes sa-gleam { from { transform: translateX(-120%) skewX(-20deg); } to { transform: translateX(260%) skewX(-20deg); } }
+body .btn { position: relative; overflow: hidden; isolation: isolate; }
+body .btn:active { transform: translateY(0) scale(.97); }
+/* arrow chip: original glyph hidden, crisp masked arrow that launches out and back in */
+body .btn-split .ico { position: relative; overflow: hidden; font-size: 0; box-shadow: inset 0 0 0 1px rgba(17,17,17,.06), 0 6px 14px -8px rgba(17,17,17,.45); transition: transform .45s var(--ease), background .3s, color .3s; }
+body .btn-split .ico > * { display: none; }
+body .btn-split .ico::after { content: ""; width: 18px; height: 18px; background: currentColor; -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12h14M13 6l6 6-6 6'/%3E%3C/svg%3E") center/contain no-repeat; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12h14M13 6l6 6-6 6'/%3E%3C/svg%3E") center/contain no-repeat; }
+body .btn-split:hover .ico { transform: rotate(-45deg) scale(1.06); background: var(--ink); color: var(--accent); }
+body .btn-split:hover .ico::after { animation: sa-launch .6s cubic-bezier(.65,0,.35,1); }
+/* gold gleam across primary buttons */
+body .btn-primary::before { content: ""; position: absolute; top: 0; bottom: 0; left: 0; width: 40%; z-index: -1; background: linear-gradient(90deg, transparent, rgba(255,255,255,.55), transparent); transform: translateX(-120%) skewX(-20deg); pointer-events: none; }
+body .btn-primary:hover::before { animation: sa-gleam .8s var(--ease); }
+body .btn-primary:hover { box-shadow: 0 0 0 5px rgba(231,193,33,.22), 0 18px 34px -14px rgba(231,193,33,.85); }
+/* ghost buttons: ink rises from the bottom */
+body .btn-ghost { background: linear-gradient(var(--ink), var(--ink)) bottom / 100% 0 no-repeat; transition: background-size .4s var(--ease), color .3s, transform .3s var(--ease); }
+body .btn-ghost:hover { background-size: 100% 100%; color: var(--paper); transform: translateY(-2px); }
+/* mobile quick-action bar becomes a floating dark dock */
+@media (max-width: 1023px) {
+  body .mbar.mbar { left: 12px; right: 12px; bottom: calc(10px + env(safe-area-inset-bottom)); padding: 7px; border-radius: 22px; background: rgba(14,15,16,.86); -webkit-backdrop-filter: blur(16px) saturate(1.4); backdrop-filter: blur(16px) saturate(1.4); border: 1px solid rgba(255,255,255,.08); box-shadow: 0 18px 40px -14px rgba(0,0,0,.6); }
+  body .mbar.mbar a { color: var(--panel-ink); min-height: 50px; gap: 6px; }
+  body .mbar.mbar .mb-book { background: var(--accent); color: var(--accent-ink); box-shadow: 0 8px 20px -10px rgba(231,193,33,.9); }
+  body .mbar.mbar a:last-child::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: #3BD16F; box-shadow: 0 0 0 3px rgba(59,209,111,.25); display: inline-block; margin-right: 6px; vertical-align: middle; }
+  body .mbar.mbar a:last-child { display: flex; align-items: center; justify-content: center; }
+  body .mbar.mbar.mbar-hide { transform: translateY(140%); }
+}
+@media (prefers-reduced-motion: reduce) {
+  body .btn-split:hover .ico::after, body .btn-primary:hover::before { animation: none; }
+}
