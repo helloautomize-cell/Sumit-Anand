@@ -5,6 +5,7 @@
   "scripts": {
     "dev": "node scripts/sync-images.mjs && next dev",
     "build": "next build",
+    "postbuild": "node scripts/indexnow.mjs",
     "prebuild": "node scripts/sync-images.mjs",
     "start": "next start",
     "images": "node scripts/sync-images.mjs"
