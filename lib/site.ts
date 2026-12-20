@@ -12,7 +12,7 @@ export const site = {
   whatsapp: "919330393301",
   emailUser: "drsumitanandortho",
   emailDomain: "gmail.com",
-  domain: "drsumitanandortho.com",
+  domain: "www.drsumitanandortho.com", // canonical host; apex 308-redirects here
   // 0 = Sunday. Times in minutes from midnight, Asia/Kolkata.
   hours: [
     { day: "Sun", open: 630, close: 720 },
