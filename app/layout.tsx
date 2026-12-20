@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import localFont from "next/font/local";
 import "./globals.css";
 import Consent from "@/components/Consent";
+import GaLoader from "@/components/GaLoader";
 import { DesktopQuickActions } from "@/components/DesktopQuickActions";
 import { jsonLd, sitewideGraph } from "@/lib/schema";
 import { IS_INDEXABLE, SITE_URL } from "@/lib/seo";
@@ -70,6 +71,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         {children}
         <DesktopQuickActions />
         <Consent />
+        <GaLoader />
       </body>
     </html>
   );
