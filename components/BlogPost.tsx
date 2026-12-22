@@ -177,8 +177,10 @@ export default function BlogPost({ p }: { p: Post }) {
                 <ul>{p.summary.map((s, i) => <li key={i}><Md s={s} /></li>)}</ul>
               </div>
               <nav className="bp-sum-r" aria-label="Chapters">
-                <p className="label">Chapters</p>
-                <ol>{chapters.map((c) => <li key={c.id}><a href={`#${c.id}`}>{c.t}</a></li>)}</ol>
+                <div className="bp-sum-r-in">
+                  <p className="label">Chapters ({chapters.length})</p>
+                  <ol>{chapters.map((c) => <li key={c.id}><a href={`#${c.id}`}>{c.t}</a></li>)}</ol>
+                </div>
               </nav>
             </section>
 
