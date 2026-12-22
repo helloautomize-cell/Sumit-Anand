@@ -4036,29 +4036,13 @@ body .btn-ghost:hover { background-size: 100% 100%; color: var(--paper); transfo
 .ixp-facts span { color: var(--ink-2); font-size: .95rem; line-height: 1.45; }
 @media (max-width: 899px) { .ixp-world-grid { grid-template-columns: minmax(0, 1fr); } .ixp-world-art { max-width: 380px; margin: 0 auto; width: 100%; } .ixp-facts li { padding: 16px; } }
 
-/* globe */
-.ixg svg { width: 100%; height: auto; display: block; overflow: visible; }
-.ixg-halo { fill: none; stroke: rgba(231, 193, 33, .35); stroke-width: 1.5; stroke-dasharray: 3 9; animation: ixSpin 70s linear infinite; transform-origin: 230px 220px; transform-box: view-box; }
-.ixg-sea { filter: drop-shadow(0 40px 50px rgba(110, 91, 0, .18)); }
-.ixg-rim { fill: none; stroke: rgba(110, 91, 0, .22); stroke-width: 1.5; }
-.ixg-grid ellipse, .ixg-grid path { fill: none; stroke: rgba(110, 91, 0, .12); stroke-width: 1; }
-.ixg-grid { animation: ixgDrift 9s ease-in-out infinite alternate; transform-origin: 230px 220px; transform-box: view-box; }
-@keyframes ixgDrift { to { transform: scaleX(.92); } }
-.ixg-india { fill: var(--accent); stroke: #B89400; stroke-width: 1.5; stroke-linejoin: round; }
-.ixg-route { fill: none; stroke: var(--accent-text); stroke-width: 1.8; stroke-dasharray: 5 7; stroke-linecap: round; opacity: .7; animation: ixDash 1.6s linear infinite; }
-.ixg-from { fill: var(--white); stroke: var(--ink); stroke-width: 2; }
-.ixg-lbl { font: 600 12px var(--body); letter-spacing: .12em; text-transform: uppercase; fill: var(--ink-2); }
-.ixg-plane { offset-rotate: auto; offset-distance: 0%; opacity: 0; animation: ixFly 5.2s var(--ease) infinite; }
-.ixg-plane path { fill: var(--ink); }
-.ixg-pin { fill: var(--ink); stroke: var(--white); stroke-width: 3; }
-.ixg-pulse { fill: none; stroke: var(--accent-text); stroke-width: 2; transform-origin: 290px 226px; transform-box: view-box; animation: ixPulse 2.4s ease-out infinite; }
-.ixg-pulse.p2 { animation-delay: 1.2s; }
-.ixg-in { font: italic 600 26px var(--display); fill: var(--ink); }
-.ixg-city { font: 500 12px var(--body); fill: var(--ink-2); }
-@media (prefers-reduced-motion: reduce) {
-  .ixg-plane { display: none; }
-  .ixg-halo, .ixg-grid, .ixg-route, .ixg-pulse { animation: none; }
-}
+/* globe (canvas) */
+.ixg { position: relative; }
+.ixg canvas { display: block; width: 100%; aspect-ratio: 1; }
+.ixg-tag { position: absolute; right: 0; bottom: 8%; margin: 0; display: flex; gap: 10px; align-items: center; padding: 12px 16px; border-radius: 18px; background: rgba(255, 255, 255, .86); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border: 1px solid rgba(255, 255, 255, .95); box-shadow: 0 18px 40px -22px rgba(14, 15, 16, .5); animation: floaty 7s ease-in-out infinite; }
+.ixg-tag span:last-child { display: grid; line-height: 1.25; font-size: .82rem; color: var(--ink-2); }
+.ixg-tag b { font: italic 600 1.15rem/1.1 var(--display); color: var(--ink); }
+@media (prefers-reduced-motion: reduce) { .ixg-tag { animation: none; } }
 /* hero headline: lines slide up, as on the earlier version */
 .ixp-h1 .ix-line { display: inline; }
 @media (prefers-reduced-motion: no-preference) {
@@ -4203,3 +4187,95 @@ body .btn-ghost:hover { background-size: 100% 100%; color: var(--paper); transfo
 .ixq-local { color: var(--ink-2); font-size: .95rem; }
 @media (max-width: 899px) { .ixq { grid-template-columns: minmax(0, 1fr); } }
 @media (max-width: 560px) { .ixq-grid { grid-template-columns: minmax(0, 1fr); } .ixq-acts .btn { width: 100%; } }
+
+/* ---- depth pass (international patients) ---- */
+.ixp-hero { overflow: hidden; }
+.ixp-hero .hero-ring { right: -40px; top: -2%; }
+.ixp-ribbon { margin-top: clamp(36px, 5vw, 64px); }
+.ixp-world { position: relative; }
+.ixp-world::before { content: ""; position: absolute; left: -10%; top: 0; width: 60%; aspect-ratio: 1; background: radial-gradient(closest-side, rgba(231, 193, 33, .12), transparent 70%); pointer-events: none; }
+.ixp-fi { width: 40px; height: 40px; border-radius: 12px; display: grid; place-items: center; background: rgba(231, 193, 33, .18); color: var(--accent-text); margin-bottom: 6px; transition: transform .5s var(--ease), background .3s; }
+.ixp-facts li:hover .ixp-fi { transform: rotate(-8deg) scale(1.06); background: var(--accent); color: var(--accent-ink); }
+.ixp-facts li, .ipx-pick, .ipx-table, .ixp-inc-c, .ixp-how-c, .ixp-same, .ixq-form, .ixq-side, .ixp-hosp-d { box-shadow: 0 30px 60px -48px rgba(14, 15, 16, .45); }
+.ipx-out { box-shadow: 0 40px 70px -40px rgba(184, 148, 0, .55); }
+.ixp-inc-c { transition: transform .5s var(--ease), box-shadow .5s, opacity .8s var(--ease); }
+.ixp-inc-c:hover { transform: translateY(-5px); box-shadow: 0 36px 60px -40px rgba(14, 15, 16, .45); }
+#prices { position: relative; }
+#prices::before { content: ""; position: absolute; right: -8%; top: 10%; width: 50%; aspect-ratio: 1; background: radial-gradient(closest-side, rgba(231, 193, 33, .14), transparent 70%); pointer-events: none; }
+.ipx-price { animation: cardIn .5s var(--ease); }
+
+/* surgeon art with floating chips */
+.ixp-doc-art { position: relative; justify-self: center; width: min(100%, 440px); }
+.ixp-doc-art .ixp-doc-photo { max-width: none; }
+.ixp-ch { white-space: nowrap; }
+.ixp-ch.c1 { top: 10%; right: -14%; }
+.ixp-ch.c2 { bottom: 22%; left: -16%; animation-delay: -2.5s; }
+.ixp-ch.c3 { bottom: 4%; right: -8%; animation-delay: -4.5s; }
+@media (max-width: 899px) { .ixp-doc-art { width: min(100%, 340px); } .ixp-ch.c1 { right: -4%; } .ixp-ch.c2 { left: -4%; } .ixp-ch.c3 { right: -2%; } }
+
+/* how it works photo stack */
+.ixp-stack { position: relative; width: 100%; max-width: 420px; height: 380px; margin-top: 20px; }
+.ixp-st { position: absolute; margin: 0; border-radius: 24px; overflow: hidden; box-shadow: 0 40px 70px -40px rgba(14, 15, 16, .55); border: 6px solid var(--white); transition: transform .8s var(--ease); }
+.ixp-st img { width: 100%; height: 100%; object-fit: cover; }
+.ixp-st figcaption { position: absolute; left: 10px; right: 10px; bottom: 10px; padding: 8px 12px; border-radius: 12px; background: rgba(255, 255, 255, .9); font-size: .8rem; line-height: 1.3; backdrop-filter: blur(8px); }
+.ixp-st.a { left: 0; top: 0; width: 62%; height: 260px; transform: rotate(-4deg); z-index: 1; }
+.ixp-st.b { right: 0; bottom: 0; width: 56%; height: 300px; transform: rotate(3deg); z-index: 2; }
+.ixp-stack:hover .ixp-st.a { transform: rotate(-6deg) translate(-6px, -6px); }
+.ixp-stack:hover .ixp-st.b { transform: rotate(5deg) translate(6px, 6px); }
+@media (max-width: 899px) { .ixp-stack { height: 320px; margin: 16px auto 0; } .ixp-st.a { height: 220px; } .ixp-st.b { height: 250px; } }
+
+/* guide chapters: a little lift on their cards */
+.ixp-guide .lg-split .lg-art, .ixp-guide .lg-check, .ixp-guide .lg-tile, .ixp-guide .lg-steps li { box-shadow: 0 30px 60px -48px rgba(14, 15, 16, .45); }
+@media (prefers-reduced-motion: reduce) { .ixp-st, .ixp-fi, .ixp-inc-c { transition: none; } .ipx-price { animation: none; } }
+
+/* ---- round 2: deep globe card, hero flip, texture (international patients) ---- */
+.ixw { position: relative; }
+.ixw-card { position: relative; border-radius: var(--radius-lg); overflow: hidden; height: clamp(560px, 52vw, 700px); background: radial-gradient(120% 90% at 55% 70%, #1C2330 0%, #10141B 55%, #0A0C10 100%); box-shadow: 0 60px 120px -60px rgba(14, 15, 16, .75), inset 0 0 0 1px rgba(255, 255, 255, .06); isolation: isolate; }
+.ixw-card::before { content: ""; position: absolute; inset: 0; z-index: -1; background-image: radial-gradient(rgba(255, 255, 255, .07) 1px, transparent 1.2px); background-size: 22px 22px; mask-image: radial-gradient(80% 80% at 50% 50%, #000 40%, transparent 100%); -webkit-mask-image: radial-gradient(80% 80% at 50% 50%, #000 40%, transparent 100%); }
+.ixw-canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; cursor: grab; touch-action: pan-y; }
+.ixw-canvas:active { cursor: grabbing; }
+.ixw-legend, .ixw-facts { position: absolute; z-index: 2; background: rgba(16, 20, 27, .62); border: 1px solid rgba(255, 255, 255, .08); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-radius: 22px; color: #E9EAEC; }
+.ixw-legend { left: 24px; top: 24px; padding: 18px 20px; min-width: 220px; }
+.ixw-chip { display: inline-block; margin: 0 0 14px; padding: 6px 12px; border-radius: 999px; background: rgba(231, 193, 33, .14); border: 1px solid rgba(231, 193, 33, .45); color: #F0D24C; font: 600 .78rem/1 var(--body); letter-spacing: .04em; }
+.ixw-k { margin: 0 0 8px; font: 600 .68rem/1.3 var(--body); letter-spacing: .16em; text-transform: uppercase; color: #F0D24C; }
+.ixw-legend ul { list-style: none; margin: 0 0 14px; padding: 0; display: grid; gap: 6px; font-size: .92rem; }
+.ixw-legend ul:last-child { margin-bottom: 0; }
+.ixw-legend li { display: flex; align-items: center; gap: 10px; }
+.ixw-legend li i { width: 8px; height: 8px; border-radius: 50%; background: rgba(231, 193, 33, .5); box-shadow: 0 0 0 3px rgba(231, 193, 33, .12); }
+.ixw-legend li.in i { background: #E7C121; box-shadow: 0 0 0 4px rgba(231, 193, 33, .25), 0 0 14px rgba(231, 193, 33, .8); }
+.ixw-facts { right: 24px; top: 50%; transform: translateY(-50%); width: min(300px, 28%); list-style: none; margin: 0; padding: 10px; display: grid; align-content: center; gap: 6px; }
+.ixw-facts li { display: grid; grid-template-columns: 38px minmax(0, 1fr); gap: 12px; align-items: start; padding: 12px; border-radius: 16px; transition: background .3s; font-size: .88rem; line-height: 1.45; color: #B9BCC2; }
+.ixw-facts li:hover { background: rgba(255, 255, 255, .05); }
+.ixw-facts b { display: block; font: 600 1.25rem/1.2 var(--display); color: #fff; margin-bottom: 2px; }
+.ixw-facts .ixp-fi { width: 38px; height: 38px; margin: 0; background: rgba(231, 193, 33, .16); color: #F0D24C; }
+.ixw-hint { position: absolute; left: 24px; bottom: 22px; z-index: 2; margin: 0; display: inline-flex; gap: 8px; align-items: center; padding: 8px 14px; border-radius: 999px; background: rgba(255, 255, 255, .06); border: 1px solid rgba(255, 255, 255, .1); color: #B9BCC2; font-size: .82rem; pointer-events: none; }
+@media (max-width: 1023px) { .ixw-facts { width: 34%; } }
+@media (max-width: 760px) {
+  .ixw-card { height: auto; display: grid; padding: 16px; }
+  .ixw-canvas { position: relative; inset: auto; height: 400px; order: 1; margin: 0 -16px; width: calc(100% + 32px); }
+  .ixw-legend, .ixw-facts { position: relative; inset: auto; width: auto; min-width: 0; transform: none; }
+  .ixw-legend { order: 0; padding: 14px 16px; }
+  .ixw-legend ul { display: flex; flex-wrap: wrap; gap: 6px 14px; margin-bottom: 10px; }
+  .ixw-facts { order: 2; margin-top: 8px; }
+  .ixw-hint { display: none; }
+}
+
+/* hero: doctor and hospital flip */
+.ixp-flip { position: relative; z-index: 1; aspect-ratio: 4 / 5; perspective: 1600px; }
+.ixp-flipper { position: absolute; inset: 0; transform-style: preserve-3d; animation: ixpFlip 12s cubic-bezier(.65, 0, .35, 1) 2.5s infinite; }
+.ixp-flip:hover .ixp-flipper { animation-play-state: paused; }
+@keyframes ixpFlip { 0%, 40% { transform: rotateY(0); } 50%, 90% { transform: rotateY(180deg); } 100% { transform: rotateY(360deg); } }
+.ixp-face { position: absolute; inset: 0; margin: 0; border-radius: 999px 999px 32px 32px; overflow: hidden; backface-visibility: hidden; -webkit-backface-visibility: hidden; background: linear-gradient(180deg, #F4EFDE, #EAE2C6); box-shadow: 0 40px 80px -40px rgba(14, 15, 16, .45); }
+.ixp-face img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 20%; }
+.ixp-face.back { transform: rotateY(180deg); }
+.ixp-face.back img { object-position: 40% 50%; }
+.ixp-face figcaption { position: absolute; left: 50%; bottom: 26%; transform: translateX(-50%); display: grid; justify-items: center; gap: 2px; padding: 8px 14px; border-radius: 14px; background: rgba(255, 255, 255, .88); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); font: 600 .9rem/1.2 var(--body); white-space: nowrap; box-shadow: 0 14px 30px -18px rgba(14, 15, 16, .5); }
+.ixp-face figcaption .label { margin: 0; font-size: .62rem; color: var(--accent-text); }
+@media (prefers-reduced-motion: reduce) { .ixp-flipper { animation: none; } }
+
+/* texture: faint dot grid like a printed map */
+.ixp-dots { background-image: radial-gradient(rgba(110, 91, 0, .13) 1px, transparent 1.3px); background-size: 24px 24px; }
+.ixp-hosp figure { position: relative; }
+.ixp-hosp figure img[data-par] { height: calc(100% + 70px); margin-top: -35px; }
+.ixp-hosp-b { overflow: hidden; }
+@media (max-width: 600px) { .ixp-hero .hero-ring { display: none; } }

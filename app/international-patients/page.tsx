@@ -8,8 +8,9 @@ import IntlPrices from "@/components/IntlPrices";
 import IntlEnquiry from "@/components/IntlEnquiry";
 import IntlGlobe from "@/components/IntlGlobe";
 import { Chapters } from "@/components/Long";
+import { Motion } from "@/components/Tx";
 import { intlChapters, intlFaqs } from "@/lib/long/intl";
-import { inclusions } from "@/lib/intl";
+import { inclusions, intlRoutes } from "@/lib/intl";
 import { breadcrumbNode, faqNode, graph, jsonLd, physicianRef, webpageNode } from "@/lib/schema";
 import { abs, socialMeta } from "@/lib/seo";
 import { img, site } from "@/lib/site";
@@ -27,11 +28,13 @@ export const metadata: Metadata = {
 const Arrow = () => <span aria-hidden="true">→</span>;
 
 const facts = [
-  { n: "USD 4,000", t: "starting package price, for one knee replacement" },
-  { n: "About 3 weeks", t: "typical stay in India, from tests to your final review" },
-  { n: "Video call", t: "with Dr. Anand before you book any travel" },
-  { n: "Up to 2", t: "family members can travel with you on a medical attendant visa" },
+  { icon: "id", n: "USD 4,000", t: "starting package price, for one knee replacement" },
+  { icon: "clock", n: "About 3 weeks", t: "typical stay in India, from tests to your final review" },
+  { icon: "camera", n: "Video call", t: "with Dr. Anand before you book any travel" },
+  { icon: "users", n: "Up to 2", t: "family members can travel with you on a medical attendant visa" },
 ];
+
+const ribbon = ["Package prices in US dollars", "Video call before you travel", "Written estimate before you book", "Medical visa letter from the hospital", "About 3 weeks in India", "Video follow-up after you go home"];
 
 const journey = [
   { icon: "chat", when: "From home", t: "Send your reports", d: "Send your X-rays, any MRI and a short note about your pain, on WhatsApp or by email. Phone photos of the X-ray films are enough to start." },
@@ -110,45 +113,71 @@ export default function Page() {
                 </ul>
               </div>
               <div className="hero-art">
-                <div className="arch">
-                  <picture>
-                    <source media="(max-width: 899px)" srcSet={img("dr-sumit-anand-square.webp")} width={1000} height={1000} />
-                    {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img src={img("dr-sumit-anand.webp")} alt="Dr. Sumit Anand, joint replacement surgeon, in a white coat" width={956} height={1200} fetchPriority="high" />
-                  </picture>
+                <div className="ixp-flip">
+                  <div className="ixp-flipper">
+                    <figure className="ixp-face front">
+                      <picture>
+                        <source media="(max-width: 899px)" srcSet={img("dr-sumit-anand-square.webp")} width={1000} height={1000} />
+                        {/* eslint-disable-next-line @next/next/no-img-element */}
+                        <img src={img("dr-sumit-anand.webp")} alt="Dr. Sumit Anand, joint replacement surgeon, in a white coat" width={956} height={1200} fetchPriority="high" />
+                      </picture>
+                      <figcaption><span className="label">Your surgeon</span>Dr. Sumit Anand</figcaption>
+                    </figure>
+                    <figure className="ixp-face back">
+                      {/* eslint-disable-next-line @next/next/no-img-element */}
+                      <img src={img("miracles-apollo-spectra-exterior-day.webp")} alt="Apollo Spectra Hospital, Sector 82, Gurugram" width={1400} height={933} loading="lazy" />
+                      <figcaption><span className="label">Your hospital</span>Apollo Spectra, Gurugram</figcaption>
+                    </figure>
+                  </div>
                 </div>
                 <div className="ixp-pcard" aria-label="Package prices from">
                   <p className="label accent">Packages from</p>
                   <p><span>Knee</span><b>USD 4,000</b></p>
                   <p><span>Hip</span><b>USD 5,200</b></p>
                 </div>
+                <svg className="hero-ring" viewBox="0 0 200 200" aria-hidden="true">
+                  <defs><path id="ixring" d="M100 100 m-80 0 a80 80 0 1 1 160 0 a80 80 0 1 1 -160 0" /></defs>
+                  <text><textPath href="#ixring" textLength="495">INTERNATIONAL PATIENTS · KNEE · HIP · USD PACKAGES ·</textPath></text>
+                </svg>
                 <HeroCreds />
               </div>
             </div>
           </div>
+          <div className="pk-ribbon ixp-ribbon" aria-hidden="true"><div>{[...ribbon, ...ribbon].map((r, i) => <span key={i}><i />{r}</span>)}</div></div>
+          <ul className="sr">{ribbon.map((r) => <li key={r}>{r}</li>)}</ul>
         </section>
 
-        {/* AT A GLANCE: globe with planes flying in to India */}
-        <section className="sec ixp-world" aria-labelledby="ixp-world-h">
-          <div className="wrap ixp-world-grid">
-            <div className="ixp-world-art" data-reveal><IntlGlobe /></div>
-            <div className="ixp-world-t">
-              <div data-reveal>
+        {/* AT A GLANCE: real globe in a deep card, flights landing in Gurugram */}
+        <section className="sec ixw" aria-labelledby="ixw-h">
+          <div className="wrap">
+            <div className="sec-head split" data-reveal>
+              <div>
                 <p className="label">At a glance</p>
-                <h2 className="h2" id="ixp-world-h">Planned from home, treated in <em>Gurugram</em></h2>
-                <p className="lede">You send your reports, speak with Dr. Anand on video and receive a written estimate, all before you travel. You book flights only once you have a clear plan.</p>
+                <h2 className="h2" id="ixw-h">Planned from home, treated in <em>Gurugram</em></h2>
               </div>
-              <ul className="ixp-facts">
-                {facts.map((f, i) => (
-                  <li key={f.n} data-reveal style={{ transitionDelay: `${i * 90}ms` }}><b>{f.n}</b><span>{f.t}</span></li>
+              <p className="lede">You send your reports, speak with Dr. Anand on video and receive a written estimate, all before you travel. You book flights only once you have a clear plan.</p>
+            </div>
+            <div className="ixw-card" data-reveal>
+              <IntlGlobe />
+              <div className="ixw-legend">
+                <p className="ixw-chip">International patients</p>
+                <p className="ixw-k">Flights shown from</p>
+                <ul>{intlRoutes.map((r) => <li key={r.label}><i />{r.label}</li>)}</ul>
+                <p className="ixw-k">Surgery in</p>
+                <ul><li className="in"><i />Gurugram, India</li></ul>
+              </div>
+              <ul className="ixw-facts">
+                {facts.map((f) => (
+                  <li key={f.n}><span className="ixp-fi"><Icon name={f.icon} size={18} /></span><span><b>{f.n}</b>{f.t}</span></li>
                 ))}
               </ul>
+              <p className="ixw-hint"><Icon name="hand" size={16} />Drag to turn the globe</p>
             </div>
           </div>
         </section>
 
         {/* PRICES */}
-        <section className="sec" id="prices">
+        <section className="sec ixp-dots" id="prices">
           <div className="wrap">
             <div className="sec-head split" data-reveal>
               <div>
@@ -194,10 +223,15 @@ export default function Page() {
         <section className="sec paper-2 rounded-top" id="surgeon">
           <div className="wrap">
             <div className="ixp-doc">
-              <figure className="ixp-doc-photo" data-reveal="clip">
+              <div className="ixp-doc-art" data-reveal>
+              <figure className="ixp-doc-photo">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img src={img("dr-sumit-anand-white-coat.webp")} alt="Dr. Sumit Anand, joint replacement and sports injury surgeon" width={1254} height={1254} loading="lazy" />
               </figure>
+                <div className="anno ixp-ch c1"><span className="label">Trained at</span><b>AIIMS, New Delhi</b></div>
+                <div className="anno ixp-ch c2"><span className="label">Fellowships</span><b>USA · Germany · Switzerland</b></div>
+                <div className="anno ixp-ch c3"><span className="label">Registered</span><b>Delhi Medical Council</b></div>
+              </div>
               <div className="ixp-doc-t" data-reveal>
                 <p className="label">Your surgeon</p>
                 <h2 className="h2">Dr. Sumit <em>Anand</em></h2>
@@ -233,13 +267,25 @@ export default function Page() {
         </section>
 
         {/* HOW IT WORKS */}
-        <section className="sec" id="how-it-works">
+        <section className="sec ixp-dots" id="how-it-works">
           <div className="wrap ix-j-grid">
             <div className="ix-j-head" data-reveal>
               <p className="label">Step by step</p>
               <h2 className="h2">How it <em>works</em></h2>
               <p className="lede">Most of the planning happens from home, so your time in India goes to surgery and recovery.</p>
               <a className="btn btn-primary" href="#contact">Send your reports</a>
+              <div className="ixp-stack" data-par="-0.04">
+                <figure className="ixp-st a">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img src={img("tashkent-opd-knee-examination.webp")} alt="Dr. Sumit Anand examining a patient's knee" width={968} height={960} loading="lazy" />
+                  <figcaption>Examining a knee</figcaption>
+                </figure>
+                <figure className="ixp-st b">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img src={img("knee-replacement-surgery-team.webp")} alt="Dr. Sumit Anand and the team during a knee replacement" width={1050} height={1400} loading="lazy" />
+                  <figcaption>In the operating room with his team</figcaption>
+                </figure>
+              </div>
             </div>
             <ol className="ix-j ixp-j">
               {journey.map((s, i) => (
@@ -274,11 +320,11 @@ export default function Page() {
             <div className="ixp-hosp">
               <figure className="ixp-hosp-a" data-reveal="clip">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={img("miracles-apollo-spectra-exterior-day.webp")} alt="Apollo Spectra Hospital, Sector 82, Gurugram, from the outside" width={1400} height={933} loading="lazy" />
+                <img src={img("miracles-apollo-spectra-exterior-day.webp")} alt="Apollo Spectra Hospital, Sector 82, Gurugram, from the outside" width={1400} height={933} loading="lazy" data-par="0.06" />
               </figure>
               <figure className="ixp-hosp-b" data-reveal="clip">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={img("hospital-reception-lounge.webp")} alt="Reception and waiting lounge at Apollo Spectra Hospital, Sector 82" width={1400} height={788} loading="lazy" />
+                <img src={img("hospital-reception-lounge.webp")} alt="Reception and waiting lounge at Apollo Spectra Hospital, Sector 82" width={1400} height={788} loading="lazy" data-par="0.05" />
               </figure>
               <dl className="ixp-hosp-d" data-reveal>
                 <div><dt>Address</dt><dd>{site.address.line1}, {site.address.line2}, {site.address.line3}</dd></div>
@@ -310,7 +356,7 @@ export default function Page() {
         </section>
 
         {/* CONTACT */}
-        <section className="sec ixp-contact" id="contact">
+        <section className="sec ixp-contact ixp-dots" id="contact">
           <div className="wrap">
             <div className="sec-head split" data-reveal>
               <div>
@@ -325,6 +371,7 @@ export default function Page() {
       </main>
       <Footer />
       <Reveal />
+      <Motion />
     </>
   );
 }

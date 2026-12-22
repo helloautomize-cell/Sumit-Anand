@@ -42,3 +42,10 @@ export const inclusions = {
     "Food and day-to-day costs during your stay",
   ],
 };
+
+// Flight routes drawn on the globe (labels are countries patients may travel from).
+export const intlRoutes: { label: string; from: [number, number] }[] = [
+  { label: "USA", from: [-74.0, 40.7] },
+  { label: "United Kingdom", from: [-0.13, 51.5] },
+  { label: "Uzbekistan", from: [69.24, 41.3] },
+];
