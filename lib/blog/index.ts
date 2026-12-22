@@ -24,6 +24,18 @@ import { post as hipImplants } from "./posts/hip-implant-bearings-cemented-uncem
 import { post as hipPrecautions } from "./posts/hip-precautions-dislocation-after-replacement";
 import { post as legLength } from "./posts/leg-length-limp-after-hip-replacement";
 import { post as hipUnder50 } from "./posts/hip-replacement-under-50";
+import { post as hipPain } from "./posts/hip-and-groin-pain-in-adults-causes-beyond-arthritis";
+import { post as fai } from "./posts/femoroacetabular-impingement-fai-hip-pain";
+import { post as labralTear } from "./posts/hip-labral-tear-clicking-catching-groin-pain";
+import { post as avn } from "./posts/avascular-necrosis-hip-young-adults";
+import { post as outerHip } from "./posts/outer-hip-pain-lying-on-side-trochanteric-bursitis";
+import { post as hipOrBack } from "./posts/hip-pain-or-back-pain-where-pain-comes-from";
+import { post as revisionPillar } from "./posts/revision-joint-replacement-why-implants-fail-warning-signs";
+import { post as jointInfection } from "./posts/infection-after-joint-replacement-signs-tests-treatment";
+import { post as looseningWear } from "./posts/implant-loosening-wear-xray-when-revision-needed";
+import { post as stiffKneeReplacement } from "./posts/painful-stiff-knee-replacement-after-a-year";
+import { post as groinAfterHip } from "./posts/groin-thigh-pain-after-hip-replacement";
+import { post as implantFracture } from "./posts/fracture-around-knee-or-hip-implant-after-fall";
 export type { Post, BBlock } from "./types";
 
 /** All posts, newest first. Add a new post file in lib/blog/posts/ and list it here. */
@@ -53,6 +65,18 @@ export const posts: Post[] = [
   hipPrecautions,
   legLength,
   hipUnder50,
+  hipPain,
+  revisionPillar,
+  implantFracture,
+  looseningWear,
+  stiffKneeReplacement,
+  groinAfterHip,
+  outerHip,
+  hipOrBack,
+  jointInfection,
+  fai,
+  labralTear,
+  avn,
 ].sort((a, b) => b.date.localeCompare(a.date));
 export const postBySlug = (slug: string) => posts.find((p) => p.slug === slug);
 
@@ -82,7 +106,6 @@ export const postMins = (p: Post) => Math.max(4, Math.round(postWords(p) / 230))
 
 /** Planned topics shown as "coming soon" cards on the hub until the posts exist. Delete an entry once its post is live. */
 export const upcoming: { t: string; category: string; d: string }[] = [
-  { t: "Avascular necrosis of the hip: why young adults get it and what helps", category: "Hip", d: "How steroids, alcohol and some illnesses cut the blood supply to the ball of the hip, and why finding it early widens the choices." },
   { t: "ACL rehab for cricketers and footballers: the nine-month road back", category: "Sport", d: "What happens in each phase of rehab after ACL reconstruction, the tests used before a return to play, and how to lower the chance of a second tear." },
   { t: "Travelling, flying and airport scanners with a joint replacement", category: "Living well", d: "Long flights, clot prevention, metal detectors, travel insurance and what to carry in your hand luggage after a knee or hip replacement." },
 ];

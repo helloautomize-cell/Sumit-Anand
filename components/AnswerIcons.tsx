@@ -72,6 +72,17 @@ const I: Record<string, ReactNode> = {
   arrow: <><path d="M8 32h46M40 18l14 14-14 14" className="a" /></>,
 
   /* ---------- blog topics ---------- */
+  pinch: <><path d="M14 16c4-10 26-10 30 2" /><circle cx="29" cy="28" r="11" /><path d="M36 36l9 9c2 5 3 10 3 15M27 39c1 7 2 14 2 21" /><path d="M46 20l8-6M48 28h10M40 12l3-9" className="a" /></>,
+  labrum: <><path d="M10 38c0-30 44-30 44 0" /><circle cx="32" cy="38" r="14" /><path d="M10 38c2 4 5 5 8 3M54 38c-2 4-5 5-8 3" className="a" strokeWidth="4" /><path d="M42 20l3 6-4 2 3 5" className="a" /></>,
+  avnHip: <><path d="M14 24a17 17 0 1 1 30 11l6 8c2 6 2 11 2 17M18 36c6 6 14 5 16 8s3 9 3 16" /><path d="M19 15c6 7 14 7 22 1" className="a" /><path d="M24 12l1 3M31 10v4M37 12l-2 3" className="a" /></>,
+  outerHip: <><path d="M18 6c-2 14-6 20-4 32s6 14 6 22M42 6c0 12 10 18 10 30s-8 14-8 24" /><circle cx="44" cy="34" r="6" className="a" /><path d="M54 28l6-4M55 36h7M54 43l6 4" className="a" /></>,
+  hipBack: <><rect x="12" y="6" width="16" height="9" rx="3" /><rect x="14" y="19" width="16" height="9" rx="3" className="a" /><rect x="12" y="32" width="16" height="9" rx="3" /><path d="M20 43c2 8 10 8 18 4" /><circle cx="45" cy="44" r="8" /><path d="M50 50l6 10" /><path d="M46 14c0-6 12-6 12 1 0 4-6 5-6 10M52 31v.5" className="a" /></>,
+  revision: <><Knee /><path d="M8 24C10 12 20 6 30 7M25 3l6 4-5 5M56 40c-2 12-12 18-22 17M39 61l-6-4 5-5" className="a" /></>,
+  germ: <><circle cx="32" cy="32" r="13" /><path d="M32 19V8M32 45v11M19 32H8M45 32h11M23 23l-8-8M41 41l8 8M41 23l8-8M23 41l-8 8" /><circle cx="28" cy="29" r="3" className="a" /><circle cx="37" cy="36" r="2" className="a" /></>,
+  loose: <><path d="M16 26v34h24V26" /><path d="M24 8a9 9 0 1 1 8 14l2 28-6 6-4-6 1-28z" /><path d="M20 30v22M36 30v22" className="a" strokeDasharray="3 4" /><path d="M46 20l8-4M46 30h10" className="a" /></>,
+  stiffKnee: <><path d="M14 4l6 26c0 6 4 10 10 10h26M28 4l4 24c1 1 2 2 4 2h20" /><path d="M10 44a22 22 0 0 0 26 14" className="a" /><path d="M30 52l7 6-9 3" className="a" /></>,
+  groinHip: <><path d="M12 12c4-8 26-8 32 2" /><circle cx="28" cy="24" r="10" className="a" /><path d="M34 30l8 8c2 6 2 14 2 22M26 34c0 8 4 18 6 26M35 35l1 22" /><path d="M16 36l-6 6M18 44l-3 8" className="a" /></>,
+  fracture: <><path d="M22 4c0 10 2 16 4 22M38 4c0 10-2 14-3 20M28 40c-2 8-4 12-4 20M40 38c0 8 0 14 2 22" /><path d="M22 30l7-4 3 5 6-7M24 40l6-4 4 6 8-6" className="a" /></>,
   syringe: <><path d="M40 10l14 14M47 17l-6 6M22 28l14 14 11-11-14-14z" /><path d="M26 32l-10 10M16 42l-8 14 14-8" className="a" /><path d="M29 25l4 4M34 20l4 4" /></>,
   bowLeg: <><path d="M20 8c-6 14-6 34 0 48M44 8c6 14 6 34 0 48" /><path d="M32 10v44" strokeDasharray="3 4" className="a" /><path d="M16 32h8M40 32h8" className="a" /></>,
   scale: <><rect x="10" y="12" width="44" height="44" rx="8" /><path d="M20 26a12 12 0 0 1 24 0" /><path d="M32 26l6-8" className="a" /><circle cx="32" cy="26" r="2.5" className="a" /><path d="M18 44h28" /></>,
