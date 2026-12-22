@@ -6,6 +6,7 @@ import Icon from "@/components/Icon";
 import HeroCreds from "@/components/HeroCreds";
 import IntlPrices from "@/components/IntlPrices";
 import IntlEnquiry from "@/components/IntlEnquiry";
+import IntlGlobe from "@/components/IntlGlobe";
 import { Chapters } from "@/components/Long";
 import { intlChapters, intlFaqs } from "@/lib/long/intl";
 import { inclusions } from "@/lib/intl";
@@ -92,7 +93,11 @@ export default function Page() {
             <div className="hero-grid">
               <div className="hero-copy">
                 <p className="label eyebrow"><span className="ey-dot" aria-hidden="true" />International patients · Knee and hip replacement</p>
-                <h1 className="h1 ixp-h1">Knee and hip replacement in India for <em>international</em> patients</h1>
+                <h1 className="h1 ixp-h1">
+                  <span className="ix-line"><span>Knee and hip replacement</span></span>{" "}
+                  <span className="ix-line"><span>in India for <em>international</em></span></span>{" "}
+                  <span className="ix-line"><span>patients</span></span>
+                </h1>
                 <p className="lede">Package prices in US dollars, a video consultation with Dr. Sumit Anand before you travel, and the same surgeon from your first message to your last follow-up. Surgery is at {site.hospital}, Gurugram, about an hour by road from Delhi airport.</p>
                 <div className="cta-row">
                   <a className="btn btn-primary btn-split" href="#contact">Send your reports <span className="ico"><Arrow /></span></a>
@@ -123,14 +128,22 @@ export default function Page() {
           </div>
         </section>
 
-        {/* AT A GLANCE */}
-        <section className="ixp-facts" aria-label="At a glance">
-          <div className="wrap">
-            <ul>
-              {facts.map((f, i) => (
-                <li key={f.n} data-reveal style={{ transitionDelay: `${i * 70}ms` }}><b>{f.n}</b><span>{f.t}</span></li>
-              ))}
-            </ul>
+        {/* AT A GLANCE: globe with planes flying in to India */}
+        <section className="sec ixp-world" aria-labelledby="ixp-world-h">
+          <div className="wrap ixp-world-grid">
+            <div className="ixp-world-art" data-reveal><IntlGlobe /></div>
+            <div className="ixp-world-t">
+              <div data-reveal>
+                <p className="label">At a glance</p>
+                <h2 className="h2" id="ixp-world-h">Planned from home, treated in <em>Gurugram</em></h2>
+                <p className="lede">You send your reports, speak with Dr. Anand on video and receive a written estimate, all before you travel. You book flights only once you have a clear plan.</p>
+              </div>
+              <ul className="ixp-facts">
+                {facts.map((f, i) => (
+                  <li key={f.n} data-reveal style={{ transitionDelay: `${i * 90}ms` }}><b>{f.n}</b><span>{f.t}</span></li>
+                ))}
+              </ul>
+            </div>
           </div>
         </section>
 

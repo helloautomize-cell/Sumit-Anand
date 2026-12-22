@@ -4012,7 +4012,7 @@ body .btn-ghost:hover { background-size: 100% 100%; color: var(--paper); transfo
    International patients (ixp-, ipx-, ixq-): light layout that follows the home and treatment pages
    ========================================================================== */
 .ixp-hero .crumbs ol { margin-bottom: clamp(16px, 2.4vw, 28px); }
-.ixp-h1 { font-size: clamp(2.4rem, 4.4vw, 4rem); line-height: 1.06; max-width: 17ch; }
+.ixp-h1 { font-size: clamp(2.2rem, 3.7vw, 3.45rem); line-height: 1.08; max-width: none; }
 .ixp-hero .hero-grid { grid-template-columns: 1.2fr .8fr; }
 @media (max-width: 899px) { .ixp-hero .hero-grid { grid-template-columns: minmax(0, 1fr); } }
 .ixp-ticks { list-style: none; margin: 4px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px 18px; }
@@ -4025,13 +4025,45 @@ body .btn-ghost:hover { background-size: 100% 100%; color: var(--paper); transfo
 .ixp-pcard b { font: 600 1.25rem/1.1 var(--display); font-variant-numeric: tabular-nums; }
 @media (max-width: 899px) { .ixp-pcard { left: 0; top: 4%; min-width: 0; padding: 12px 14px; } .ixp-pcard b { font-size: 1.05rem; } }
 
-/* at a glance */
-.ixp-facts { padding: 0 0 clamp(24px, 4vw, 48px); }
-.ixp-facts ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
-.ixp-facts li { display: grid; gap: 6px; align-content: start; padding: 22px; border-radius: 22px; background: var(--white); border: 1px solid var(--line); }
+/* at a glance: globe + facts */
+.ixp-world { padding-top: clamp(24px, 4vw, 48px); }
+.ixp-world-grid { display: grid; grid-template-columns: minmax(0, .95fr) minmax(0, 1.05fr); gap: clamp(28px, 5vw, 72px); align-items: center; }
+.ixp-world-t .lede { margin-top: 16px; }
+.ixp-facts { list-style: none; margin: 28px 0 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.ixp-facts li { display: grid; gap: 6px; align-content: start; padding: 20px; border-radius: 22px; background: var(--white); border: 1px solid var(--line); transition: transform .5s var(--ease), border-color .4s, opacity .8s var(--ease); }
+.ixp-facts li:hover { transform: translateY(-4px); border-color: var(--accent); }
 .ixp-facts b { font: 600 clamp(1.4rem, 2.2vw, 1.8rem)/1.1 var(--display); }
 .ixp-facts span { color: var(--ink-2); font-size: .95rem; line-height: 1.45; }
-@media (max-width: 899px) { .ixp-facts ul { grid-template-columns: repeat(2, minmax(0, 1fr)); } .ixp-facts li { padding: 16px; } }
+@media (max-width: 899px) { .ixp-world-grid { grid-template-columns: minmax(0, 1fr); } .ixp-world-art { max-width: 380px; margin: 0 auto; width: 100%; } .ixp-facts li { padding: 16px; } }
+
+/* globe */
+.ixg svg { width: 100%; height: auto; display: block; overflow: visible; }
+.ixg-halo { fill: none; stroke: rgba(231, 193, 33, .35); stroke-width: 1.5; stroke-dasharray: 3 9; animation: ixSpin 70s linear infinite; transform-origin: 230px 220px; transform-box: view-box; }
+.ixg-sea { filter: drop-shadow(0 40px 50px rgba(110, 91, 0, .18)); }
+.ixg-rim { fill: none; stroke: rgba(110, 91, 0, .22); stroke-width: 1.5; }
+.ixg-grid ellipse, .ixg-grid path { fill: none; stroke: rgba(110, 91, 0, .12); stroke-width: 1; }
+.ixg-grid { animation: ixgDrift 9s ease-in-out infinite alternate; transform-origin: 230px 220px; transform-box: view-box; }
+@keyframes ixgDrift { to { transform: scaleX(.92); } }
+.ixg-india { fill: var(--accent); stroke: #B89400; stroke-width: 1.5; stroke-linejoin: round; }
+.ixg-route { fill: none; stroke: var(--accent-text); stroke-width: 1.8; stroke-dasharray: 5 7; stroke-linecap: round; opacity: .7; animation: ixDash 1.6s linear infinite; }
+.ixg-from { fill: var(--white); stroke: var(--ink); stroke-width: 2; }
+.ixg-lbl { font: 600 12px var(--body); letter-spacing: .12em; text-transform: uppercase; fill: var(--ink-2); }
+.ixg-plane { offset-rotate: auto; offset-distance: 0%; opacity: 0; animation: ixFly 5.2s var(--ease) infinite; }
+.ixg-plane path { fill: var(--ink); }
+.ixg-pin { fill: var(--ink); stroke: var(--white); stroke-width: 3; }
+.ixg-pulse { fill: none; stroke: var(--accent-text); stroke-width: 2; transform-origin: 290px 226px; transform-box: view-box; animation: ixPulse 2.4s ease-out infinite; }
+.ixg-pulse.p2 { animation-delay: 1.2s; }
+.ixg-in { font: italic 600 26px var(--display); fill: var(--ink); }
+.ixg-city { font: 500 12px var(--body); fill: var(--ink-2); }
+@media (prefers-reduced-motion: reduce) {
+  .ixg-plane { display: none; }
+  .ixg-halo, .ixg-grid, .ixg-route, .ixg-pulse { animation: none; }
+}
+/* hero headline: lines slide up, as on the earlier version */
+.ixp-h1 .ix-line { display: inline; }
+@media (prefers-reduced-motion: no-preference) {
+  .ixp-h1 .ix-line { display: block; overflow: hidden; padding-bottom: .06em; }
+}
 
 /* price picker + table */
 .ipx { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px; }
