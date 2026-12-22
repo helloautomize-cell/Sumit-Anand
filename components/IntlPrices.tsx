@@ -1,11 +1,7 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
 import { askWa } from "@/lib/site";
-import { prices } from "@/lib/intl";
-
-
-
-const fmt = (n: number) => `USD ${n.toLocaleString("en-US")}`;
+import { findPrice, usd, type Joint } from "@/lib/intl";
 
 function useCount(to: number) {
   const [v, setV] = useState(to);
@@ -15,7 +11,7 @@ function useCount(to: number) {
     if (start === to || matchMedia("(prefers-reduced-motion: reduce)").matches) { setV(to); from.current = to; return; }
     let raf = 0; const t0 = performance.now();
     const step = (t: number) => {
-      const k = Math.min(1, (t - t0) / 700); const e = 1 - (1 - k) ** 3;
+      const k = Math.min(1, (t - t0) / 500); const e = 1 - (1 - k) ** 3;
       setV(Math.round(start + (to - start) * e));
       if (k < 1) raf = requestAnimationFrame(step); else from.current = to;
     };
@@ -25,59 +21,89 @@ function useCount(to: number) {
   return v;
 }
 
+const rows: { joint: Joint; both: boolean; t: string }[] = [
+  { joint: "Knee", both: false, t: "One knee" },
+  { joint: "Knee", both: true, t: "Both knees" },
+  { joint: "Hip", both: false, t: "One hip" },
+  { joint: "Hip", both: true, t: "Both hips" },
+];
+
+// Price picker and full price table in one widget: choosing in either updates the other.
 export default function IntlPrices() {
-  const [joint, setJoint] = useState<"Knee" | "Hip">("Knee");
+  const [joint, setJoint] = useState<Joint>("Knee");
   const [both, setBoth] = useState(false);
   const [robotic, setRobotic] = useState(false);
-  const pick = prices.find((p) => p.joint === joint && p.robotic === robotic && p.sides.startsWith(both ? "Both" : "One"))!;
+  const pick = findPrice(joint, both, robotic);
   const v = useCount(pick.usd);
-  const max = 9500;
+  const one = joint === "Knee" ? "One knee" : "One hip";
+  const two = joint === "Knee" ? "Both knees" : "Both hips";
+  const choose = (j: Joint, b: boolean, r: boolean) => { setJoint(j); setBoth(b); setRobotic(r); };
+
   return (
-    <div className="ip">
-      <div className="ip-ctrl">
-        <div className="ip-row">
-          <span className="ip-k">Joint</span>
-          <div className="seg" role="group" aria-label="Joint">
-            {(["Knee", "Hip"] as const).map((j) => <button key={j} type="button" aria-pressed={joint === j} onClick={() => setJoint(j)}>{j}</button>)}
+    <div className="ipx-wrap">
+      <div className="ipx">
+        <div className="ipx-pick">
+          <div className="ipx-row">
+            <span className="ipx-k" id="ipx-joint">Joint</span>
+            <div className="seg" role="group" aria-labelledby="ipx-joint">
+              {(["Knee", "Hip"] as const).map((j) => <button key={j} type="button" aria-pressed={joint === j} onClick={() => setJoint(j)}>{j}</button>)}
+            </div>
+          </div>
+          <div className="ipx-row">
+            <span className="ipx-k" id="ipx-sides">How many</span>
+            <div className="seg" role="group" aria-labelledby="ipx-sides">
+              <button type="button" aria-pressed={!both} onClick={() => setBoth(false)}>{one}</button>
+              <button type="button" aria-pressed={both} onClick={() => setBoth(true)}>{two}</button>
+            </div>
+          </div>
+          <div className="ipx-row">
+            <span className="ipx-k" id="ipx-tech">Technique</span>
+            <div className="seg" role="group" aria-labelledby="ipx-tech">
+              <button type="button" aria-pressed={!robotic} onClick={() => setRobotic(false)}>Standard</button>
+              <button type="button" aria-pressed={robotic} onClick={() => setRobotic(true)}>Robotic-assisted</button>
+            </div>
+            <p className="ipx-help">Not sure? Dr. Anand tells you on the video call whether robotic-assisted surgery adds anything for your joint.</p>
           </div>
         </div>
-        <div className="ip-row">
-          <span className="ip-k">Sides</span>
-          <div className="seg" role="group" aria-label="Sides">
-            <button type="button" aria-pressed={!both} onClick={() => setBoth(false)}>One side</button>
-            <button type="button" aria-pressed={both} onClick={() => setBoth(true)}>Both sides</button>
-          </div>
-        </div>
-        <div className="ip-row">
-          <span className="ip-k">Technique</span>
-          <div className="seg" role="group" aria-label="Technique">
-            <button type="button" aria-pressed={!robotic} onClick={() => setRobotic(false)}>Standard</button>
-            <button type="button" aria-pressed={robotic} onClick={() => setRobotic(true)}>Robotic</button>
+
+        <div className="ipx-out" aria-live="polite">
+          <p className="label accent">Package price</p>
+          <p className="ipx-name">{pick.t}</p>
+          <p className="ipx-price"><span>USD</span>{v.toLocaleString("en-US")}</p>
+          <p className="ipx-per">Per patient, 2026 price. Confirmed in your written estimate before you travel.</p>
+          <div className="ipx-acts">
+            <a className="btn btn-primary" href={askWa(`the international package for ${pick.t.toLowerCase()} (${usd(pick.usd)})`)} target="_blank" rel="noopener">Ask about this package</a>
+            <a className="tlink" href="#included">What the price covers <span aria-hidden="true">↓</span></a>
           </div>
         </div>
       </div>
-      <div className="ip-out" aria-live="polite">
-        <div className="ip-art" aria-hidden="true">
-          <svg viewBox="0 0 200 200" className={`ip-svg ${joint === "Hip" ? "hip" : "knee"} ${both ? "both" : ""} ${robotic ? "robo" : ""}`}>
-            <circle className="ip-ring" cx="100" cy="100" r="86" />
-            <circle className="ip-ring2" cx="100" cy="100" r="70" />
-            <g className="ip-l">
-              <path d="M84 20 V80 C84 92 76 96 76 104 C76 112 88 114 100 114 C112 114 124 112 124 104 C124 96 116 92 116 80 V20" />
-              <path d="M80 182 V132 C80 126 88 122 100 122 C112 122 120 126 120 132 V182" />
-            </g>
-            <g className="ip-h">
-              <path d="M30 60 C60 48 100 54 118 74" />
-              <circle cx="108" cy="96" r="20" />
-              <path d="M100 116 L84 170 M118 114 L120 170" />
-            </g>
-            <path className="ip-beam" d="M100 14 L100 186" />
-          </svg>
-        </div>
-        <p className="ip-name">{pick.t}</p>
-        <p className="ip-price"><span>USD</span>{v.toLocaleString("en-US")}</p>
-        <div className="ip-bar"><i style={{ width: `${(pick.usd / max) * 100}%` }} /></div>
-        <p className="fine">Package price per patient. Your written estimate confirms exactly what it includes before you travel.</p>
-        <a className="btn btn-primary" href={askWa(`the international package for ${pick.t.toLowerCase()} (${fmt(pick.usd)})`)} target="_blank" rel="noopener">Ask about this package</a>
+
+      <div className="ipx-table">
+        <table>
+          <caption>All packages, per patient, in US dollars</caption>
+          <thead>
+            <tr><th scope="col">Joint replacement</th><th scope="col">Standard</th><th scope="col">Robotic-assisted</th></tr>
+          </thead>
+          <tbody>
+            {rows.map((r) => (
+              <tr key={r.t}>
+                <th scope="row">{r.t}</th>
+                {[false, true].map((rob) => {
+                  const p = findPrice(r.joint, r.both, rob);
+                  const on = p === pick;
+                  return (
+                    <td key={String(rob)}>
+                      <button type="button" aria-pressed={on} aria-label={`${p.t}: ${usd(p.usd)}`} onClick={() => choose(r.joint, r.both, rob)}>
+                        {p.usd.toLocaleString("en-US")}
+                      </button>
+                    </td>
+                  );
+                })}
+              </tr>
+            ))}
+          </tbody>
+        </table>
+        <p className="fine">Prices for 2026, per patient, and subject to change. Your final cost depends on your medical tests and is confirmed in writing before you book travel.</p>
       </div>
     </div>
   );
