@@ -9,9 +9,9 @@ export const slug = (label: string) =>
 
 // Real photos already supplied, placed by hand into specific placeholders.
 export const phMap: Record<string, { src: string; alt: string }> = {
-  "Front entrance of Miracle Apollo Spectra": { src: "miracles-apollo-spectra-entrance-gate.webp", alt: "Entrance of Miracle Apollo Spectra, Gurgaon" },
-  "Reception desk at Miracle Apollo Spectra": { src: "hospital-reception-lounge.webp", alt: "Reception and waiting lounge at Miracle Apollo Spectra, Gurgaon" },
-  "Family arriving at Miracle Apollo Spectra reception": { src: "miracles-apollo-spectra-exterior-night.webp", alt: "Miracle Apollo Spectra, Gurgaon, in the evening" },
+  "Front entrance of Miracle Apollo Spectra": { src: "miracles-apollo-spectra-entrance-gate.webp", alt: "Entrance of Miracle Apollo Spectra, Gurugram" },
+  "Reception desk at Miracle Apollo Spectra": { src: "hospital-reception-lounge.webp", alt: "Reception and waiting lounge at Miracle Apollo Spectra, Gurugram" },
+  "Family arriving at Miracle Apollo Spectra reception": { src: "miracles-apollo-spectra-exterior-night.webp", alt: "Miracle Apollo Spectra, Gurugram, in the evening" },
   "Keyhole ACL reconstruction in theatre": { src: "surgical-team-operating.webp", alt: "Surgical team operating on a knee in theatre" },
   "Dr. Anand reviewing revision X-rays with a patient and family": { src: "patna-knee-course-lecture-survival.webp", alt: "Dr. Sumit Anand presenting 25-year knee replacement survival data at Patna Knee Course 2026" },
   "Dr. Anand explaining the plan on a knee model": { src: "patna-knee-course-lecture-robotic.webp", alt: "Dr. Sumit Anand lecturing on knee replacement positioning and alignment at Patna Knee Course 2026" },
@@ -20,7 +20,7 @@ export const phMap: Record<string, { src: string; alt: string }> = {
   "Dr. Anand explaining the arthroscopy plan using MRI images": { src: "ircad-india-award.webp", alt: "Dr. Sumit Anand receiving recognition at IRCAD India" },
   "Dr. Anand explaining an ACL model to a young athlete": { src: "patna-knee-course-award.webp", alt: "Dr. Sumit Anand honoured at Patna Knee Course 2026" },
   "Dr. Anand showing a patient where the tear was on a knee model": { src: "conference-spotlight-sessions.webp", alt: "Dr. Sumit Anand at an orthopaedic conference" },
-  "Patient discussing an X-ray of a knee replacement with a doctor": { src: "hospital-facilities-collage.webp", alt: "Facilities at Miracle Apollo Spectra, Gurgaon" },
+  "Patient discussing an X-ray of a knee replacement with a doctor": { src: "hospital-facilities-collage.webp", alt: "Facilities at Miracle Apollo Spectra, Gurugram" },
 };
 
 export const phId = (label: string) => assign[label] ?? slug(label);

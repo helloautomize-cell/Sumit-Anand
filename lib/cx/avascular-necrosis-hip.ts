@@ -4,7 +4,7 @@ const d: Cx = {
   slug: "avascular-necrosis-hip", title: "Avascular necrosis of the hip", joint: "hip", reviewed: "2026-12-03",
   alt: ["AVN hip", "Osteonecrosis of the femoral head", "Hip bone death"],
   metaTitle: "Avascular Necrosis (AVN) of the Hip: Stages and Treatment in Gurugram | Dr. Sumit Anand",
-  metaDesc: "Avascular necrosis of the hip explained: causes such as steroids and alcohol, early signs, stages, MRI diagnosis, hip-saving surgery and hip replacement. Dr. Sumit Anand, Miracle Apollo Spectra, Gurgaon.",
+  metaDesc: "Avascular necrosis of the hip explained: causes such as steroids and alcohol, early signs, stages, MRI diagnosis, hip-saving surgery and hip replacement. Dr. Sumit Anand, Miracle Apollo Spectra, Gurugram.",
   parent: { href: "/hip/", t: "Hip" },
   hero: {
     lines: ["When the hip's ball", "loses its *blood* supply."], eyebrow: "Avascular necrosis",

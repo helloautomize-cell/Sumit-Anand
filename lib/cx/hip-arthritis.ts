@@ -4,7 +4,7 @@ const d: Cx = {
   slug: "hip-arthritis", title: "Hip arthritis", joint: "hip", reviewed: "2026-12-03",
   alt: ["Hip osteoarthritis", "Arthritis of the hip joint", "Worn hip"],
   metaTitle: "Hip Arthritis: Symptoms, Stages and Treatment in Gurugram | Dr. Sumit Anand",
-  metaDesc: "Hip arthritis explained: groin and thigh pain, stiffness, how it progresses, look-alike conditions, diagnosis and treatment from exercise to hip replacement. Dr. Sumit Anand, Miracle Apollo Spectra, Gurgaon.",
+  metaDesc: "Hip arthritis explained: groin and thigh pain, stiffness, how it progresses, look-alike conditions, diagnosis and treatment from exercise to hip replacement. Dr. Sumit Anand, Miracle Apollo Spectra, Gurugram.",
   parent: { href: "/hip/", t: "Hip" },
   hero: {
     lines: ["Groin pain, stiff socks,", "a *hip* that sticks."], eyebrow: "Hip arthritis",

@@ -53,7 +53,7 @@ export const chapters = [
     art: "hospital",
     body: [
       "Back in India, he worked as Consultant and then Senior Consultant in joint replacement and sports injury at Paras Hospital, Gurugram, and Primus Hospital, New Delhi, from 2017 to 2023.",
-      "Today he consults and operates at Miracle Apollo Spectra, Gurgaon (H Block, Sector 82). Most of his surgical work is total and partial knee replacement, hip replacement and revision surgery, with keyhole surgery for ligament and meniscus injuries.",
+      "Today he consults and operates at Miracle Apollo Spectra, Gurugram (H Block, Sector 82). Most of his surgical work is total and partial knee replacement, hip replacement and revision surgery, with keyhole surgery for ligament and meniscus injuries.",
     ],
   },
   {
@@ -80,7 +80,7 @@ export const keyFacts = [
   { icon: "cap", k: "Qualifications", v: "MBBS, MS (Orthopaedics), FACS" },
   { icon: "award", k: "Fellowships", v: "Englewood, USA · Dresden, Germany · Schulthess, Zurich" },
   { icon: "id", k: "Registration", v: "Delhi Medical Council Reg. No. 55866" },
-  { icon: "pin", k: "Consults at", v: "Miracle Apollo Spectra, Gurgaon" },
+  { icon: "pin", k: "Consults at", v: "Miracle Apollo Spectra, Gurugram" },
   { icon: "lang", k: "Languages", v: "English and Hindi" }, // CONFIRM
 ];
 
@@ -143,9 +143,9 @@ export const roles = [
 export const aboutFaqs = [
   { q: "What does Dr. Sumit Anand specialise in?", a: "He is an orthopaedic surgeon whose main work is knee and hip replacement, including partial knee replacement and redo (revision) surgery for replacements that have failed. He also treats sports injuries such as ACL and meniscus tears, often through keyhole surgery. Many of his patients never need an operation and are treated with exercises and medicines." },
   { q: "Where did Dr. Anand train?", a: "He studied medicine at Grant Medical College, Mumbai, and orthopaedics at Lady Hardinge Medical College, University of Delhi. He trained in hip and knee replacement at AIIMS, New Delhi, from 2014 to 2017, then completed fellowships at Englewood Hospital in the USA, Carl Gustav Carus in Dresden, Germany, and Schulthess Klinik in Zurich, Switzerland." },
-  { q: "Where does he see patients and operate?", a: "He consults and operates at Miracle Apollo Spectra, Gurgaon (H Block, Sector 82). The OPD runs Monday to Saturday from 10 am to 8 pm, and on Sunday from 10:30 am to 12 pm. Appointments are booked on WhatsApp or by phone at +91 93303 93301." },
+  { q: "Where does he see patients and operate?", a: "He consults and operates at Miracle Apollo Spectra, Gurugram (H Block, Sector 82). The OPD runs Monday to Saturday from 10 am to 8 pm, and on Sunday from 10:30 am to 12 pm. Appointments are booked on WhatsApp or by phone at +91 93303 93301." },
   { q: "Is Dr. Anand a registered medical practitioner?", a: "Yes. He is registered with the Delhi Medical Council, registration number 55866. You can check any doctor's registration on the National Medical Commission's Indian Medical Register. His qualifications are MBBS, MS (Orthopaedics) and FACS." },
   { q: "Will he recommend surgery at the first visit?", a: "Not as a rule. Most people with knee or hip pain start with exercises, weight care and medicines, and many stay there. Surgery is discussed when these stop helping and daily life stays limited. You are encouraged to go home, think it over and ask more questions before you decide anything." },
   { q: "Can I see him for a second opinion?", a: "Yes. Bring your X-rays, MRI reports, any surgery advice you have been given and a list of your medicines. He will examine you, go through the images with you and explain whether he agrees with the plan, and why. A second opinion is welcome before any major surgery." },
-  { q: "Can patients from outside Gurugram or from abroad consult him?", a: "Yes. Many patients travel from other cities, and he holds a visiting OPD in Tashkent, Uzbekistan. Send your reports on WhatsApp first, so the visit can be planned. If surgery is needed, it takes place at Miracle Apollo Spectra, Gurgaon." },
+  { q: "Can patients from outside Gurugram or from abroad consult him?", a: "Yes. Many patients travel from other cities, and he holds a visiting OPD in Tashkent, Uzbekistan. Send your reports on WhatsApp first, so the visit can be planned. If surgery is needed, it takes place at Miracle Apollo Spectra, Gurugram." },
 ];

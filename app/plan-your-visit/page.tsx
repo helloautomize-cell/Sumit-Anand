@@ -12,10 +12,10 @@ import { socialMeta } from "@/lib/seo";
 import { bookWa, site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Plan Your Visit | Dr. Sumit Anand, Miracle Apollo Spectra, Gurgaon",
-  description: "Everything for your first visit to Dr. Sumit Anand: how to book, what to bring, what happens on the day, getting to Miracle Apollo Spectra, Gurgaon, insurance, costs and planning surgery.",
+  title: "Plan Your Visit | Dr. Sumit Anand, Miracle Apollo Spectra, Gurugram",
+  description: "Everything for your first visit to Dr. Sumit Anand: how to book, what to bring, what happens on the day, getting to Miracle Apollo Spectra, Gurugram, insurance, costs and planning surgery.",
   alternates: { canonical: `https://${site.domain}/plan-your-visit/` },
-  ...socialMeta("Plan Your Visit | Dr. Sumit Anand, Miracle Apollo Spectra, Gurgaon", "Everything for your first visit to Dr. Sumit Anand: how to book, what to bring, what happens on the day, getting to Miracle Apollo Spectra, Gurgaon, insurance, costs and planning surgery.", "/plan-your-visit/"),
+  ...socialMeta("Plan Your Visit | Dr. Sumit Anand, Miracle Apollo Spectra, Gurugram", "Everything for your first visit to Dr. Sumit Anand: how to book, what to bring, what happens on the day, getting to Miracle Apollo Spectra, Gurugram, insurance, costs and planning surgery.", "/plan-your-visit/"),
 };
 
 const before = [
@@ -50,7 +50,7 @@ const bring = [
 
 const getThere = [
   { icon: "pin", t: "Address", d: `${site.address.line1}, ${site.address.line2}, ${site.address.line3}. The hospital is in the Vatika India Next area of Sector 82.` },
-  { icon: "route", t: "By car or cab", d: "Search “Miracle Apollo Spectra, Gurgaon” in Google Maps or your cab app. Drop-off is at the main entrance." },
+  { icon: "route", t: "By car or cab", d: "Search “Miracle Apollo Spectra, Gurugram” in Google Maps or your cab app. Drop-off is at the main entrance." },
   { icon: "plane", t: "From the airport", d: "From Delhi airport, the hospital is reached by road. Allow extra time at peak hours and for traffic on the highway." },
   { icon: "hand", t: "Help on arrival", d: "Wheelchairs are available at the entrance for patients who find walking difficult. Ask the reception team." },
 ];
@@ -75,7 +75,7 @@ const faqs = [
   { q: "How long will the first visit take?", a: "Plan for about an hour at the hospital, including registration and any X-ray. The consultation itself usually takes 20 to 40 minutes." },
   { q: "Should I get an MRI before coming?", a: "Not necessarily. Many knee and hip problems are diagnosed with an examination and a standing X-ray. Dr. Anand will advise an MRI only when it will change your treatment." },
   { q: "Can family members come in with me?", a: "Yes. A family member is welcome in the consultation and often helps remember the advice and plan." },
-  { q: "Is insurance accepted?", a: "Most major health insurance policies and TPAs are accepted for surgery at Miracle Apollo Spectra, Gurgaon. Check your policy details with the insurance desk before admission." },
+  { q: "Is insurance accepted?", a: "Most major health insurance policies and TPAs are accepted for surgery at Miracle Apollo Spectra, Gurugram. Check your policy details with the insurance desk before admission." },
   { q: "What if I need surgery?", a: "You will get a written plan, an estimate and the tests needed before surgery. You do not have to decide on the day. Take time to think and ask questions." },
   { q: "What should I wear?", a: "Loose clothing that lets the knee or hip be examined easily. Shorts or loose trousers that roll up above the knee work well." },
   { q: "Are there facilities for elderly patients?", a: "Yes. Wheelchairs are available at the entrance, and the clinic team can help patients who find walking difficult." },
@@ -90,7 +90,7 @@ function planJsonLd() {
   return graph([
     webpageNode({
       path,
-      name: "Plan Your Visit | Dr. Sumit Anand, Miracle Apollo Spectra, Gurgaon",
+      name: "Plan Your Visit | Dr. Sumit Anand, Miracle Apollo Spectra, Gurugram",
       description: "How to book, what to bring, what happens on the day, directions, insurance, costs and surgery planning for a visit to Dr. Sumit Anand.",
       type: "MedicalWebPage",
       lastReviewed: "2026-12-03",
@@ -127,7 +127,7 @@ export default function Page() {
                 <span>{site.name} · {site.degrees}</span>
               </div>
               <dl className="pv-pass-grid">
-                <div><dt>Where</dt><dd>Miracle Apollo Spectra, Gurgaon</dd></div>
+                <div><dt>Where</dt><dd>Miracle Apollo Spectra, Gurugram</dd></div>
                 <div><dt>When</dt><dd>Mon to Sat 10 am to 8 pm, Sun 10:30 am to 12 pm</dd></div>
                 <div><dt>Arrive</dt><dd>15 to 20 minutes early</dd></div>
                 <div><dt>Time needed</dt><dd>About 1 hour</dd></div>
@@ -178,7 +178,7 @@ export default function Page() {
           <div className="wrap">
             <div className="sec-head" data-reveal>
               <p className="label accent">Getting there</p>
-              <h2 className="h2">Finding <em>Miracle Apollo Spectra</em>, Gurgaon.</h2>
+              <h2 className="h2">Finding <em>Miracle Apollo Spectra</em>, Gurugram.</h2>
             </div>
             <div className="pv-go-grid">
               <div className="pv-go-map" data-reveal="clip"><LazyMap /></div>

@@ -317,7 +317,7 @@ export const faqs = [
   },
   {
     q: "Where and when does Dr. Sumit Anand see patients?",
-    a: "He consults at Miracle Apollo Spectra, Gurgaon (H Block, Sector 82), Monday to Saturday from 10 am to 8 pm and on Sunday from 10:30 am to 12 pm. To book, call or WhatsApp +91 93303 93301.",
+    a: "He consults at Miracle Apollo Spectra, Gurugram (H Block, Sector 82), Monday to Saturday from 10 am to 8 pm and on Sunday from 10:30 am to 12 pm. To book, call or WhatsApp +91 93303 93301.",
   },
 ];
 

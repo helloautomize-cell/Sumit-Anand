@@ -4,7 +4,7 @@ const d: Cx = {
   slug: "acl-tear", title: "ACL tear", joint: "knee", reviewed: "2026-12-03",
   alt: ["Anterior cruciate ligament tear", "Torn ACL", "ACL injury"],
   metaTitle: "ACL Tear: Symptoms, Tests and Treatment Options in Gurugram | Dr. Sumit Anand",
-  metaDesc: "ACL tear explained: the pop and swelling, how it is diagnosed, rehab or reconstruction, what happens if it is left, and how to lower the risk. Dr. Sumit Anand, Miracle Apollo Spectra, Gurgaon.",
+  metaDesc: "ACL tear explained: the pop and swelling, how it is diagnosed, rehab or reconstruction, what happens if it is left, and how to lower the risk. Dr. Sumit Anand, Miracle Apollo Spectra, Gurugram.",
   parent: { href: "/sports-injuries/", t: "Sports injuries" },
   hero: {
     lines: ["A pop, a swollen knee,", "and a *wobble* that stays."], eyebrow: "ACL tear",

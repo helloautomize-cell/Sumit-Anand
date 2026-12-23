@@ -4,7 +4,7 @@ const d: Tx = {
   slug: "total-hip-replacement", title: "Total hip replacement", body: "Hip",
   alt: ["Total hip arthroplasty", "Hip joint replacement"],
   metaTitle: "Total Hip Replacement in Gurugram | Dr. Sumit Anand",
-  metaDesc: "Total hip replacement explained: who it is for, the parts of a new hip, cemented or uncemented, the operation, recovery and risks. Dr. Sumit Anand, Miracle Apollo Spectra, Gurgaon.",
+  metaDesc: "Total hip replacement explained: who it is for, the parts of a new hip, cemented or uncemented, the operation, recovery and risks. Dr. Sumit Anand, Miracle Apollo Spectra, Gurugram.",
   parent: { href: "/hip/", t: "Hip care" }, reviewed: "2026-12-03",
   hero: {
     variant: "mosaic", lines: ["A new ball,", "a new socket,", "a new *stride*."], eyebrow: "Total hip replacement",

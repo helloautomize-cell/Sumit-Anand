@@ -4,7 +4,7 @@ const d: Tx = {
   slug: "revision-knee-replacement", title: "Revision knee replacement", body: "Knee",
   alt: ["Revision total knee arthroplasty", "Redo knee replacement"],
   metaTitle: "Revision Knee Replacement in Gurugram | Redo Knee Surgery | Dr. Sumit Anand",
-  metaDesc: "Revision knee replacement explained: why knee replacements fail, tests, one-stage and two-stage surgery, recovery and risks. Dr. Sumit Anand, revision fellowship at Schulthess Klinik, Zurich. Miracle Apollo Spectra, Gurgaon.",
+  metaDesc: "Revision knee replacement explained: why knee replacements fail, tests, one-stage and two-stage surgery, recovery and risks. Dr. Sumit Anand, revision fellowship at Schulthess Klinik, Zurich. Miracle Apollo Spectra, Gurugram.",
   parent: { href: "/knee/", t: "Knee care" }, reviewed: "2026-12-03",
   hero: {
     variant: "dark", lines: ["When a new knee", "needs a *second* look."], eyebrow: "Revision knee replacement",

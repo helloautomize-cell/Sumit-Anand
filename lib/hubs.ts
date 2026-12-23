@@ -58,7 +58,7 @@ const T = {
   sho: { slug: null, icon: "shoulder", group: "Sports", title: "Shoulder injuries", line: "Assessment of shoulder dislocation and rotator cuff tears, with keyhole surgery where rehab alone is not enough.", forWho: "A shoulder that slips out, or pain lifting the arm", stay: "Clinic, then day care if needed", tags: ["shoulder"] },
 } satisfies Record<string, HubTreatment>;
 
-const faqBook = { q: "How do I book a consultation with Dr. Anand?", a: "Send a message on WhatsApp or call +91 93303 93301. He sees patients at Miracle Apollo Spectra, Gurgaon (H Block, Sector 82), Monday to Saturday from 10 am to 8 pm and on Sunday from 10:30 am to 12 pm. Bring any X-rays, MRI reports and a list of your medicines." };
+const faqBook = { q: "How do I book a consultation with Dr. Anand?", a: "Send a message on WhatsApp or call +91 93303 93301. He sees patients at Miracle Apollo Spectra, Gurugram (H Block, Sector 82), Monday to Saturday from 10 am to 8 pm and on Sunday from 10:30 am to 12 pm. Bring any X-rays, MRI reports and a list of your medicines." };
 
 export const hubs: Record<Hub["id"], Hub> = {
   all: {
@@ -66,10 +66,10 @@ export const hubs: Record<Hub["id"], Hub> = {
     path: "/treatments/",
     crumb: "Treatments",
     metaTitle: "Treatments | Knee, Hip and Sports Injury Care | Dr. Sumit Anand",
-    metaDesc: "Every treatment Dr. Sumit Anand offers, from exercises to knee and hip replacement, revision surgery and keyhole surgery for sports injuries. Miracle Apollo Spectra, Gurgaon.",
+    metaDesc: "Every treatment Dr. Sumit Anand offers, from exercises to knee and hip replacement, revision surgery and keyhole surgery for sports injuries. Miracle Apollo Spectra, Gurugram.",
     eyebrow: "All treatments",
     h1: "Every treatment, in the *right order*.",
-    intro: "Dr. Sumit Anand treats knee, hip and sports injuries, from the first twinge to a redo of an old joint replacement. Most people start with exercises and medicines, and many never need more. When surgery helps, it is planned on your own X-rays and done at Miracle Apollo Spectra, Gurgaon.",
+    intro: "Dr. Sumit Anand treats knee, hip and sports injuries, from the first twinge to a redo of an old joint replacement. Most people start with exercises and medicines, and many never need more. When surgery helps, it is planned on your own X-rays and done at Miracle Apollo Spectra, Gurugram.",
     heroArt: "body",
     chips: [{ b: "11", s: "treatments explained" }, { b: "4", s: "areas: knee, hip, redo, sports" }, { b: "1", s: "surgeon from first visit to follow-up" }],
     symptoms: [
@@ -177,7 +177,7 @@ export const hubs: Record<Hub["id"], Hub> = {
     path: "/hip/",
     crumb: "Hip care",
     metaTitle: "Hip Pain Treatment and Hip Replacement in Gurugram | Dr. Sumit Anand",
-    metaDesc: "Hip arthritis, avascular necrosis and hip fractures explained, with exercises first and total, partial or revision hip replacement when needed. Dr. Sumit Anand, Miracle Apollo Spectra, Gurgaon.",
+    metaDesc: "Hip arthritis, avascular necrosis and hip fractures explained, with exercises first and total, partial or revision hip replacement when needed. Dr. Sumit Anand, Miracle Apollo Spectra, Gurugram.",
     eyebrow: "Hip care",
     h1: "A hip that lets you *walk tall*.",
     intro: "Hip pain often shows up in the groin, the front of the thigh, or even the knee, so it is easy to miss. Dr. Sumit Anand treats hip arthritis, avascular necrosis, hip fractures and problems with earlier hip replacements. Many people start with exercises and medicines; when the joint is worn or broken, a hip replacement restores walking.",
@@ -233,7 +233,7 @@ export const hubs: Record<Hub["id"], Hub> = {
     path: "/sports-injuries/",
     crumb: "Sports injuries",
     metaTitle: "Sports Injury and Keyhole Surgery in Gurugram | ACL, Meniscus | Dr. Sumit Anand",
-    metaDesc: "ACL and meniscus tears, twisting injuries and return to sport. Rehab first, keyhole surgery when needed. Dr. Sumit Anand, joint and sports injury surgeon, Miracle Apollo Spectra, Gurgaon.",
+    metaDesc: "ACL and meniscus tears, twisting injuries and return to sport. Rehab first, keyhole surgery when needed. Dr. Sumit Anand, joint and sports injury surgeon, Miracle Apollo Spectra, Gurugram.",
     eyebrow: "Sports injuries and keyhole surgery",
     h1: "Back to the game, *properly*.",
     intro: "Twisting a knee in football, landing badly in badminton, or a knee that keeps swelling after runs are among the most common reasons active people see Dr. Sumit Anand. Many injuries settle with the right rehab. When a ligament or meniscus is torn, keyhole surgery repairs it, and a staged plan gets you back to sport safely.",

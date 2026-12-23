@@ -4,7 +4,7 @@ const d: Tx = {
   slug: "revision-hip-replacement", title: "Revision hip replacement", body: "Hip",
   alt: ["Revision total hip arthroplasty", "Redo hip replacement"],
   metaTitle: "Revision Hip Replacement in Gurugram | Redo Hip Surgery | Dr. Sumit Anand",
-  metaDesc: "Revision hip replacement explained: why hip replacements fail, tests, rebuilding bone, the operation, recovery and risks. Dr. Sumit Anand, revision fellowship at Schulthess Klinik, Zurich. Miracle Apollo Spectra, Gurgaon.",
+  metaDesc: "Revision hip replacement explained: why hip replacements fail, tests, rebuilding bone, the operation, recovery and risks. Dr. Sumit Anand, revision fellowship at Schulthess Klinik, Zurich. Miracle Apollo Spectra, Gurugram.",
   parent: { href: "/hip/", t: "Hip care" }, reviewed: "2026-12-03",
   hero: {
     variant: "dark", lines: ["Rebuilding a hip", "that has *worn out*."], eyebrow: "Revision hip replacement",

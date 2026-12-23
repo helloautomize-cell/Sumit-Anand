@@ -4,13 +4,13 @@ const d: Tx = {
   slug: "partial-hip-replacement", title: "Partial hip replacement", body: "Hip",
   alt: ["Hip hemiarthroplasty", "Hemiarthroplasty for femoral neck fracture"],
   metaTitle: "Partial Hip Replacement (Hemiarthroplasty) for Hip Fracture in Gurugram | Dr. Sumit Anand",
-  metaDesc: "Partial hip replacement (hemiarthroplasty) for a broken hip explained: types of hip fracture, partial or total, timing, the operation, recovery and risks. Dr. Sumit Anand, Miracle Apollo Spectra, Gurgaon.",
+  metaDesc: "Partial hip replacement (hemiarthroplasty) for a broken hip explained: types of hip fracture, partial or total, timing, the operation, recovery and risks. Dr. Sumit Anand, Miracle Apollo Spectra, Gurugram.",
   parent: { href: "/hip/", t: "Hip care" }, reviewed: "2026-12-03",
   hero: {
     variant: "split", lines: ["After a fall,", "back on your *feet*."], eyebrow: "Partial hip replacement",
     lede: "When an older adult breaks the neck of the thigh bone in a fall, the broken ball of the hip often cannot heal. A partial hip replacement, also called a hemiarthroplasty, replaces just the ball, so the person can stand and walk again within a day or two. Speed matters: surgery within a day or two of the fall gives the strongest chance of recovery.",
     pics: [
-      { src: "hip-replacement-operating-theatre.webp", alt: "Dr. Sumit Anand operating on a hip", cap: "Hip surgery at Miracle Apollo Spectra, Gurgaon" },
+      { src: "hip-replacement-operating-theatre.webp", alt: "Dr. Sumit Anand operating on a hip", cap: "Hip surgery at Miracle Apollo Spectra, Gurugram" },
       { ph: "Older patient standing with a walker and physiotherapist the day after surgery" },
     ],
     kept: { t: "The goals", items: ["Surgery within a day or two", "Standing the next day", "Pain relief from the first day", "Back to where you lived before"] },
@@ -109,7 +109,7 @@ const d: Tx = {
   },
   doctor: {
     head: "Fast decisions, *careful* hands.", src: "knee-replacement-surgery-team.webp", alt: "Dr. Sumit Anand with his surgical team in theatre",
-    text: "Hip fracture surgery needs a quick plan, a steady team and good joint replacement technique. Dr. Sumit Anand trained in hip and knee replacement at AIIMS, New Delhi, and in fellowships at Englewood, Dresden and Schulthess Klinik in Zurich, and works with the anaesthesia and physiotherapy teams at Miracle Apollo Spectra, Gurgaon, so surgery is not delayed.",
+    text: "Hip fracture surgery needs a quick plan, a steady team and good joint replacement technique. Dr. Sumit Anand trained in hip and knee replacement at AIIMS, New Delhi, and in fellowships at Englewood, Dresden and Schulthess Klinik in Zurich, and works with the anaesthesia and physiotherapy teams at Miracle Apollo Spectra, Gurugram, so surgery is not delayed.",
   },
   faqs: [
     { q: "My parent has fallen and cannot stand. What should we do?", a: "Keep them still and comfortable, do not give food or drink in case surgery is needed, and get them to hospital the same day, or call 108 or 112. A leg that looks shorter and turned out suggests a hip fracture." },

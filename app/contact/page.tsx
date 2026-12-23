@@ -15,10 +15,10 @@ import { askWa, bookWa, site } from "@/lib/site";
 import { breadcrumbNode, clinicRef, faqNode, graph, jsonLd, physicianRef, webpageNode } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Contact Dr. Sumit Anand | Orthopaedic Surgeon, Miracle Apollo Spectra, Gurgaon",
-  description: "Book a consultation with Dr. Sumit Anand on WhatsApp or by phone. Clinic hours, address at Miracle Apollo Spectra, Gurgaon, second opinions and help for patients travelling from other cities.",
+  title: "Contact Dr. Sumit Anand | Orthopaedic Surgeon, Miracle Apollo Spectra, Gurugram",
+  description: "Book a consultation with Dr. Sumit Anand on WhatsApp or by phone. Clinic hours, address at Miracle Apollo Spectra, Gurugram, second opinions and help for patients travelling from other cities.",
   alternates: { canonical: `https://${site.domain}/contact/` },
-  ...socialMeta('Contact Dr. Sumit Anand | Orthopaedic Surgeon, Miracle Apollo Spectra, Gurgaon', 'Book a consultation with Dr. Sumit Anand on WhatsApp or by phone. Clinic hours, address at Miracle Apollo Spectra, Gurgaon, second opinions and help for patients travelling from other cities.', "/contact/"),
+  ...socialMeta('Contact Dr. Sumit Anand | Orthopaedic Surgeon, Miracle Apollo Spectra, Gurugram', 'Book a consultation with Dr. Sumit Anand on WhatsApp or by phone. Clinic hours, address at Miracle Apollo Spectra, Gurugram, second opinions and help for patients travelling from other cities.', "/contact/"),
 };
 
 const email = `${site.emailUser}@${site.emailDomain}`;
@@ -27,7 +27,7 @@ const ways = [
   { icon: "chat", t: "WhatsApp", h: "Quickest for booking", d: "Send your name, problem and reports. The clinic team replies during clinic hours with available slots and what to bring. You can attach X-ray and MRI photos in the same chat.", go: { href: bookWa, t: "Open WhatsApp" }, big: true },
   { icon: "id", t: "Phone", h: "Handy for quick questions", d: "Call during clinic hours to check timings, confirm an appointment or ask about the hospital.", go: { href: `tel:${site.phoneTel}`, t: `Call ${site.phoneDisplay}` } },
   { icon: "book", t: "Email", h: "Good for long reports", d: "Useful for detailed records, discharge summaries or letters from other doctors. Replies can take longer than WhatsApp.", go: { href: `mailto:${email}`, t: "Write an email" } },
-  { icon: "pin", t: "In person", h: "For your consultation", d: "Consultations take place at Miracle Apollo Spectra, Gurgaon. Please book first, so your slot and reports are ready.", go: { href: site.mapLink, t: "Get directions" } },
+  { icon: "pin", t: "In person", h: "For your consultation", d: "Consultations take place at Miracle Apollo Spectra, Gurugram. Please book first, so your slot and reports are ready.", go: { href: site.mapLink, t: "Get directions" } },
 ];
 
 const away = [
@@ -41,7 +41,7 @@ const after = [
   { t: "The team reads it", d: "Messages are read during clinic hours by Dr. Anand's clinic team. Messages sent late at night are answered the next working morning." },
   { t: "You get a slot", d: "The team offers the nearest suitable time, tells you the consultation fee and confirms the hospital address." },
   { t: "Reports are reviewed", d: "If you attached X-rays or MRI images, the team checks whether anything else is needed before the visit, so you do not have to come twice." },
-  { t: "A reminder before you come", d: "You receive a short reminder with the time, what to bring and how to reach Miracle Apollo Spectra, Gurgaon." },
+  { t: "A reminder before you come", d: "You receive a short reminder with the time, what to bring and how to reach Miracle Apollo Spectra, Gurugram." },
 ];
 
 const faqs = [
@@ -66,7 +66,7 @@ function contactJsonLd() {
     webpageNode({
       path,
       name: "Contact Dr. Sumit Anand",
-      description: "WhatsApp and phone booking, clinic hours, address, directions and visit planning for Dr. Sumit Anand at Miracle Apollo Spectra, Gurgaon.",
+      description: "WhatsApp and phone booking, clinic hours, address, directions and visit planning for Dr. Sumit Anand at Miracle Apollo Spectra, Gurugram.",
       type: "ContactPage",
       dateModified: "2026-12-03",
       about: [physicianRef(), clinicRef()],
@@ -140,9 +140,9 @@ export default function Page() {
           <div className="wrap ct-find-grid">
             <div className="ct-addr" data-reveal>
               <p className="label accent">Find us</p>
-              <h2 className="h2">{acc("Miracle Apollo Spectra, *Gurgaon*.")}</h2>
+              <h2 className="h2">{acc("Miracle Apollo Spectra, *Gurugram*.")}</h2>
               <address>{site.address.line1}<br />{site.address.line2}<br />{site.address.line3}</address>
-              <p>The hospital is in the Vatika India Next area of Sector 82. Search for “Miracle Apollo Spectra, Gurgaon” in your maps app and ask at the reception for Dr. Sumit Anand's orthopaedic clinic. The reception team can guide you to the right floor, and wheelchairs are available at the entrance for anyone who finds walking difficult.</p>
+              <p>The hospital is in the Vatika India Next area of Sector 82. Search for “Miracle Apollo Spectra, Gurugram” in your maps app and ask at the reception for Dr. Sumit Anand's orthopaedic clinic. The reception team can guide you to the right floor, and wheelchairs are available at the entrance for anyone who finds walking difficult.</p>
               <div className="cta-row">
                 <a className="btn btn-primary" href={site.mapLink} target="_blank" rel="noopener">Open in Google Maps</a>
                 <a className="btn btn-ghost" href="/plan-your-visit/">Plan your visit</a>

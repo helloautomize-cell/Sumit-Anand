@@ -4,7 +4,7 @@ const d: Tx = {
   slug: "acl-reconstruction", title: "ACL reconstruction", body: "Knee",
   alt: ["Anterior cruciate ligament reconstruction", "Arthroscopic ACL reconstruction"],
   metaTitle: "ACL Reconstruction in Gurugram | Keyhole ACL Surgery | Dr. Sumit Anand",
-  metaDesc: "ACL tear and ACL reconstruction explained: rehab or surgery, graft choices, keyhole operation, return to sport timeline and the research. Dr. Sumit Anand, Miracle Apollo Spectra, Gurgaon.",
+  metaDesc: "ACL tear and ACL reconstruction explained: rehab or surgery, graft choices, keyhole operation, return to sport timeline and the research. Dr. Sumit Anand, Miracle Apollo Spectra, Gurugram.",
   parent: { href: "/sports-injuries/", t: "Sports injuries" }, reviewed: "2026-12-03",
   hero: {
     variant: "mosaic", lines: ["A knee you can", "*trust* on the", "turn again."], eyebrow: "ACL reconstruction",

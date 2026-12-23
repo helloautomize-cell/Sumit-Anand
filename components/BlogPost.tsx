@@ -202,7 +202,7 @@ export default function BlogPost({ p }: { p: Post }) {
               <div>
                 <p className="label on-dark">About the author</p>
                 <h2 className="bp-h2 sm">Dr. Sumit Anand</h2>
-                <p>Joint replacement and sports injury surgeon at Miracle Apollo Spectra, Gurgaon. MS (Ortho), FACS, with arthroplasty training at AIIMS, New Delhi and fellowships in Germany, Switzerland and the USA. {site.registration}.</p>
+                <p>Joint replacement and sports injury surgeon at Miracle Apollo Spectra, Gurugram. MS (Ortho), FACS, with arthroplasty training at AIIMS, New Delhi and fellowships in Germany, Switzerland and the USA. {site.registration}.</p>
                 <div className="an-quick-act">
                   <a className="an-btn" href={ask} target="_blank" rel="noopener">Plan your surgery on WhatsApp</a>
                   <a className="an-btn ghost dark" href="/about/">More about Dr. Anand</a>

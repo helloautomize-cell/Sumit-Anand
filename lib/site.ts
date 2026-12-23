@@ -6,8 +6,8 @@ export const site = {
   registration: "Delhi Medical Council Reg. No. 55866",
   experienceYears: 15, // Confirmed by Dr. Anand, 22 Dec 2026: always shown as "15+ years"
   experience: "15+ years",
-  // Confirmed by Dr. Anand, 22 Dec 2026: the hospital is always named "Miracle Apollo Spectra, Gurgaon"
-  hospital: "Miracle Apollo Spectra, Gurgaon",
+  // Confirmed 22-23 Dec 2026: the hospital is always named "Miracle Apollo Spectra, Gurugram"
+  hospital: "Miracle Apollo Spectra, Gurugram",
   hospitalShort: "Miracle Apollo Spectra",
   address: { line1: "Miracle Apollo Spectra, H Block", line2: "Sector 82, Gurugram", line3: "Haryana 122004" },
   phoneDisplay: "+91 93303 93301",

@@ -14,8 +14,8 @@ const d: LegalPageData = {
       id: "who-we-are",
       title: "Who this notice covers",
       paras: [
-        "This website is published for Dr. Sumit Anand, MS (Ortho), FACS, joint replacement and sports injury surgeon at Miracle Apollo Spectra, Gurgaon. It explains privacy practices for this website and for enquiries made through the phone number, WhatsApp number and email address shown here.",
-        "Care received at Miracle Apollo Spectra, Gurgaon, is also subject to the hospital's own registration, medical record and privacy processes. This notice does not replace those processes.",
+        "This website is published for Dr. Sumit Anand, MS (Ortho), FACS, joint replacement and sports injury surgeon at Miracle Apollo Spectra, Gurugram. It explains privacy practices for this website and for enquiries made through the phone number, WhatsApp number and email address shown here.",
+        "Care received at Miracle Apollo Spectra, Gurugram, is also subject to the hospital's own registration, medical record and privacy processes. This notice does not replace those processes.",
       ],
     },
     {

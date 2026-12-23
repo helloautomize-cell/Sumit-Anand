@@ -80,7 +80,7 @@ export function clinicNode(): JsonNode {
     "@type": ["MedicalClinic", "LocalBusiness"],
     "@id": ids.clinic,
     name: `${site.name} at ${site.hospital}`,
-    alternateName: `${site.hospitalShort}, Sector 82, Gurgaon`,
+    alternateName: `${site.hospitalShort}, Sector 82, Gurugram`,
     url: `${SITE_URL}/contact/`,
     image: [abs("/images/miracles-apollo-spectra-exterior-day.webp"), abs("/images/hospital-reception-lounge.webp")],
     logo: ref(ids.logo),

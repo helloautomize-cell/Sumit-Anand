@@ -17,7 +17,7 @@ import { img, site } from "@/lib/site";
 
 const path = "/international-patients/";
 const title = "International Patients | Knee and Hip Replacement Prices in USD | Dr. Sumit Anand, Gurugram";
-const desc = "Knee and hip replacement in India for international patients: package prices in US dollars, a video consultation with Dr. Sumit Anand before you travel, and video follow-up after you go home. Miracle Apollo Spectra, Gurgaon.";
+const desc = "Knee and hip replacement in India for international patients: package prices in US dollars, a video consultation with Dr. Sumit Anand before you travel, and video follow-up after you go home. Miracle Apollo Spectra, Gurugram.";
 
 export const metadata: Metadata = {
   title, description: desc,
@@ -125,8 +125,8 @@ export default function Page() {
                     </figure>
                     <figure className="ixp-face back">
                       {/* eslint-disable-next-line @next/next/no-img-element */}
-                      <img src={img("miracles-apollo-spectra-exterior-day.webp")} alt="Miracle Apollo Spectra, Gurgaon" width={1400} height={933} loading="lazy" />
-                      <figcaption><span className="label">Your hospital</span>Miracle Apollo Spectra, Gurgaon</figcaption>
+                      <img src={img("miracles-apollo-spectra-exterior-day.webp")} alt="Miracle Apollo Spectra, Gurugram" width={1400} height={933} loading="lazy" />
+                      <figcaption><span className="label">Your hospital</span>Miracle Apollo Spectra, Gurugram</figcaption>
                     </figure>
                   </div>
                 </div>
@@ -313,18 +313,18 @@ export default function Page() {
             <div className="sec-head split" data-reveal>
               <div>
                 <p className="label">Where you have surgery</p>
-                <h2 className="h2">{site.hospitalShort}, <em>Gurgaon</em></h2>
+                <h2 className="h2">{site.hospitalShort}, <em>Gurugram</em></h2>
               </div>
               <p className="lede">Your operation, hospital stay and check-ups all take place here, in Sector 82, Gurugram, near New Delhi.</p>
             </div>
             <div className="ixp-hosp">
               <figure className="ixp-hosp-a" data-reveal="clip">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={img("miracles-apollo-spectra-exterior-day.webp")} alt="Miracle Apollo Spectra, Gurgaon, from the outside" width={1400} height={933} loading="lazy" data-par="0.06" />
+                <img src={img("miracles-apollo-spectra-exterior-day.webp")} alt="Miracle Apollo Spectra, Gurugram, from the outside" width={1400} height={933} loading="lazy" data-par="0.06" />
               </figure>
               <figure className="ixp-hosp-b" data-reveal="clip">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={img("hospital-reception-lounge.webp")} alt="Reception and waiting lounge at Miracle Apollo Spectra, Gurgaon" width={1400} height={788} loading="lazy" data-par="0.05" />
+                <img src={img("hospital-reception-lounge.webp")} alt="Reception and waiting lounge at Miracle Apollo Spectra, Gurugram" width={1400} height={788} loading="lazy" data-par="0.05" />
               </figure>
               <dl className="ixp-hosp-d" data-reveal>
                 <div><dt>Address</dt><dd>{site.address.line1}, {site.address.line2}, {site.address.line3}</dd></div>
