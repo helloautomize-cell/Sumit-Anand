@@ -4,7 +4,7 @@ const d: Tx = {
   slug: "arthroscopy", title: "Knee arthroscopy", body: "Knee",
   alt: ["Keyhole knee surgery", "Arthroscopic knee surgery"],
   metaTitle: "Knee Arthroscopy (Keyhole Surgery) in Gurugram | Dr. Sumit Anand",
-  metaDesc: "Knee arthroscopy explained: what keyhole surgery can fix, when it helps and when it does not, the operation, recovery, risks and research. Dr. Sumit Anand, Apollo Spectra, Sector 82, Gurugram.",
+  metaDesc: "Knee arthroscopy explained: what keyhole surgery can fix, when it helps and when it does not, the operation, recovery, risks and research. Dr. Sumit Anand, Miracle Apollo Spectra, Gurgaon.",
   parent: { href: "/sports-injuries/", t: "Sports injuries" }, reviewed: "2026-12-03",
   hero: {
     variant: "dark", lines: ["A camera,", "two small cuts,", "a *clear* answer."], eyebrow: "Knee arthroscopy",

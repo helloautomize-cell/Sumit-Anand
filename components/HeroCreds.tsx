@@ -34,7 +34,7 @@ export default function HeroCreds() {
   return (
     <div className="hcred" role="list" aria-label="At a glance">
       <div role="listitem" className="hc">
-        <b className="hc-n"><Count to={site.experienceYears} />+</b>
+        <b className="hc-n">{site.experienceYears}+</b>
         <span>years in orthopaedics</span>
       </div>
       <div role="listitem" className="hc">

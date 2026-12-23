@@ -5,13 +5,13 @@ const d: Tx = {
   slug: "partial-knee-replacement", title: "Partial knee replacement", body: "Knee",
   alt: ["Unicompartmental knee replacement", "Unicondylar knee arthroplasty"],
   metaTitle: "Partial Knee Replacement in Gurugram | Dr. Sumit Anand",
-  metaDesc: "Partial (unicompartmental) knee replacement explained: who it suits, how it compares with a total knee, the operation, recovery and the research. Dr. Sumit Anand, Apollo Spectra, Sector 82, Gurugram.",
+  metaDesc: "Partial (unicompartmental) knee replacement explained: who it suits, how it compares with a total knee, the operation, recovery and the research. Dr. Sumit Anand, Miracle Apollo Spectra, Gurgaon.",
   parent: { href: "/knee/", t: "Knee care" }, reviewed: "2026-12-03",
   hero: {
     variant: "mosaic", lines: ["Replace only", "the side that", "is *worn*."], eyebrow: "Partial knee replacement",
     lede: "When arthritis has worn out just one part of the knee, a partial knee replacement resurfaces that part and keeps the rest: your ligaments, your healthy cartilage and more of your own bone. Recovery is usually quicker, and the knee tends to feel more like your own.",
     pics: [
-      { src: "partial-knee-replacement-surgery.webp", alt: "Dr. Sumit Anand performing a partial knee replacement", cap: "In theatre at Apollo Spectra" },
+      { src: "partial-knee-replacement-surgery.webp", alt: "Dr. Sumit Anand performing a partial knee replacement", cap: "In theatre at Miracle Apollo Spectra, Gurgaon" },
       { ph: "Patient walking up stairs, six weeks after a partial knee" },
       { src: "schulthess-long-leg-xray.webp", alt: "Long-leg standing X-ray used to plan knee alignment", cap: "Standing long-leg X-ray" },
     ],

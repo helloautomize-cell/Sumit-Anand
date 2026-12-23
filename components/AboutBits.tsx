@@ -34,7 +34,7 @@ export function Stats() {
     <ul className="ab-stats">
       {stats.map((s, i) => (
         <li key={s.label} className={`abs abs-${i}`} data-reveal>
-          <b><Count n={s.n} suffix={s.suffix} /></b>
+          <b>{"still" in s && s.still ? <span>{s.n}{s.suffix}</span> : <Count n={s.n} suffix={s.suffix} />}</b>
           <span className="abs-l">{s.label}</span>
           <span className="abs-n">{s.note}</span>
         </li>

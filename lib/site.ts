@@ -4,9 +4,12 @@ export const site = {
   role: "Joint Replacement and Sports Injury Surgeon",
   degrees: "MS (Ortho), FACS",
   registration: "Delhi Medical Council Reg. No. 55866",
-  experienceYears: 15, // CONFIRM: old site says both 12 and 15
-  hospital: "Apollo Spectra Hospital",
-  address: { line1: "Apollo Spectra Hospital, H Block", line2: "Sector 82, Gurugram", line3: "Haryana 122004" },
+  experienceYears: 15, // Confirmed by Dr. Anand, 22 Dec 2026: always shown as "15+ years"
+  experience: "15+ years",
+  // Confirmed by Dr. Anand, 22 Dec 2026: the hospital is always named "Miracle Apollo Spectra, Gurgaon"
+  hospital: "Miracle Apollo Spectra, Gurgaon",
+  hospitalShort: "Miracle Apollo Spectra",
+  address: { line1: "Miracle Apollo Spectra, H Block", line2: "Sector 82, Gurugram", line3: "Haryana 122004" },
   phoneDisplay: "+91 93303 93301",
   phoneTel: "+919330393301",
   whatsapp: "919330393301",

@@ -4,7 +4,7 @@ const d: Tx = {
   slug: "sports-medicine", title: "Sports injury care", body: "Knee, ankle, shoulder and muscles", proc: "Noninvasive",
   alt: ["Sports medicine", "Sports injury treatment", "Return to sport rehabilitation"],
   metaTitle: "Sports Injury Treatment and Sports Medicine in Gurugram | Dr. Sumit Anand",
-  metaDesc: "Sports injury care explained: common injuries, rest versus active rehab, return-to-sport testing, injury prevention and when surgery is needed. Dr. Sumit Anand, Apollo Spectra, Sector 82, Gurugram.",
+  metaDesc: "Sports injury care explained: common injuries, rest versus active rehab, return-to-sport testing, injury prevention and when surgery is needed. Dr. Sumit Anand, Miracle Apollo Spectra, Gurgaon.",
   parent: { href: "/sports-injuries/", t: "Sports injuries" }, reviewed: "2026-12-03",
   hero: {
     variant: "split", lines: ["Back to the game,", "*safely*."], eyebrow: "Sports injury care",

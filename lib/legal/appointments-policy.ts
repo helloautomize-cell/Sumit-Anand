@@ -70,7 +70,7 @@ const d: LegalPageData = {
       title: "Fees, cancellations and refunds",
       paras: [
         "Consultation fee, payment method and any cancellation rule are shared at the time of booking or registration. If a consultation is cancelled before the service is used, any refund follows the clinic or hospital's applicable policy and payment-channel timelines.",
-        "Procedure estimates, admission deposits, implants, anaesthesia, room charges, investigations and hospital packages are governed by Apollo Spectra Hospital's written estimate and billing rules. Please check the exact cancellation and refund position before paying a deposit or planning admission.",
+        "Procedure estimates, admission deposits, implants, anaesthesia, room charges, investigations and hospital packages are governed by Miracle Apollo Spectra's written estimate and billing rules. Please check the exact cancellation and refund position before paying a deposit or planning admission.",
         "The website does not take payment and does not process refunds.",
       ],
     },

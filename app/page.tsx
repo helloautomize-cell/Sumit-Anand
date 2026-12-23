@@ -31,7 +31,7 @@ const training: Slide[] = [
 
 
 const homeTitle = "Dr. Sumit Anand | Knee and Hip Replacement Surgeon, Gurugram";
-const homeDescription = "Knee and hip replacement, revision surgery and sports injury care by Dr. Sumit Anand, MS (Ortho), FACS, at Apollo Spectra Hospital, Sector 82, Gurugram.";
+const homeDescription = "Knee and hip replacement, revision surgery and sports injury care by Dr. Sumit Anand, MS (Ortho), FACS, at Miracle Apollo Spectra, Gurgaon.";
 
 export const metadata = {
   title: homeTitle,
@@ -80,7 +80,7 @@ export default function Home() {
                 again.
               </h1>
               <p className="lede">
-                Dr. Sumit Anand is a joint replacement and sports injury surgeon at Apollo Spectra Hospital, Sector 82, Gurugram. MS (Ortho), FACS, trained at AIIMS New Delhi with fellowships in the USA, Germany and Switzerland.
+                Dr. Sumit Anand is a joint replacement and sports injury surgeon at Miracle Apollo Spectra, Gurgaon. MS (Ortho), FACS, trained at AIIMS New Delhi with fellowships in the USA, Germany and Switzerland.
               </p>
               <div className="cta-row">
                 <a className="btn btn-primary btn-split" href={bookWa} target="_blank" rel="noopener">Book on WhatsApp <span className="ico"><Arrow /></span></a>
@@ -407,7 +407,7 @@ export default function Home() {
             <LazyMap />
             <div className="visit-copy">
               <p className="label">Find us</p>
-              <h2 className="h2">{site.hospital}, <em>Sector 82</em>.</h2>
+              <h2 className="h2">{site.hospitalShort}, <em>Gurgaon</em>.</h2>
               <address>{site.address.line1}<br />{site.address.line2}<br />{site.address.line3}</address>
               <StatusChip />
               <p className="fine">Bring previous X-rays, MRI reports and a list of your medicines.</p>

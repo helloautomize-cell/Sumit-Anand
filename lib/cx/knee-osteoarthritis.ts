@@ -4,7 +4,7 @@ const d: Cx = {
   slug: "knee-osteoarthritis", title: "Knee osteoarthritis", joint: "knee", reviewed: "2026-12-03",
   alt: ["Knee arthritis", "Wear and tear of the knee", "Osteoarthritis of the knee"],
   metaTitle: "Knee Osteoarthritis: Symptoms, Stages and Treatment in Gurugram | Dr. Sumit Anand",
-  metaDesc: "Knee osteoarthritis explained: early signs, how it progresses, what raises the risk, how it is diagnosed and every treatment from exercise to knee replacement. Dr. Sumit Anand, Apollo Spectra, Gurugram.",
+  metaDesc: "Knee osteoarthritis explained: early signs, how it progresses, what raises the risk, how it is diagnosed and every treatment from exercise to knee replacement. Dr. Sumit Anand, Miracle Apollo Spectra, Gurgaon.",
   parent: { href: "/knee/", t: "Knee" },
   hero: {
     lines: ["When the knee's", "*cushion* wears thin."], eyebrow: "Knee osteoarthritis",

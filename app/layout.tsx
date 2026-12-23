@@ -23,7 +23,7 @@ const body = localFont({
   display: "swap",
 });
 const title = "Dr. Sumit Anand | Knee and Hip Replacement Surgeon, Gurugram";
-const description = "Knee and hip replacement, revision surgery and sports injury care by Dr. Sumit Anand, MS (Ortho), FACS, at Apollo Spectra Hospital, Sector 82, Gurugram.";
+const description = "Knee and hip replacement, revision surgery and sports injury care by Dr. Sumit Anand, MS (Ortho), FACS, at Miracle Apollo Spectra, Gurgaon.";
 const ogImage = "/images/miracles-apollo-spectra-exterior-day.webp";
 
 export const metadata: Metadata = {
@@ -39,7 +39,7 @@ export const metadata: Metadata = {
     siteName: site.name,
     title,
     description,
-    images: [{ url: ogImage, width: 1400, height: 933, alt: "Apollo Spectra Hospital, Sector 82, Gurugram" }],
+    images: [{ url: ogImage, width: 1400, height: 933, alt: "Miracle Apollo Spectra, Gurgaon" }],
   },
   twitter: {
     card: "summary_large_image",

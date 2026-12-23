@@ -48,7 +48,7 @@ export function structuredText(value: unknown) {
 }
 
 export const reviewerLine = `Medical content reviewed by ${site.name}, ${site.degrees}. ${site.registration}.`;
-export const factsParagraph = `${site.name} is a joint replacement and sports injury surgeon at ${site.hospital}, ${site.address.line2}, ${site.address.line3}. He is trained in hip and knee replacement at AIIMS, New Delhi, with fellowships in the USA, Germany and Switzerland. His work covers total and partial knee replacement, hip replacement, revision joint replacement, ACL and meniscus surgery, arthroscopy and sports injury care.`;
+export const factsParagraph = `${site.name} is a joint replacement and sports injury surgeon at ${site.hospital} (H Block, Sector 82, ${site.address.line3}), with ${site.experience} in orthopaedics. He is trained in hip and knee replacement at AIIMS, New Delhi, with fellowships in the USA, Germany and Switzerland. His work covers total and partial knee replacement, hip replacement, revision joint replacement, ACL and meniscus surgery, arthroscopy and sports injury care.`;
 
 const questionLinks: [string, string][] = [
   ["When is knee pain worth seeing a surgeon for", "/conditions/knee-osteoarthritis/"],
@@ -155,6 +155,7 @@ Full content of every indexable page in one file: ${abs("/llms-full.txt")}
 
 - Name: ${site.name}, ${site.degrees}
 - Specialty: knee and hip replacement, revision joint replacement and sports injury care in Gurugram, Haryana, India
+- Experience: ${site.experience} in orthopaedics
 - Registration: ${site.registration}
 - Practice: ${site.address.line1}, ${site.address.line2}, ${site.address.line3}
 - Phone and WhatsApp: ${site.phoneDisplay}
@@ -241,7 +242,7 @@ export function llmsFullTxt() {
   const blocks: string[] = [];
 
   blocks.push(fullBlock("PAGE", "Home", "/", "2026-12-02", [
-    `${site.name} is a joint replacement and sports injury surgeon at ${site.hospital}, ${site.address.line2}. The home page explains knee and hip replacement, revision surgery, sports injury care, the first consultation, treatment choices, recovery, training, research, clinic hours, location and booking.`,
+    `${site.name} is a joint replacement and sports injury surgeon at ${site.hospital}. The home page explains knee and hip replacement, revision surgery, sports injury care, the first consultation, treatment choices, recovery, training, research, clinic hours, location and booking.`,
     structuredText({ services, chapters, homeFaqs, reads }),
   ].join("\n\n")));
 

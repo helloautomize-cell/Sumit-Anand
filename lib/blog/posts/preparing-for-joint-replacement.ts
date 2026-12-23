@@ -185,7 +185,7 @@ export const post: Post = {
     { t: "h2", id: "day-before", kicker: "The last 24 hours", x: "The night before and the morning of surgery" },
     { t: "p", x: "You will be told when to stop eating and drinking. Usually it is no food for about six hours before the operation, and clear fluids such as water until about two hours before, but follow the exact times you are given. Take the medicines you were told to take, with a sip of water. Bathe the night before or that morning, and do not apply cream, oil or powder to the leg. Remove nail polish so the team can see your nails, which helps them check your oxygen level." },
     { t: "p", x: "Arrive at the time you were given, with your folder and bag. You will meet the anaesthetist, who will usually recommend spinal anaesthesia with sedation for a knee or hip replacement, and the surgeon will mark the leg. This is a good moment to ask any last questions. Then the waiting is over." },
-    { t: "img", label: "Family arriving at Apollo Spectra Hospital reception", cap: "Bring one family member who has heard the plan and knows your medicines." },
+    { t: "img", label: "Family arriving at Miracle Apollo Spectra reception", cap: "Bring one family member who has heard the plan and knows your medicines." },
 
     { t: "h2", id: "questions", kicker: "Ask", x: "Questions to ask at your pre-operative visit" },
     { t: "ul", items: [

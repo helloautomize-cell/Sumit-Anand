@@ -16,7 +16,7 @@ export default function LazyMap() {
     <div className="map" ref={ref}>
       {load ? (
         <iframe
-          title={`Map showing ${site.hospital}, Sector 82, Gurugram`}
+          title={`Map showing ${site.hospital}, Sector 82`}
           src={site.mapEmbed}
           loading="lazy"
           referrerPolicy="no-referrer-when-downgrade"

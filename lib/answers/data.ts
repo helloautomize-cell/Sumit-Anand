@@ -23,7 +23,7 @@ export const answers: Answer[] = [
      },
      {
       "t": "p",
-      "x": "Focus matters as much as degrees. A surgeon who spends most of the week on [knee and hip replacement surgery](/treatments/) sees the full range of cases: bowed knees, stiff hips, previous fractures, diabetes and heart disease in older patients. That repetition builds judgement. In our practice at Apollo Spectra, Sector 82, most of the operating list is hip and knee work, alongside arthroscopy and sports injuries."
+      "x": "Focus matters as much as degrees. A surgeon who spends most of the week on [knee and hip replacement surgery](/treatments/) sees the full range of cases: bowed knees, stiff hips, previous fractures, diabetes and heart disease in older patients. That repetition builds judgement. In our practice at Miracle Apollo Spectra, Gurgaon, most of the operating list is hip and knee work, alongside arthroscopy and sports injuries."
      }
     ]
    },
@@ -120,7 +120,7 @@ export const answers: Answer[] = [
   "faqs": [
    {
     "q": "Can you recommend an experienced orthopaedic surgeon in Gurugram for knee and hip problems?",
-    "a": "Look for a surgeon with fellowship training in hip and knee replacement who also treats non-surgical cases. Dr. Sumit Anand consults at Apollo Spectra, Sector 82, Gurugram, and focuses on knee and hip replacement, arthroscopy and sports injuries. A first consultation includes examination and X-ray review."
+    "a": "Look for a surgeon with fellowship training in hip and knee replacement who also treats non-surgical cases. Dr. Sumit Anand consults at Miracle Apollo Spectra, Gurgaon, and focuses on knee and hip replacement, arthroscopy and sports injuries. A first consultation includes examination and X-ray review."
    },
    {
     "q": "Which doctor should I consult in Gurugram for severe knee pain and difficulty walking?",
@@ -140,10 +140,10 @@ export const answers: Answer[] = [
    },
    {
     "q": "Which orthopaedic doctor in Gurugram treats both joint replacement and sports injuries?",
-    "a": "Some orthopaedic surgeons handle both. Dr. Sumit Anand performs knee and hip replacement as well as ACL reconstruction, meniscus repair and arthroscopy at Apollo Spectra, Sector 82. This helps families who have an older parent with arthritis and a younger member with a sports knee injury."
+    "a": "Some orthopaedic surgeons handle both. Dr. Sumit Anand performs knee and hip replacement as well as ACL reconstruction, meniscus repair and arthroscopy at Miracle Apollo Spectra, Gurgaon. This helps families who have an older parent with arthritis and a younger member with a sports knee injury."
    }
   ],
-  "consult": "Dr. Sumit Anand is a fellowship-trained joint replacement surgeon at Miracles Apollo Cradle/Spectra Hospital, Sector 82, Gurugram. If you want an honest assessment of your knee or hip, you can [book a consultation with Dr. Sumit Anand](/contact/) or call or WhatsApp +91 93303 93301. Please bring your recent X-rays and medicine list.",
+  "consult": "Dr. Sumit Anand is a fellowship-trained joint replacement surgeon at Miracle Apollo Spectra, Gurgaon. If you want an honest assessment of your knee or hip, you can [book a consultation with Dr. Sumit Anand](/contact/) or call or WhatsApp +91 93303 93301. Please bring your recent X-rays and medicine list.",
   "related": [
    {
     "t": "Joint replacement specialist or general orthopaedic doctor?",
@@ -310,7 +310,7 @@ export const answers: Answer[] = [
     "a": "It is rarely too late. Knees with severe bowing can still be replaced, though the surgery is more complex and recovery may be slower. Waiting longer allows the deformity and muscle weakness to worsen, so an earlier specialist opinion usually gives a better outcome."
    }
   ],
-  "consult": "If arthritis is limiting your day, an assessment at Miracles Apollo Cradle/Spectra Hospital, Sector 82, Gurugram can clarify your options. You can [schedule an arthritis assessment in Sector 82](/contact/) or call or WhatsApp +91 93303 93301.",
+  "consult": "If arthritis is limiting your day, an assessment at Miracle Apollo Spectra, Gurgaon, can clarify your options. You can [schedule an arthritis assessment in Sector 82](/contact/) or call or WhatsApp +91 93303 93301.",
   "related": [
    {
     "t": "How to choose a joint replacement surgeon in Gurugram",
@@ -461,7 +461,7 @@ export const answers: Answer[] = [
   "faqs": [
    {
     "q": "Where can I get a second opinion from a knee replacement specialist in Gurugram?",
-    "a": "You can see a fellowship-trained knee replacement surgeon at a multi-speciality hospital. Dr. Sumit Anand offers second opinions at Apollo Spectra, Sector 82, Gurugram. Bring your standing X-rays, any MRI, recent blood tests and the first surgeon's written advice so the assessment is complete in one visit."
+    "a": "You can see a fellowship-trained knee replacement surgeon at a multi-speciality hospital. Dr. Sumit Anand offers second opinions at Miracle Apollo Spectra, Gurgaon. Bring your standing X-rays, any MRI, recent blood tests and the first surgeon's written advice so the assessment is complete in one visit."
    },
    {
     "q": "Will the first surgeon mind if I take a second opinion?",
@@ -484,7 +484,7 @@ export const answers: Answer[] = [
     "a": "Most Indian health insurance policies cover hospital admission, not outpatient consultations, unless you have an OPD add-on. Some corporate policies include second-opinion services. Check your policy document or call your insurer's helpline before the visit, and keep all bills and reports for any claim."
    }
   ],
-  "consult": "If you have been advised knee or hip replacement and want a careful review, you can [ask for a second opinion appointment](/contact/) at Miracles Apollo Cradle/Spectra Hospital, Sector 82, Gurugram, or call or WhatsApp +91 93303 93301.",
+  "consult": "If you have been advised knee or hip replacement and want a careful review, you can [ask for a second opinion appointment](/contact/) at Miracle Apollo Spectra, Gurgaon, or call or WhatsApp +91 93303 93301.",
   "related": [
    {
     "t": "How to choose a joint replacement surgeon in Gurugram",
@@ -530,7 +530,7 @@ export const answers: Answer[] = [
      },
      {
       "t": "p",
-      "x": "Total knee replacement removes the worn surfaces of the thigh bone, shin bone and often the kneecap, and caps them with metal and medical-grade plastic. Our main page on [total knee replacement at Apollo Spectra](/treatments/total-knee-replacement/) explains the operation in detail."
+      "x": "Total knee replacement removes the worn surfaces of the thigh bone, shin bone and often the kneecap, and caps them with metal and medical-grade plastic. Our main page on [total knee replacement at Miracle Apollo Spectra, Gurgaon](/treatments/total-knee-replacement/) explains the operation in detail."
      }
     ]
    },
@@ -659,7 +659,7 @@ export const answers: Answer[] = [
     "a": "Injections can relieve flares and buy time, but they do not regrow cartilage. Steroid injections give relief for weeks. Evidence for hyaluronic acid and PRP in severe arthritis is mixed. If injections work only briefly, replacement is usually the more lasting option."
    }
   ],
-  "consult": "If you are unsure whether your knee needs replacement, a careful assessment at Miracles Apollo Cradle/Spectra Hospital, Sector 82, Gurugram can help. You can [book a knee replacement consultation](/contact/) or call or WhatsApp +91 93303 93301.",
+  "consult": "If you are unsure whether your knee needs replacement, a careful assessment at Miracle Apollo Spectra, Gurgaon, can help. You can [book a knee replacement consultation](/contact/) or call or WhatsApp +91 93303 93301.",
   "related": [
    {
     "t": "Total knee replacement cost in Gurugram",
@@ -705,7 +705,7 @@ export const answers: Answer[] = [
      },
      {
       "t": "p",
-      "x": "Complex knees, premium implants, a private room or extra days push the cost higher. Our page on [knee replacement surgery at Apollo Spectra](/treatments/total-knee-replacement/) describes what the operation involves."
+      "x": "Complex knees, premium implants, a private room or extra days push the cost higher. Our page on [knee replacement surgery at Miracle Apollo Spectra, Gurgaon](/treatments/total-knee-replacement/) describes what the operation involves."
      }
     ]
    },
@@ -831,7 +831,7 @@ export const answers: Answer[] = [
     "a": "Some hospitals partner with medical finance companies that offer EMI options. Terms and interest vary. Ask the hospital billing team about available plans, compare the interest with a personal loan, and read the conditions carefully before signing any loan agreement."
    }
   ],
-  "consult": "For an assessment and a written estimate after your tests, you can [request a knee replacement cost estimate](/contact/) at Miracles Apollo Cradle/Spectra Hospital, Sector 82, Gurugram, or call or WhatsApp +91 93303 93301.",
+  "consult": "For an assessment and a written estimate after your tests, you can [request a knee replacement cost estimate](/contact/) at Miracle Apollo Spectra, Gurgaon, or call or WhatsApp +91 93303 93301.",
   "related": [
    {
     "t": "How do I know if I need a total knee replacement?",
@@ -1009,7 +1009,7 @@ export const answers: Answer[] = [
     "a": "You can delay as long as pain is manageable and walking is reasonable. Delay becomes harmful when the knee deforms, muscles waste or painkillers affect your kidneys. Regular review with your orthopaedic surgeon every six to twelve months helps decide the right time."
    }
   ],
-  "consult": "If you want a structured plan for knee arthritis, with or without surgery, you can [arrange a knee arthritis review](/contact/) at Miracles Apollo Cradle/Spectra Hospital, Sector 82, Gurugram, or call or WhatsApp +91 93303 93301.",
+  "consult": "If you want a structured plan for knee arthritis, with or without surgery, you can [arrange a knee arthritis review](/contact/) at Miracle Apollo Spectra, Gurgaon, or call or WhatsApp +91 93303 93301.",
   "related": [
    {
     "t": "How do I know if I need a total knee replacement?",
@@ -1055,7 +1055,7 @@ export const answers: Answer[] = [
      },
      {
       "t": "p",
-      "x": "What raises risk is not the birthday but the conditions that come with age: uncontrolled diabetes, heart disease, kidney problems, anaemia and frailty. Our task is to find and correct these before surgery. In our practice at Apollo Spectra, Sector 82, many patients in their seventies regain independent walking within two months. Our main page on [knee replacement surgery for arthritis](/treatments/total-knee-replacement/) describes the operation."
+      "x": "What raises risk is not the birthday but the conditions that come with age: uncontrolled diabetes, heart disease, kidney problems, anaemia and frailty. Our task is to find and correct these before surgery. In our practice at Miracle Apollo Spectra, Gurgaon, many patients in their seventies regain independent walking within two months. Our main page on [knee replacement surgery for arthritis](/treatments/total-knee-replacement/) describes the operation."
      }
     ]
    },
@@ -1179,7 +1179,7 @@ export const answers: Answer[] = [
     "a": "Spinal anaesthesia is often preferred for older patients because it may reduce confusion and breathing problems after surgery. The anaesthetist decides based on heart health, blood thinners and spine condition. A nerve block is usually added for pain relief after the operation."
    }
   ],
-  "consult": "If you are considering knee replacement for an elderly parent, you can [book an assessment for your parent's knee](/contact/) at Miracles Apollo Cradle/Spectra Hospital, Sector 82, Gurugram, or call or WhatsApp +91 93303 93301.",
+  "consult": "If you are considering knee replacement for an elderly parent, you can [book an assessment for your parent's knee](/contact/) at Miracle Apollo Spectra, Gurgaon, or call or WhatsApp +91 93303 93301.",
   "related": [
    {
     "t": "Knee replacement recovery timeline",
@@ -1334,7 +1334,7 @@ export const answers: Answer[] = [
   "faqs": [
    {
     "q": "Which surgeon in Gurugram is experienced in replacing both knee joints?",
-    "a": "Look for a fellowship-trained joint replacement surgeon who regularly performs bilateral surgery and works in a hospital with an ICU and blood bank. Dr. Sumit Anand performs both simultaneous and staged knee replacement at Apollo Spectra, Sector 82, Gurugram, after a full medical assessment."
+    "a": "Look for a fellowship-trained joint replacement surgeon who regularly performs bilateral surgery and works in a hospital with an ICU and blood bank. Dr. Sumit Anand performs both simultaneous and staged knee replacement at Miracle Apollo Spectra, Gurgaon, after a full medical assessment."
    },
    {
     "q": "Is it safe to replace both knees at once?",
@@ -1357,7 +1357,7 @@ export const answers: Answer[] = [
     "a": "The first two to three weeks are harder, and the hospital stay is longer. Overall, though, total recovery is usually shorter than two staged operations, because you go through one rehabilitation period instead of two. Most patients feel settled by about three months."
    }
   ],
-  "consult": "If both knees are troubling you, an assessment can tell whether simultaneous or staged surgery suits you. You can [discuss bilateral knee replacement with Dr. Sumit Anand](/contact/) at Miracles Apollo Cradle/Spectra Hospital, Sector 82, Gurugram, or call or WhatsApp +91 93303 93301.",
+  "consult": "If both knees are troubling you, an assessment can tell whether simultaneous or staged surgery suits you. You can [discuss bilateral knee replacement with Dr. Sumit Anand](/contact/) at Miracle Apollo Spectra, Gurgaon, or call or WhatsApp +91 93303 93301.",
   "related": [
    {
     "t": "Is knee replacement safe after 65?",
@@ -1526,7 +1526,7 @@ export const answers: Answer[] = [
     "a": "Stiffness usually comes from missed exercises, pain limiting movement or excess scar tissue. Most stiffness improves with focused physiotherapy and better pain control. If bending stays below 90 degrees by six to eight weeks, your surgeon may suggest manipulation under anaesthesia."
    }
   ],
-  "consult": "If you are planning knee replacement and want a clear recovery plan, you can [book a pre-surgery recovery planning visit](/contact/) at Miracles Apollo Cradle/Spectra Hospital, Sector 82, Gurugram, or call or WhatsApp +91 93303 93301.",
+  "consult": "If you are planning knee replacement and want a clear recovery plan, you can [book a pre-surgery recovery planning visit](/contact/) at Miracle Apollo Spectra, Gurgaon, or call or WhatsApp +91 93303 93301.",
   "related": [
    {
     "t": "Can I sit on the floor or squat after knee replacement?",
@@ -1695,7 +1695,7 @@ export const answers: Answer[] = [
     "a": "Occasionally. A hot, swollen knee with fever may be infection, and unexplained pain with weight loss or a lump needs investigation for rarer causes. These are uncommon, but rest pain that persists beyond two weeks should be examined rather than ignored."
    }
   ],
-  "consult": "If knee pain is disturbing your rest, you can [get your knee pain examined](/contact/) at Miracles Apollo Cradle/Spectra Hospital, Sector 82, Gurugram, or call or WhatsApp +91 93303 93301.",
+  "consult": "If knee pain is disturbing your rest, you can [get your knee pain examined](/contact/) at Miracle Apollo Spectra, Gurgaon, or call or WhatsApp +91 93303 93301.",
   "related": [
    {
     "t": "How do I know if I need a total knee replacement?",
@@ -1740,7 +1740,7 @@ export const answers: Answer[] = [
      },
      {
       "t": "p",
-      "x": "How far a replaced knee bends depends on how far it bent before surgery, your physiotherapy effort, implant design and body build. In our practice, patients who want floor sitting for prayer or family meals are taught a safe method. Our page on [knee replacement implants and surgery at Apollo Spectra](/treatments/total-knee-replacement/) explains the implants we use."
+      "x": "How far a replaced knee bends depends on how far it bent before surgery, your physiotherapy effort, implant design and body build. In our practice, patients who want floor sitting for prayer or family meals are taught a safe method. Our page on [knee replacement implants and surgery at Miracle Apollo Spectra, Gurgaon](/treatments/total-knee-replacement/) explains the implants we use."
      }
     ]
    },
@@ -1868,7 +1868,7 @@ export const answers: Answer[] = [
     "a": "High-flexion designs aim to allow deeper bending, but studies have not consistently shown that patients bend much further than with standard implants. Pre-operative bending and physiotherapy matter more. Your surgeon chooses the implant based on your knee, ligaments and bone quality."
    }
   ],
-  "consult": "If floor sitting matters to your daily life, discuss it before surgery. You can [plan your knee replacement goals with Dr. Sumit Anand](/contact/) at Miracles Apollo Cradle/Spectra Hospital, Sector 82, Gurugram, or call or WhatsApp +91 93303 93301.",
+  "consult": "If floor sitting matters to your daily life, discuss it before surgery. You can [plan your knee replacement goals with Dr. Sumit Anand](/contact/) at Miracle Apollo Spectra, Gurgaon, or call or WhatsApp +91 93303 93301.",
   "related": [
    {
     "t": "Knee replacement recovery timeline",
@@ -1924,7 +1924,7 @@ export const answers: Answer[] = [
      },
      {
       "t": "p",
-      "x": "Our page on [total hip replacement at Apollo Spectra](/treatments/total-hip-replacement/) explains the operation in detail."
+      "x": "Our page on [total hip replacement at Miracle Apollo Spectra, Gurgaon](/treatments/total-hip-replacement/) explains the operation in detail."
      }
     ]
    },
@@ -2041,7 +2041,7 @@ export const answers: Answer[] = [
     "a": "Most patients walk with a walker on day one, go home in three to five days, change to a stick at three to four weeks and walk independently by six weeks. Driving is usually possible at about six weeks, and full recovery takes three to six months."
    }
   ],
-  "consult": "If hip pain is limiting you, an assessment can clarify your options. You can [book a hip assessment at Apollo Spectra](/contact/), Miracles Apollo Cradle/Spectra Hospital, Sector 82, Gurugram, or call or WhatsApp +91 93303 93301.",
+  "consult": "If hip pain is limiting you, an assessment can clarify your options. You can [book a hip assessment at Miracle Apollo Spectra, Gurgaon](/contact/), or call or WhatsApp +91 93303 93301.",
   "related": [
    {
     "t": "Why does my hip hurt when I stand, sit and walk?",
@@ -2208,7 +2208,7 @@ export const answers: Answer[] = [
     "a": "Gentle walking on level ground does not worsen hip arthritis and helps keep muscles strong. Long walks on uneven ground or steep slopes may aggravate pain. Use a walking stick in the opposite hand to reduce load, and build distance gradually."
    }
   ],
-  "consult": "If hip pain is limiting your day, you can [have your hip pain assessed in Sector 82](/contact/) at Miracles Apollo Cradle/Spectra Hospital, Gurugram, or call or WhatsApp +91 93303 93301.",
+  "consult": "If hip pain is limiting your day, you can [have your hip pain assessed in Sector 82](/contact/) at Miracle Apollo Spectra, Gurgaon, or call or WhatsApp +91 93303 93301.",
   "related": [
    {
     "t": "How do I know whether I need a total hip replacement?",
@@ -2380,7 +2380,7 @@ export const answers: Answer[] = [
     "a": "Yes, if you are overweight. Each kilogram lost reduces the load across the hip with every step. Even a 5 to 10 percent reduction in weight can ease pain. Weight loss before surgery also lowers the risk of wound and anaesthesia complications."
    }
   ],
-  "consult": "If you want to know whether your hip can be preserved or needs replacement, you can [discuss hip-preserving options with Dr. Sumit Anand](/contact/) at Miracles Apollo Cradle/Spectra Hospital, Sector 82, Gurugram, or call or WhatsApp +91 93303 93301.",
+  "consult": "If you want to know whether your hip can be preserved or needs replacement, you can [discuss hip-preserving options with Dr. Sumit Anand](/contact/) at Miracle Apollo Spectra, Gurgaon, or call or WhatsApp +91 93303 93301.",
   "related": [
    {
     "t": "How do I know whether I need a total hip replacement?",
@@ -2546,7 +2546,7 @@ export const answers: Answer[] = [
     "a": "CGHS covers hip replacement at empanelled private hospitals according to its package rates and rules. Beneficiaries should confirm empanelment, carry referral documents if required and check which implant categories are covered. The hospital's CGHS desk can guide you through the process."
    }
   ],
-  "consult": "For a hip assessment and a written estimate after your tests, you can [ask for a hip replacement estimate](/contact/) at Miracles Apollo Cradle/Spectra Hospital, Sector 82, Gurugram, or call or WhatsApp +91 93303 93301.",
+  "consult": "For a hip assessment and a written estimate after your tests, you can [ask for a hip replacement estimate](/contact/) at Miracle Apollo Spectra, Gurgaon, or call or WhatsApp +91 93303 93301.",
   "related": [
    {
     "t": "How do I know whether I need a total hip replacement?",
@@ -2721,10 +2721,10 @@ export const answers: Answer[] = [
    },
    {
     "q": "Which doctor can tell me whether I am eligible for partial knee replacement surgery?",
-    "a": "A fellowship-trained joint replacement surgeon who performs both partial and total knee replacement is well placed to judge. Dr. Sumit Anand assesses suitability at Apollo Spectra, Sector 82, Gurugram, using standing X-rays and a careful examination of ligaments and alignment."
+    "a": "A fellowship-trained joint replacement surgeon who performs both partial and total knee replacement is well placed to judge. Dr. Sumit Anand assesses suitability at Miracle Apollo Spectra, Gurgaon, using standing X-rays and a careful examination of ligaments and alignment."
    }
   ],
-  "consult": "If you want to know whether a partial knee replacement suits you, you can [check your suitability for partial knee replacement](/contact/) at Miracles Apollo Cradle/Spectra Hospital, Sector 82, Gurugram, or call or WhatsApp +91 93303 93301.",
+  "consult": "If you want to know whether a partial knee replacement suits you, you can [check your suitability for partial knee replacement](/contact/) at Miracle Apollo Spectra, Gurgaon, or call or WhatsApp +91 93303 93301.",
   "related": [
    {
     "t": "Can I have a partial knee replacement if arthritis is on one side?",
@@ -2890,7 +2890,7 @@ export const answers: Answer[] = [
     "a": "Before surgery, you consent to a total knee replacement in case the cartilage looks worse than the X-rays suggested. If the other compartments are damaged when seen directly, the surgeon will perform a total replacement instead, so you do not need a second operation."
    }
   ],
-  "consult": "If you or a parent has one-sided knee arthritis, you can [get assessed for a partial knee](/contact/) at Miracles Apollo Cradle/Spectra Hospital, Sector 82, Gurugram, or call or WhatsApp +91 93303 93301.",
+  "consult": "If you or a parent has one-sided knee arthritis, you can [get assessed for a partial knee](/contact/) at Miracle Apollo Spectra, Gurgaon, or call or WhatsApp +91 93303 93301.",
   "related": [
    {
     "t": "Partial or total knee replacement: which one do I need?",
@@ -2935,7 +2935,7 @@ export const answers: Answer[] = [
      },
      {
       "t": "p",
-      "x": "NICE guidance on hip fracture recommends surgery on the day of, or the day after, admission, and advises total hip replacement instead for fit, active patients who walked independently before the fall. In our practice at Apollo Spectra, Sector 82, we aim to operate on hip fractures as soon as the patient is medically safe. Our [partial hip replacement treatment page](/treatments/partial-hip-replacement/) gives further detail."
+      "x": "NICE guidance on hip fracture recommends surgery on the day of, or the day after, admission, and advises total hip replacement instead for fit, active patients who walked independently before the fall. In our practice at Miracle Apollo Spectra, Gurgaon, we aim to operate on hip fractures as soon as the patient is medically safe. Our [partial hip replacement treatment page](/treatments/partial-hip-replacement/) gives further detail."
      }
     ]
    },
@@ -3043,7 +3043,7 @@ export const answers: Answer[] = [
    },
    {
     "q": "Who should I consult in Gurugram if I want to know whether partial hip replacement is suitable for me?",
-    "a": "Consult an orthopaedic surgeon experienced in hip replacement and fracture care. Dr. Sumit Anand assesses hip problems at Apollo Spectra, Sector 82, Gurugram. The decision depends on the cause of damage, the state of the socket, your activity level and general health."
+    "a": "Consult an orthopaedic surgeon experienced in hip replacement and fracture care. Dr. Sumit Anand assesses hip problems at Miracle Apollo Spectra, Gurgaon. The decision depends on the cause of damage, the state of the socket, your activity level and general health."
    },
    {
     "q": "How long does a partial hip replacement last?",
@@ -3062,7 +3062,7 @@ export const answers: Answer[] = [
     "a": "Remove loose rugs, add grab bars in the bathroom, use night lights and non-slip footwear, review medicines that cause dizziness, check vision and keep up strength and balance exercises. Treating osteoporosis with medicines prescribed by your doctor lowers the risk of another fracture."
    }
   ],
-  "consult": "For advice on hip fractures or partial hip replacement, you can [contact Dr. Sumit Anand's team about hip surgery](/contact/) at Miracles Apollo Cradle/Spectra Hospital, Sector 82, Gurugram, or call or WhatsApp +91 93303 93301.",
+  "consult": "For advice on hip fractures or partial hip replacement, you can [contact Dr. Sumit Anand's team about hip surgery](/contact/) at Miracle Apollo Spectra, Gurgaon, or call or WhatsApp +91 93303 93301.",
   "related": [
    {
     "t": "How do I know whether I need a total hip replacement?",
@@ -3160,7 +3160,7 @@ export const answers: Answer[] = [
     "blocks": [
      {
       "t": "p",
-      "x": "Patients with severe bowing or knock-knee, an old thigh-bone fracture, a rod or plate in the femur, or a curved bone benefit most, because conventional rods inside the bone may be hard to use or less reliable. Some surgeons use robot/navigation for all patients to reduce outliers. In our practice at Apollo Spectra, Sector 82, we discuss the option with every knee replacement patient and recommend it most strongly for deformed knees."
+      "x": "Patients with severe bowing or knock-knee, an old thigh-bone fracture, a rod or plate in the femur, or a curved bone benefit most, because conventional rods inside the bone may be hard to use or less reliable. Some surgeons use robot/navigation for all patients to reduce outliers. In our practice at Miracle Apollo Spectra, Gurgaon, we discuss the option with every knee replacement patient and recommend it most strongly for deformed knees."
      },
      {
       "t": "p",
@@ -3202,7 +3202,7 @@ export const answers: Answer[] = [
   "faqs": [
    {
     "q": "Can you recommend a surgeon for robot/navigation knee replacement in Gurugram?",
-    "a": "Look for a fellowship-trained joint replacement surgeon who regularly uses robot/navigation. Dr. Sumit Anand performs robot/navigation knee replacement at Apollo Spectra, Sector 82, Gurugram. A consultation includes examination and X-ray review to decide whether robot/navigation offers an advantage for your knee."
+    "a": "Look for a fellowship-trained joint replacement surgeon who regularly uses robot/navigation. Dr. Sumit Anand performs robot/navigation knee replacement at Miracle Apollo Spectra, Gurgaon. A consultation includes examination and X-ray review to decide whether robot/navigation offers an advantage for your knee."
    },
    {
     "q": "Should I choose robot/navigation knee replacement instead of conventional surgery?",
@@ -3225,7 +3225,7 @@ export const answers: Answer[] = [
     "a": "Yes. The trackers are fixed with small pins through tiny cuts or through the main incision, and are removed at the end of surgery. Complications such as pin-site fractures are rare. Your surgeon will place them in a way that suits your bone quality."
    }
   ],
-  "consult": "If you want to know whether robot/navigation surgery suits your knee, you can [discuss robot/navigation knee replacement](/contact/) at Miracles Apollo Cradle/Spectra Hospital, Sector 82, Gurugram, or call or WhatsApp +91 93303 93301.",
+  "consult": "If you want to know whether robot/navigation surgery suits your knee, you can [discuss robot/navigation knee replacement](/contact/) at Miracle Apollo Spectra, Gurgaon, or call or WhatsApp +91 93303 93301.",
   "related": [
    {
     "t": "Minimally invasive vs traditional knee replacement",
@@ -3375,11 +3375,11 @@ export const answers: Answer[] = [
   "faqs": [
    {
     "q": "Who performs minimally invasive knee replacement surgery in Gurugram?",
-    "a": "Fellowship-trained joint replacement surgeons perform it at several Gurugram hospitals. Dr. Sumit Anand uses minimally invasive, cruciate-retaining techniques at Apollo Spectra, Sector 82, Gurugram, when the knee is suitable. A consultation confirms whether your deformity and build allow this approach safely."
+    "a": "Fellowship-trained joint replacement surgeons perform it at several Gurugram hospitals. Dr. Sumit Anand uses minimally invasive, cruciate-retaining techniques at Miracle Apollo Spectra, Gurgaon, when the knee is suitable. A consultation confirms whether your deformity and build allow this approach safely."
    },
    {
-    "q": "Is minimally invasive knee replacement available at Apollo Spectra?",
-    "a": "Yes. Dr. Sumit Anand performs minimally invasive joint replacement at Miracles Apollo Cradle/Spectra Hospital, Sector 82, Gurugram. Suitability depends on the knee's deformity, stiffness and your build, which are assessed during consultation with standing X-rays and a careful examination of the knee."
+    "q": "Is minimally invasive knee replacement available at Miracle Apollo Spectra, Gurgaon?",
+    "a": "Yes. Dr. Sumit Anand performs minimally invasive joint replacement at Miracle Apollo Spectra, Gurgaon. Suitability depends on the knee's deformity, stiffness and your build, which are assessed during consultation with standing X-rays and a careful examination of the knee."
    },
    {
     "q": "My father needs knee replacement surgery but is worried about the recovery. Are minimally invasive options available?",
@@ -3398,7 +3398,7 @@ export const answers: Answer[] = [
     "a": "In a cruciate-retaining knee replacement, the surgeon keeps the posterior cruciate ligament when it is healthy, using an implant designed to work with it. Some surgeons feel it gives a more natural feel. Both cruciate-retaining and substituting designs have good long-term results."
    }
   ],
-  "consult": "If you want to know whether a minimally invasive approach suits your knee, you can [ask about minimally invasive knee surgery](/contact/) at Miracles Apollo Cradle/Spectra Hospital, Sector 82, Gurugram, or call or WhatsApp +91 93303 93301.",
+  "consult": "If you want to know whether a minimally invasive approach suits your knee, you can [ask about minimally invasive knee surgery](/contact/) at Miracle Apollo Spectra, Gurgaon, or call or WhatsApp +91 93303 93301.",
   "related": [
    {
     "t": "Is robot/navigation knee replacement more accurate?",
@@ -3536,7 +3536,7 @@ export const answers: Answer[] = [
    },
    {
     "q": "Who is the right doctor for ACL reconstruction in Gurugram?",
-    "a": "Choose an orthopaedic surgeon experienced in arthroscopic ACL reconstruction and sports injury rehabilitation. Dr. Sumit Anand performs ACL reconstruction and meniscus repair at Apollo Spectra, Sector 82, Gurugram, and plans rehabilitation from the first visit to suit sport, work and daily life."
+    "a": "Choose an orthopaedic surgeon experienced in arthroscopic ACL reconstruction and sports injury rehabilitation. Dr. Sumit Anand performs ACL reconstruction and meniscus repair at Miracle Apollo Spectra, Gurgaon, and plans rehabilitation from the first visit to suit sport, work and daily life."
    },
    {
     "q": "Can a partial ACL tear heal on its own?",
@@ -3555,7 +3555,7 @@ export const answers: Answer[] = [
     "a": "A brace can give confidence during rehab and some activities, but it cannot replace the ACL or prevent all giving way. Strong thigh and hip muscles provide more protection. Braces are most useful in the early weeks after injury or surgery."
    }
   ],
-  "consult": "If you have injured your knee and want clear advice on surgery or rehabilitation, you can [book an ACL injury consultation](/contact/) at Miracles Apollo Cradle/Spectra Hospital, Sector 82, Gurugram, or call or WhatsApp +91 93303 93301.",
+  "consult": "If you have injured your knee and want clear advice on surgery or rehabilitation, you can [book an ACL injury consultation](/contact/) at Miracle Apollo Spectra, Gurgaon, or call or WhatsApp +91 93303 93301.",
   "related": [
    {
     "t": "I heard a pop and my knee gives way. Is it an ACL tear?",
@@ -3716,7 +3716,7 @@ export const answers: Answer[] = [
     "a": "Yes. An ACL tear with meniscus damage needs assessment by a surgeon experienced in arthroscopic knee surgery. Many meniscus tears can be repaired at the same time as ACL reconstruction. Early treatment improves the chance of saving the meniscus, which protects the knee from arthritis."
    }
   ],
-  "consult": "If your knee popped or keeps giving way, you can [get your knee injury checked](/contact/) at Miracles Apollo Cradle/Spectra Hospital, Sector 82, Gurugram, or call or WhatsApp +91 93303 93301.",
+  "consult": "If your knee popped or keeps giving way, you can [get your knee injury checked](/contact/) at Miracle Apollo Spectra, Gurgaon, or call or WhatsApp +91 93303 93301.",
   "related": [
    {
     "t": "Can a torn ACL heal without surgery?",
@@ -3868,7 +3868,7 @@ export const answers: Answer[] = [
    },
    {
     "q": "I want to return to playing cricket after a knee injury. Which specialist should I consult in Gurugram?",
-    "a": "See an orthopaedic surgeon experienced in sports injuries and ACL surgery who works closely with physiotherapists. Dr. Sumit Anand treats sports knee injuries at Apollo Spectra, Sector 82, Gurugram, and plans return to sport using clear strength and movement goals."
+    "a": "See an orthopaedic surgeon experienced in sports injuries and ACL surgery who works closely with physiotherapists. Dr. Sumit Anand treats sports knee injuries at Miracle Apollo Spectra, Gurgaon, and plans return to sport using clear strength and movement goals."
    },
    {
     "q": "Do I need to wear a knee brace when I return to sport?",
@@ -3883,7 +3883,7 @@ export const answers: Answer[] = [
     "a": "Yes, gym work is an important part of rehab. Start with exercises your physiotherapist approves, such as cycling and controlled leg presses. Avoid deep squats with heavy weight, jumping and twisting until later stages, usually after four to six months."
    }
   ],
-  "consult": "If you want a clear plan to return to your sport, you can [plan your return to sport with Dr. Sumit Anand](/contact/) at Miracles Apollo Cradle/Spectra Hospital, Sector 82, Gurugram, or call or WhatsApp +91 93303 93301.",
+  "consult": "If you want a clear plan to return to your sport, you can [plan your return to sport with Dr. Sumit Anand](/contact/) at Miracle Apollo Spectra, Gurgaon, or call or WhatsApp +91 93303 93301.",
   "related": [
    {
     "t": "Can a torn ACL heal without surgery?",
@@ -3929,7 +3929,7 @@ export const answers: Answer[] = [
      },
      {
       "t": "p",
-      "x": "Other symptoms include catching, clicking, pain on squatting, difficulty bending fully and a feeling that something is \"stuck\" in the knee. Our page on [meniscus repair at Apollo Spectra](/treatments/meniscus-repair/) explains treatment."
+      "x": "Other symptoms include catching, clicking, pain on squatting, difficulty bending fully and a feeling that something is \"stuck\" in the knee. Our page on [meniscus repair at Miracle Apollo Spectra, Gurgaon](/treatments/meniscus-repair/) explains treatment."
      }
     ]
    },
@@ -4027,7 +4027,7 @@ export const answers: Answer[] = [
    },
    {
     "q": "Which doctor in Gurugram treats meniscus tears and knee locking?",
-    "a": "An orthopaedic surgeon experienced in arthroscopic knee surgery treats meniscus tears and locked knees. Dr. Sumit Anand performs meniscus repair and arthroscopy at Apollo Spectra, Sector 82, Gurugram. A locked knee should be assessed within a few days, because early repair can save the meniscus."
+    "a": "An orthopaedic surgeon experienced in arthroscopic knee surgery treats meniscus tears and locked knees. Dr. Sumit Anand performs meniscus repair and arthroscopy at Miracle Apollo Spectra, Gurgaon. A locked knee should be assessed within a few days, because early repair can save the meniscus."
    },
    {
     "q": "Can a meniscus tear heal on its own?",
@@ -4046,7 +4046,7 @@ export const answers: Answer[] = [
     "a": "A small, stable tear may cause no long-term problem. An unstable or displaced tear can enlarge, cause repeated locking and damage the joint cartilage, raising the risk of arthritis. Removing a large part of the meniscus also raises arthritis risk, which is why repair is preferred when possible."
    }
   ],
-  "consult": "If your knee catches, locks or will not bend fully after an injury, you can [arrange a meniscus injury assessment](/contact/) at Miracles Apollo Cradle/Spectra Hospital, Sector 82, Gurugram, or call or WhatsApp +91 93303 93301.",
+  "consult": "If your knee catches, locks or will not bend fully after an injury, you can [arrange a meniscus injury assessment](/contact/) at Miracle Apollo Spectra, Gurgaon, or call or WhatsApp +91 93303 93301.",
   "related": [
    {
     "t": "Does a meniscus tear need surgery?",
@@ -4087,7 +4087,7 @@ export const answers: Answer[] = [
     "blocks": [
      {
       "t": "p",
-      "x": "To answer \"does a meniscus tear need surgery\", the tear type matters most. Traumatic tears from a sports twist in younger people, particularly large or displaced ones, often need arthroscopic surgery to restore smooth movement and protect the joint. Degenerative tears, which develop slowly with age, usually respond to exercise. In our practice at Apollo Spectra, Sector 82, most patients over 45 with a degenerative tear start with a structured physiotherapy programme, and only a minority later need surgery."
+      "x": "To answer \"does a meniscus tear need surgery\", the tear type matters most. Traumatic tears from a sports twist in younger people, particularly large or displaced ones, often need arthroscopic surgery to restore smooth movement and protect the joint. Degenerative tears, which develop slowly with age, usually respond to exercise. In our practice at Miracle Apollo Spectra, Gurgaon, most patients over 45 with a degenerative tear start with a structured physiotherapy programme, and only a minority later need surgery."
      },
      {
       "t": "p",
@@ -4211,7 +4211,7 @@ export const answers: Answer[] = [
     "a": "Some tears enlarge with repeated twisting, causing more catching or locking. Many degenerative tears stay stable and become less painful over time. Avoiding deep squatting and twisting, and strengthening the thigh muscles, helps protect the knee while it settles. Review promptly if locking appears."
    }
   ],
-  "consult": "If you have been told you have a meniscus tear and want clear advice, you can [discuss your meniscus MRI with Dr. Sumit Anand](/contact/) at Miracles Apollo Cradle/Spectra Hospital, Sector 82, Gurugram, or call or WhatsApp +91 93303 93301.",
+  "consult": "If you have been told you have a meniscus tear and want clear advice, you can [discuss your meniscus MRI with Dr. Sumit Anand](/contact/) at Miracle Apollo Spectra, Gurgaon, or call or WhatsApp +91 93303 93301.",
   "related": [
    {
     "t": "I cannot fully bend my knee. Could it be a meniscus tear?",
@@ -4258,7 +4258,7 @@ export const answers: Answer[] = [
      },
      {
       "t": "p",
-      "x": "Our [arthroscopic ACL reconstruction at Apollo Spectra](/treatments/acl-reconstruction/) explains the operation and graft choices."
+      "x": "Our [arthroscopic ACL reconstruction at Miracle Apollo Spectra, Gurgaon](/treatments/acl-reconstruction/) explains the operation and graft choices."
      }
     ]
    },
@@ -4382,7 +4382,7 @@ export const answers: Answer[] = [
     "a": "You can delay if the knee is stable and you avoid pivoting sports. If the knee gives way repeatedly, delaying risks meniscus and cartilage damage, which can make later surgery more complex and costly. Discuss the risks with your surgeon before postponing."
    }
   ],
-  "consult": "For an assessment and a written estimate after MRI review, you can [request an ACL surgery estimate](/contact/) at Miracles Apollo Cradle/Spectra Hospital, Sector 82, Gurugram, or call or WhatsApp +91 93303 93301.",
+  "consult": "For an assessment and a written estimate after MRI review, you can [request an ACL surgery estimate](/contact/) at Miracle Apollo Spectra, Gurgaon, or call or WhatsApp +91 93303 93301.",
   "related": [
    {
     "t": "Can a torn ACL heal without surgery?",
@@ -4524,7 +4524,7 @@ export const answers: Answer[] = [
   "faqs": [
    {
     "q": "Who is the right arthroscopy surgeon in Gurugram for knee problems?",
-    "a": "Choose an orthopaedic surgeon with specific experience in arthroscopic knee surgery, including meniscus repair and ACL reconstruction. Dr. Sumit Anand performs knee arthroscopy and keyhole surgery at Apollo Spectra, Sector 82, Gurugram, and assesses whether arthroscopy is actually the right treatment for your knee."
+    "a": "Choose an orthopaedic surgeon with specific experience in arthroscopic knee surgery, including meniscus repair and ACL reconstruction. Dr. Sumit Anand performs knee arthroscopy and keyhole surgery at Miracle Apollo Spectra, Gurgaon, and assesses whether arthroscopy is actually the right treatment for your knee."
    },
    {
     "q": "My knee gets stuck when I try to straighten it. Can arthroscopy help?",
@@ -4547,7 +4547,7 @@ export const answers: Answer[] = [
     "a": "Knee arthroscopy is generally safe. Complications such as infection, blood clots and nerve injury are uncommon. Most patients go home the same or next day. The main risk is having arthroscopy for the wrong problem, which is why proper diagnosis comes first."
    }
   ],
-  "consult": "If your knee locks, catches or gives way, you can [book a keyhole knee surgery consultation](/contact/) at Miracles Apollo Cradle/Spectra Hospital, Sector 82, Gurugram, or call or WhatsApp +91 93303 93301.",
+  "consult": "If your knee locks, catches or gives way, you can [book a keyhole knee surgery consultation](/contact/) at Miracle Apollo Spectra, Gurgaon, or call or WhatsApp +91 93303 93301.",
   "related": [
    {
     "t": "Is keyhole surgery better than open surgery for knee problems?",
@@ -4642,7 +4642,7 @@ export const answers: Answer[] = [
     "blocks": [
      {
       "t": "p",
-      "x": "Keyhole surgery is the right choice when the problem lies inside the joint and can be reached through small portals: torn meniscus, ACL or PCL tears, loose bodies, cartilage flaps and inflamed lining. It allows the surgeon to inspect the whole joint and treat what is found. In our practice at Apollo Spectra, Sector 82, most meniscus and ligament operations are done this way, and many patients go home the same day. Our hub on [the knee problems arthroscopy can treat](/answers/what-knee-problems-can-arthroscopy-treat/) lists the conditions in detail."
+      "x": "Keyhole surgery is the right choice when the problem lies inside the joint and can be reached through small portals: torn meniscus, ACL or PCL tears, loose bodies, cartilage flaps and inflamed lining. It allows the surgeon to inspect the whole joint and treat what is found. In our practice at Miracle Apollo Spectra, Gurgaon, most meniscus and ligament operations are done this way, and many patients go home the same day. Our hub on [the knee problems arthroscopy can treat](/answers/what-knee-problems-can-arthroscopy-treat/) lists the conditions in detail."
      },
      {
       "t": "p",
@@ -4705,7 +4705,7 @@ export const answers: Answer[] = [
    },
    {
     "q": "Which doctor should I consult in Gurugram for minimally invasive knee surgery?",
-    "a": "Consult an orthopaedic surgeon experienced in both arthroscopic and joint replacement surgery, who can advise which approach suits your problem. Dr. Sumit Anand performs keyhole knee surgery and minimally invasive joint replacement at Apollo Spectra, Sector 82, Gurugram, and explains which suits your knee."
+    "a": "Consult an orthopaedic surgeon experienced in both arthroscopic and joint replacement surgery, who can advise which approach suits your problem. Dr. Sumit Anand performs keyhole knee surgery and minimally invasive joint replacement at Miracle Apollo Spectra, Gurgaon, and explains which suits your knee."
    },
    {
     "q": "Can knee replacement be done by keyhole surgery?",
@@ -4724,7 +4724,7 @@ export const answers: Answer[] = [
     "a": "A simple keyhole procedure such as meniscus trimming or loose body removal usually takes 30 to 60 minutes. Meniscus repair or ACL reconstruction takes longer, often one to two hours. You will spend extra time in the recovery area before going home or to the ward."
    }
   ],
-  "consult": "If you are unsure which kind of knee surgery you need, you can [get advice on keyhole or open knee surgery](/contact/) at Miracles Apollo Cradle/Spectra Hospital, Sector 82, Gurugram, or call or WhatsApp +91 93303 93301.",
+  "consult": "If you are unsure which kind of knee surgery you need, you can [get advice on keyhole or open knee surgery](/contact/) at Miracle Apollo Spectra, Gurgaon, or call or WhatsApp +91 93303 93301.",
   "related": [
    {
     "t": "What knee problems can be treated with arthroscopy?",
@@ -4875,14 +4875,14 @@ export const answers: Answer[] = [
    },
    {
     "q": "I injured my knee while playing badminton. Which doctor should I consult?",
-    "a": "Consult an orthopaedic surgeon experienced in sports injuries or a sports medicine specialist. Badminton injuries often involve twisting, which can tear the meniscus or ACL. Dr. Sumit Anand treats sports knee injuries at Apollo Spectra, Sector 82, Gurugram, with clear plans for returning to play."
+    "a": "Consult an orthopaedic surgeon experienced in sports injuries or a sports medicine specialist. Badminton injuries often involve twisting, which can tear the meniscus or ACL. Dr. Sumit Anand treats sports knee injuries at Miracle Apollo Spectra, Gurgaon, with clear plans for returning to play."
    },
    {
     "q": "How long does knee swelling take to go down after a sports injury?",
     "a": "Minor sprains settle in one to two weeks. Swelling from a meniscus or ligament injury may take three to six weeks. Swelling that persists beyond a week or keeps coming back after activity suggests an injury that needs proper assessment."
    }
   ],
-  "consult": "If your knee swells after sport, you can [have your sports knee injury examined](/contact/) at Miracles Apollo Cradle/Spectra Hospital, Sector 82, Gurugram, or call or WhatsApp +91 93303 93301.",
+  "consult": "If your knee swells after sport, you can [have your sports knee injury examined](/contact/) at Miracle Apollo Spectra, Gurgaon, or call or WhatsApp +91 93303 93301.",
   "related": [
    {
     "t": "I heard a pop and my knee gives way. Is it an ACL tear?",
@@ -5034,7 +5034,7 @@ export const answers: Answer[] = [
    },
    {
     "q": "I have recurring knee pain after gym workouts. Which orthopaedic doctor can help?",
-    "a": "An orthopaedic surgeon with sports medicine experience can help. Dr. Sumit Anand treats sports and gym-related knee problems at Apollo Spectra, Sector 82, Gurugram. Assessment covers your training routine, movement pattern and knee examination, with imaging only if it changes treatment."
+    "a": "An orthopaedic surgeon with sports medicine experience can help. Dr. Sumit Anand treats sports and gym-related knee problems at Miracle Apollo Spectra, Gurgaon. Assessment covers your training routine, movement pattern and knee examination, with imaging only if it changes treatment."
    },
    {
     "q": "Can sports-related knee injuries be treated without surgery?",
@@ -5053,7 +5053,7 @@ export const answers: Answer[] = [
     "a": "Recreational running at sensible distances does not appear to increase the risk of knee arthritis and may protect joints. Risk is higher after previous knee injuries or surgery, or with very high training loads. Keeping weight healthy and muscles strong supports long-term knee health."
    }
   ],
-  "consult": "If running or gym training keeps causing knee pain, you can [book a sports knee assessment](/contact/) at Miracles Apollo Cradle/Spectra Hospital, Sector 82, Gurugram, or call or WhatsApp +91 93303 93301.",
+  "consult": "If running or gym training keeps causing knee pain, you can [book a sports knee assessment](/contact/) at Miracle Apollo Spectra, Gurgaon, or call or WhatsApp +91 93303 93301.",
   "related": [
    {
     "t": "My knee swells after sports. Should I see a doctor?",

@@ -14,9 +14,9 @@ const path = "/treatments/total-knee-replacement/";
 const url = abs(path);
 export const metadata: Metadata = {
   title: "Total Knee Resurfacing (Knee Replacement) in Gurugram | Dr. Sumit Anand",
-  description: "Total knee replacement explained: who it is for, the surgery, recovery week by week and risks. Dr. Sumit Anand, MS (Ortho), FACS, Apollo Spectra, Sector 82, Gurugram.",
+  description: "Total knee replacement explained: who it is for, the surgery, recovery week by week and risks. Dr. Sumit Anand, MS (Ortho), FACS, Miracle Apollo Spectra, Gurgaon.",
   alternates: { canonical: url },
-  ...socialMeta("Total Knee Resurfacing (Knee Replacement) in Gurugram | Dr. Sumit Anand", "Total knee replacement explained: who it is for, the surgery, recovery week by week and risks. Dr. Sumit Anand, MS (Ortho), FACS, Apollo Spectra, Sector 82, Gurugram.", path),
+  ...socialMeta("Total Knee Resurfacing (Knee Replacement) in Gurugram | Dr. Sumit Anand", "Total knee replacement explained: who it is for, the surgery, recovery week by week and risks. Dr. Sumit Anand, MS (Ortho), FACS, Miracle Apollo Spectra, Gurgaon.", path),
 };
 
 const jsonLd = graph([
@@ -73,7 +73,7 @@ export default function TotalKnee() {
                 <p className="label eyebrow"><span className="ey-dot" aria-hidden="true" />Knee · Joint replacement</p>
                 <h1 className="h1 svc-h1">Total knee <em>resurfacing</em>.</h1>
                 <p className="lede">
-                  Total knee resurfacing is Dr. Anand's minimally invasive way of doing a total knee replacement. Only thin layers of worn surface are replaced with metal and a smooth plastic insert, using a cruciate-retaining, high-flex implant and a muscle-sparing approach. It is for people whose knee pain keeps limiting walking, stairs or sleep after medicines, exercises and other steps have stopped helping. Dr. Sumit Anand plans each knee on standing X-rays and operates at Apollo Spectra Hospital, Sector 82, Gurugram.
+                  Total knee resurfacing is Dr. Anand's minimally invasive way of doing a total knee replacement. Only thin layers of worn surface are replaced with metal and a smooth plastic insert, using a cruciate-retaining, high-flex implant and a muscle-sparing approach. It is for people whose knee pain keeps limiting walking, stairs or sleep after medicines, exercises and other steps have stopped helping. Dr. Sumit Anand plans each knee on standing X-rays and operates at Miracle Apollo Spectra, Gurgaon.
                 </p>
                 <div className="cta-row">
                   <a className="btn btn-primary btn-split" href={bookWa} target="_blank" rel="noopener">Book on WhatsApp <span className="ico"><Arrow /></span></a>

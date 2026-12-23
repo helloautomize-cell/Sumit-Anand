@@ -14,7 +14,7 @@ import { askWa, img, site } from "@/lib/site";
 
 const path = "/athletes/";
 const title = "ACL Surgery for Professional Athletes | Synthetic Graft and LET | Dr. Sumit Anand, Gurugram";
-const desc = "ACL reconstruction for professional and competitive athletes: synthetic (artificial) graft, lateral extra-articular tenodesis (LET), meniscus repair and a tested return to sport. Dr. Sumit Anand, Apollo Spectra, Gurugram.";
+const desc = "ACL reconstruction for professional and competitive athletes: synthetic (artificial) graft, lateral extra-articular tenodesis (LET), meniscus repair and a tested return to sport. Dr. Sumit Anand, Miracle Apollo Spectra, Gurgaon.";
 
 export const metadata: Metadata = {
   title, description: desc,

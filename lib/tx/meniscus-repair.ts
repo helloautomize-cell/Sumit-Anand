@@ -4,7 +4,7 @@ const d: Tx = {
   slug: "meniscus-repair", title: "Meniscus repair", body: "Knee",
   alt: ["Arthroscopic meniscus repair", "Meniscal tear surgery"],
   metaTitle: "Meniscus Tear Treatment and Meniscus Repair in Gurugram | Dr. Sumit Anand",
-  metaDesc: "Meniscus tears explained: types of tear, rehab or surgery, repair or trim, keyhole operation, recovery and what the research shows. Dr. Sumit Anand, Apollo Spectra, Sector 82, Gurugram.",
+  metaDesc: "Meniscus tears explained: types of tear, rehab or surgery, repair or trim, keyhole operation, recovery and what the research shows. Dr. Sumit Anand, Miracle Apollo Spectra, Gurgaon.",
   parent: { href: "/sports-injuries/", t: "Sports injuries" }, reviewed: "2026-12-03",
   hero: {
     variant: "split", lines: ["Save the knee's", "*shock* absorber."], eyebrow: "Meniscus repair",

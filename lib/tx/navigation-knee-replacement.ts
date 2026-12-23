@@ -4,13 +4,13 @@ const d: Tx = {
   slug: "navigation-knee-replacement", title: "Robot/navigation knee replacement", body: "Knee",
   alt: ["Robot/navigation total knee replacement", "Computer-assisted knee arthroplasty"],
   metaTitle: "Robot/Navigation Knee Replacement in Gurugram | Dr. Sumit Anand",
-  metaDesc: "Robot/navigation in knee replacement explained: what it measures, who benefits, the operation, recovery and what the research shows. Dr. Sumit Anand, Apollo Spectra, Sector 82, Gurugram.",
+  metaDesc: "Robot/navigation in knee replacement explained: what it measures, who benefits, the operation, recovery and what the research shows. Dr. Sumit Anand, Miracle Apollo Spectra, Gurgaon.",
   parent: { href: "/knee/", t: "Knee care" }, reviewed: "2026-12-03",
   hero: {
     variant: "split", lines: ["Alignment, measured", "to the *degree*."], eyebrow: "Robot/navigation knee replacement",
     lede: "In a robot/navigation knee replacement, a robotic and computer-navigation system tracks your leg during surgery and shows its alignment live on a screen, to within about a degree. It helps the surgeon line up the new knee with the hip and ankle, and balance the ligaments, especially in knees that are badly bowed, knock-kneed or changed by an old injury.",
     pics: [
-      { src: "knee-replacement-surgery-team.webp", alt: "Dr. Sumit Anand and his team during a knee replacement", cap: "Theatre, Apollo Spectra" },
+      { src: "knee-replacement-surgery-team.webp", alt: "Dr. Sumit Anand and his team during a knee replacement", cap: "Theatre, Miracle Apollo Spectra, Gurgaon" },
       { ph: "Robot/navigation screen showing the leg's alignment in degrees" },
     ],
     kept: { t: "What robot/navigation adds", items: ["Live alignment of hip, knee and ankle", "Gap and ligament balance in numbers", "A record of every cut, saved", "Help with deformed or post-fracture knees"] },

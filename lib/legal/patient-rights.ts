@@ -63,7 +63,7 @@ const d: LegalPageData = {
       title: "Costs, hospital rules and complaints",
       paras: [
         "You have the right to know consultation fees, estimated procedure costs, deposit rules and major additional charges before planned care, as far as they can reasonably be predicted.",
-        "Apollo Spectra Hospital's admission, billing, visitor, infection-control and refund rules apply to hospital services. You may raise a concern with the clinic team or hospital administration and ask how it will be reviewed.",
+        "Miracle Apollo Spectra's admission, billing, visitor, infection-control and refund rules apply to hospital services. You may raise a concern with the clinic team or hospital administration and ask how it will be reviewed.",
       ],
     },
     {

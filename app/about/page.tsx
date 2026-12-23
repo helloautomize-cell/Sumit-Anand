@@ -14,9 +14,9 @@ import { askWa, bookWa, img, site } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "About Dr. Sumit Anand | Knee and Hip Replacement Surgeon, Gurugram",
-  description: "Dr. Sumit Anand, MS (Ortho), FACS: AIIMS-trained knee and hip replacement surgeon with fellowships in the USA, Germany and Switzerland. Apollo Spectra, Sector 82, Gurugram.",
+  description: "Dr. Sumit Anand, MS (Ortho), FACS: AIIMS-trained knee and hip replacement surgeon with fellowships in the USA, Germany and Switzerland. Miracle Apollo Spectra, Gurgaon.",
   alternates: { canonical: `https://${site.domain}/about/` },
-  ...socialMeta("About Dr. Sumit Anand | Knee and Hip Replacement Surgeon, Gurugram", "Dr. Sumit Anand, MS (Ortho), FACS: AIIMS-trained knee and hip replacement surgeon with fellowships in the USA, Germany and Switzerland. Apollo Spectra, Sector 82, Gurugram.", "/about/"),
+  ...socialMeta("About Dr. Sumit Anand | Knee and Hip Replacement Surgeon, Gurugram", "Dr. Sumit Anand, MS (Ortho), FACS: AIIMS-trained knee and hip replacement surgeon with fellowships in the USA, Germany and Switzerland. Miracle Apollo Spectra, Gurgaon.", "/about/"),
 };
 
 const photos: Slide[] = [
@@ -68,7 +68,7 @@ export default function About() {
                 <p className="label eyebrow"><span className="ey-dot" aria-hidden="true" />About your surgeon</p>
                 <h1 className="h1">The surgeon who <em>explains</em> first.</h1>
                 <p className="lede">
-                  Dr. Sumit Anand is an orthopaedic surgeon whose main work is knee and hip replacement, redo (revision) replacement and keyhole surgery for sports injuries. He trained at AIIMS, New Delhi, and in New Jersey, Dresden and Zurich, and today consults and operates at Apollo Spectra Hospital, Sector 82, Gurugram.
+                  Dr. Sumit Anand is an orthopaedic surgeon whose main work is knee and hip replacement, redo (revision) replacement and keyhole surgery for sports injuries. He trained at AIIMS, New Delhi, and in New Jersey, Dresden and Zurich, and today consults and operates at Miracle Apollo Spectra, Gurgaon.
                 </p>
                 <div className="cta-row">
                   <a className="btn btn-primary btn-split" href={bookWa} target="_blank" rel="noopener">Book on WhatsApp <span className="ico"><Arrow /></span></a>

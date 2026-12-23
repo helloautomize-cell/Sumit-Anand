@@ -4,7 +4,7 @@ const d: Cx = {
   slug: "painful-joint-replacement", title: "Painful joint replacement", joint: "knee", reviewed: "2026-12-03",
   alt: ["Pain after knee replacement", "Pain after hip replacement", "Failed joint replacement"],
   metaTitle: "Pain After Knee or Hip Replacement: Causes and Treatment in Gurugram | Dr. Sumit Anand",
-  metaDesc: "Still in pain after a knee or hip replacement? Common causes such as infection, loosening, instability and stiffness, how they are found, and when revision helps. Dr. Sumit Anand, Apollo Spectra, Gurugram.",
+  metaDesc: "Still in pain after a knee or hip replacement? Common causes such as infection, loosening, instability and stiffness, how they are found, and when revision helps. Dr. Sumit Anand, Miracle Apollo Spectra, Gurgaon.",
   parent: { href: "/treatments/", t: "Treatments" },
   hero: {
     lines: ["Still in pain after", "a *new* joint?"], eyebrow: "Painful joint replacement",

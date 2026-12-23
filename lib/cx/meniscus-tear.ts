@@ -4,7 +4,7 @@ const d: Cx = {
   slug: "meniscus-tear", title: "Meniscus tear", joint: "knee", reviewed: "2026-12-03",
   alt: ["Torn meniscus", "Cartilage tear in the knee", "Meniscal tear"],
   metaTitle: "Meniscus Tear: Symptoms, Types and Treatment in Gurugram | Dr. Sumit Anand",
-  metaDesc: "Meniscus tear explained: sports and age-related tears, locking and catching, MRI findings, when physio works, and when repair is needed. Dr. Sumit Anand, Apollo Spectra, Gurugram.",
+  metaDesc: "Meniscus tear explained: sports and age-related tears, locking and catching, MRI findings, when physio works, and when repair is needed. Dr. Sumit Anand, Miracle Apollo Spectra, Gurgaon.",
   parent: { href: "/sports-injuries/", t: "Sports injuries" },
   hero: {
     lines: ["A small tear,", "a knee that *catches*."], eyebrow: "Meniscus tear",
