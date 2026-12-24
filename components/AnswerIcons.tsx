@@ -72,6 +72,16 @@ const I: Record<string, ReactNode> = {
   arrow: <><path d="M8 32h46M40 18l14 14-14 14" className="a" /></>,
 
   /* ---------- blog topics ---------- */
+  graft: <><path d="M20 6c-3 10 0 18 0 26S16 48 18 58M32 6c-2 10 0 18 0 26s-3 16-1 26" className="a" /><path d="M20 14l12 6M20 24l12 6M20 36l11 6M19 46l12 6" /><path d="M46 12v24M42 18l4-6 4 6M40 46h14M47 40v14" /></>,
+  kneeAge: <><Knee x={-10} /><circle cx="48" cy="24" r="12" className="a" /><path d="M45 20l-5 7h7M45 20v9" className="a" strokeWidth="2" /><ellipse cx="53" cy="24.5" rx="3" ry="4.5" className="a" strokeWidth="2" /></>,
+  growth: <><path d="M20 4v18c0 4-6 5-6 11h28c0-6-6-7-6-11V4M14 43h28c0 6-6 7-6 11v6M14 43c0 6 6 7 6 11v6" /><path d="M14 38h4M22 38h4M30 38h4M38 38h4" className="a" strokeWidth="3" /><path d="M54 52V16M48 23l6-8 6 8" className="a" /></>,
+  retear: <><Knee x={-6} /><path d="M20 26l7 5M31 34l7 5" className="a" strokeWidth="4" /><path d="M58 30c0 9-5 16-12 18M46 41l-1 8 8 1" className="a" /></>,
+  meniscus: <><path d="M6 26c0-12 22-14 22 4S6 50 6 38c0-4 8-2 8-6s-8-2-8-6z" /><path d="M58 26c0-12-22-14-22 4s22 20 22 8c0-4-8-2-8-6s8-2 8-6z" /><path d="M40 22l7 6-5 3 7 7" className="a" /></>,
+  rootTear: <><path d="M46 12C30 2 8 12 8 30s22 28 38 18" /><path d="M44 20c-10-6-24 0-24 10s14 16 24 10" /><path d="M46 12l-2 8M46 48l-2-8" /><path d="M50 26l8-4M50 32h10M50 38l8 4" className="a" /></>,
+  crutches: <><path d="M12 8h14M19 8l2 26M15 8l4 30M17 36l2 22M13 58h12" /><path d="M38 8h14M45 8l-2 26M49 8l-4 30M47 36l-2 22M39 58h12" /><path d="M15 26h9M40 26h9" className="a" /></>,
+  cartilage: <><path d="M18 4c0 14-10 14-10 24 0 8 6 12 12 12s8-4 12-4 6 4 12 4 12-4 12-12c0-10-10-10-10-24" /><path d="M10 50c10-6 34-6 44 0M14 52l4 8M50 52l-4 8" /><circle cx="43" cy="33" r="5" className="a" strokeDasharray="3 2" /></>,
+  bakers: <><path d="M20 4c0 12 4 18 4 28s-6 18-4 28M38 4c0 10-2 16-2 22M36 46c0 6 0 8 2 14" /><ellipse cx="40" cy="36" rx="9" ry="11" className="a" /><path d="M54 30l6-3M55 37h7M54 44l6 3" className="a" /></>,
+  mriReport: <><rect x="10" y="6" width="34" height="48" rx="4" /><path d="M17 16h20M17 24h20M17 32h10" /><circle cx="42" cy="42" r="12" className="a" /><path d="M50 51l9 9M37 42h10M42 37v10" className="a" /></>,
   pinch: <><path d="M14 16c4-10 26-10 30 2" /><circle cx="29" cy="28" r="11" /><path d="M36 36l9 9c2 5 3 10 3 15M27 39c1 7 2 14 2 21" /><path d="M46 20l8-6M48 28h10M40 12l3-9" className="a" /></>,
   labrum: <><path d="M10 38c0-30 44-30 44 0" /><circle cx="32" cy="38" r="14" /><path d="M10 38c2 4 5 5 8 3M54 38c-2 4-5 5-8 3" className="a" strokeWidth="4" /><path d="M42 20l3 6-4 2 3 5" className="a" /></>,
   avnHip: <><path d="M14 24a17 17 0 1 1 30 11l6 8c2 6 2 11 2 17M18 36c6 6 14 5 16 8s3 9 3 16" /><path d="M19 15c6 7 14 7 22 1" className="a" /><path d="M24 12l1 3M31 10v4M37 12l-2 3" className="a" /></>,

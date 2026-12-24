@@ -36,6 +36,18 @@ import { post as looseningWear } from "./posts/implant-loosening-wear-xray-when-
 import { post as stiffKneeReplacement } from "./posts/painful-stiff-knee-replacement-after-a-year";
 import { post as groinAfterHip } from "./posts/groin-thigh-pain-after-hip-replacement";
 import { post as implantFracture } from "./posts/fracture-around-knee-or-hip-implant-after-fall";
+import { post as ligamentPillar } from "./posts/knee-ligament-injuries-acl-pcl-mcl-lcl-explained";
+import { post as aclGraft } from "./posts/acl-graft-choices-hamstring-patellar-quadriceps-donor";
+import { post as aclOver40 } from "./posts/acl-tear-after-40-is-reconstruction-worth-it";
+import { post as aclTeen } from "./posts/acl-injuries-teenagers-growth-plates-timing-surgery";
+import { post as aclRehab } from "./posts/acl-rehab-cricketers-footballers-nine-month-road-back";
+import { post as aclRevision } from "./posts/acl-re-tear-revision-acl-reconstruction";
+import { post as meniscusPillar } from "./posts/cartilage-meniscus-damage-knee-repair-vs-removal";
+import { post as meniscusRoot } from "./posts/meniscus-root-ramp-tears-repair-not-trimming";
+import { post as meniscusRepairRecovery } from "./posts/meniscus-repair-recovery-crutches-brace-timeline";
+import { post as cartilageDefect } from "./posts/cartilage-defects-young-knees-microfracture-transfer-cell-based";
+import { post as bakersCyst } from "./posts/bakers-cyst-behind-knee";
+import { post as mriReportGuide } from "./posts/how-to-read-knee-mri-report-bone-bruise-effusion";
 export type { Post, BBlock } from "./types";
 
 /** All posts, newest first. Add a new post file in lib/blog/posts/ and list it here. */
@@ -77,6 +89,18 @@ export const posts: Post[] = [
   fai,
   labralTear,
   avn,
+  ligamentPillar,
+  meniscusPillar,
+  meniscusRepairRecovery,
+  cartilageDefect,
+  bakersCyst,
+  mriReportGuide,
+  aclGraft,
+  aclOver40,
+  aclTeen,
+  aclRehab,
+  aclRevision,
+  meniscusRoot,
 ].sort((a, b) => b.date.localeCompare(a.date));
 export const postBySlug = (slug: string) => posts.find((p) => p.slug === slug);
 
@@ -106,6 +130,5 @@ export const postMins = (p: Post) => Math.max(4, Math.round(postWords(p) / 230))
 
 /** Planned topics shown as "coming soon" cards on the hub until the posts exist. Delete an entry once its post is live. */
 export const upcoming: { t: string; category: string; d: string }[] = [
-  { t: "ACL rehab for cricketers and footballers: the nine-month road back", category: "Sport", d: "What happens in each phase of rehab after ACL reconstruction, the tests used before a return to play, and how to lower the chance of a second tear." },
   { t: "Travelling, flying and airport scanners with a joint replacement", category: "Living well", d: "Long flights, clot prevention, metal detectors, travel insurance and what to carry in your hand luggage after a knee or hip replacement." },
 ];
