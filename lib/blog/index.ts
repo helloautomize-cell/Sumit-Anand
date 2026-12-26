@@ -48,6 +48,18 @@ import { post as meniscusRepairRecovery } from "./posts/meniscus-repair-recovery
 import { post as cartilageDefect } from "./posts/cartilage-defects-young-knees-microfracture-transfer-cell-based";
 import { post as bakersCyst } from "./posts/bakers-cyst-behind-knee";
 import { post as mriReportGuide } from "./posts/how-to-read-knee-mri-report-bone-bruise-effusion";
+import { post as kneePainActive } from "./posts/knee-pain-active-people-runners-jumpers-itb-kneecap-problems";
+import { post as kneecapDislocation } from "./posts/kneecap-dislocation-instability-mpfl-repair";
+import { post as jumpersKnee } from "./posts/jumpers-knee-patellar-tendinopathy";
+import { post as itbSyndrome } from "./posts/iliotibial-band-syndrome-outer-knee-pain-runners-cyclists";
+import { post as osgoodSchlatter } from "./posts/osgood-schlatter-disease-teen-athletes";
+import { post as racquetSports } from "./posts/padel-pickleball-badminton-knee-hip-injuries";
+import { post as planningPillar } from "./posts/joint-replacement-india-cashless-insurance-estimate-hospital-stay-medical-travel";
+import { post as claimTypes } from "./posts/cashless-vs-reimbursement-claims-knee-hip-replacement";
+import { post as insuranceCover } from "./posts/does-health-insurance-cover-joint-replacement";
+import { post as travelImplant } from "./posts/travelling-flying-airport-scanners-joint-replacement";
+import { post as travelGurugram } from "./posts/travelling-to-gurugram-for-joint-replacement-out-of-town-international";
+import { post as implantLife } from "./posts/life-with-an-implant-follow-up-xray-dental-antibiotics-when-to-call";
 export type { Post, BBlock } from "./types";
 
 /** All posts, newest first. Add a new post file in lib/blog/posts/ and list it here. */
@@ -101,6 +113,18 @@ export const posts: Post[] = [
   aclRehab,
   aclRevision,
   meniscusRoot,
+  kneePainActive,
+  planningPillar,
+  claimTypes,
+  insuranceCover,
+  travelImplant,
+  travelGurugram,
+  implantLife,
+  kneecapDislocation,
+  jumpersKnee,
+  itbSyndrome,
+  osgoodSchlatter,
+  racquetSports,
 ].sort((a, b) => b.date.localeCompare(a.date));
 export const postBySlug = (slug: string) => posts.find((p) => p.slug === slug);
 
@@ -130,5 +154,4 @@ export const postMins = (p: Post) => Math.max(4, Math.round(postWords(p) / 230))
 
 /** Planned topics shown as "coming soon" cards on the hub until the posts exist. Delete an entry once its post is live. */
 export const upcoming: { t: string; category: string; d: string }[] = [
-  { t: "Travelling, flying and airport scanners with a joint replacement", category: "Living well", d: "Long flights, clot prevention, metal detectors, travel insurance and what to carry in your hand luggage after a knee or hip replacement." },
 ];

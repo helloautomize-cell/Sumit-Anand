@@ -72,6 +72,18 @@ const I: Record<string, ReactNode> = {
   arrow: <><path d="M8 32h46M40 18l14 14-14 14" className="a" /></>,
 
   /* ---------- blog topics ---------- */
+  frontKnee: <><Knee /><circle cx="32" cy="28" r="7" className="a" /><path d="M50 18l6-4M51 28h8M50 38l6 4" className="a" /></>,
+  kneecapSlip: <><Knee x={-7} /><ellipse cx="40" cy="28" rx="7" ry="8" className="a" /><path d="M49 28h11M54 22l6 6-6 6" className="a" /></>,
+  jumper: <><circle cx="32" cy="9" r="5" /><path d="M32 16v16M32 20l-12-8M32 20l12-8M32 32l-10 8 4 10M32 32l10 8-4 10" /><circle cx="23" cy="40" r="3" className="a" /><path d="M14 58h36" className="a" strokeDasharray="4 4" /></>,
+  itb: <><path d="M20 4c0 12 4 16 4 24s-4 10-4 16 4 8 4 16M44 4c0 12-4 16-4 24s4 10 4 16-4 8-4 16" /><path d="M37 8c-2 14 1 24 4 34" className="a" strokeWidth="4" /><path d="M50 36l6-3M51 43h8M50 50l6 3" className="a" /></>,
+  osgood: <><path d="M20 4v14c0 5-6 6-6 12h30c0-6-6-7-6-12V4" /><path d="M16 36h28M22 36c3 6 3 10 2 24M40 36c-2 6-2 14-2 24" /><path d="M40 39c10 0 10 12-1 12" className="a" strokeWidth="3" /></>,
+  racquet: <><ellipse cx="26" cy="23" rx="15" ry="18" transform="rotate(-35 26 23)" /><path d="M35 38l15 19M20 14l18 14M15 22l17 13" /><circle cx="50" cy="16" r="6" className="a" /></>,
+  estimate: <><rect x="10" y="6" width="36" height="50" rx="4" /><path d="M17 17h22M17 26h22M17 35h12" /><circle cx="44" cy="44" r="13" className="a" /><path d="M39 38h10M39 43h10M39 38c8 0 8 10 0 10l8 8" className="a" strokeWidth="2" /></>,
+  claimSteps: <><path d="M6 58V44h16V32h16V20h18" /><circle cx="14" cy="34" r="5" /><circle cx="30" cy="22" r="5" /><path d="M42 10l5 5 10-11" className="a" /></>,
+  policy: <><path d="M12 6h26l10 10v16M12 6v52h18M38 6v10h10M19 22h18M19 31h14" /><path d="M46 36l12 5v8c0 6-5 10-12 12-7-2-12-6-12-12v-8z" className="a" /><path d="M41 49l4 4 7-8" className="a" /></>,
+  boarding: <><path d="M10 58V10h36v48M4 58h48" /><path d="M22 26c6-6 14 2 8 8l-4 16" /><circle cx="28" cy="20" r="3" /><path d="M50 18c6 4 6 14 0 18M55 12c10 8 10 22 0 30" className="a" /></>,
+  journey: <><path d="M14 8a9 9 0 0 1 9 9c0 7-9 15-9 15S5 24 5 17a9 9 0 0 1 9-9z" /><circle cx="14" cy="17" r="3" /><path d="M16 42c4 18 26 14 30-2" strokeDasharray="4 5" /><path d="M36 38V20h22v18zM47 24v10M42 29h10" className="a" /></>,
+  implantCare: <><Knee x={-9} /><rect x="36" y="32" width="24" height="24" rx="4" className="a" /><path d="M36 40h24M42 28v7M54 28v7M42 48l4 4 8-8" className="a" /></>,
   graft: <><path d="M20 6c-3 10 0 18 0 26S16 48 18 58M32 6c-2 10 0 18 0 26s-3 16-1 26" className="a" /><path d="M20 14l12 6M20 24l12 6M20 36l11 6M19 46l12 6" /><path d="M46 12v24M42 18l4-6 4 6M40 46h14M47 40v14" /></>,
   kneeAge: <><Knee x={-10} /><circle cx="48" cy="24" r="12" className="a" /><path d="M45 20l-5 7h7M45 20v9" className="a" strokeWidth="2" /><ellipse cx="53" cy="24.5" rx="3" ry="4.5" className="a" strokeWidth="2" /></>,
   growth: <><path d="M20 4v18c0 4-6 5-6 11h28c0-6-6-7-6-11V4M14 43h28c0 6-6 7-6 11v6M14 43c0 6 6 7 6 11v6" /><path d="M14 38h4M22 38h4M30 38h4M38 38h4" className="a" strokeWidth="3" /><path d="M54 52V16M48 23l6-8 6 8" className="a" /></>,
