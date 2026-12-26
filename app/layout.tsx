@@ -7,6 +7,7 @@ import { DesktopQuickActions } from "@/components/DesktopQuickActions";
 import { jsonLd, sitewideGraph } from "@/lib/schema";
 import { IS_INDEXABLE, SITE_URL } from "@/lib/seo";
 import { site } from "@/lib/site";
+import { LeadClicks } from "@/components/LeadClicks";
 
 const display = localFont({
   src: [
@@ -72,6 +73,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <DesktopQuickActions />
         <Consent />
         <GaLoader />
+        <LeadClicks />
       </body>
     </html>
   );
