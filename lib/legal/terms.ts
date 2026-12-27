@@ -8,7 +8,7 @@ const d: LegalPageData = {
   metaTitle: "Terms of Use | Dr. Sumit Anand, Gurugram",
   metaDesc: "Terms for using Dr. Sumit Anand's website, including educational content, appointment requests, external services, intellectual property and liability.",
   intro: "These terms explain how you may use this website, what its content means, and the limits of what a website can do for medical care.",
-  lastUpdated: "2026-12-03",
+  lastUpdated: "2026-12-27",
   sections: [
     {
       id: "about-site",
@@ -68,6 +68,7 @@ const d: LegalPageData = {
       paras: [
         "Unless credited otherwise, the text, design, illustrations and photographs on this website belong to the practice, the hospital, the photographer or Automize Media Labs. You may read, print or share a page link for personal, non-commercial use.",
         "Clinical images, AI-assisted illustrations and hospital photographs must not be copied or reused without permission. The Dr. Sumit Anand logo must not be redrawn, recoloured or used in a way that suggests endorsement.",
+        "Map credit: the outline of India on the international patients page is adapted (simplified) from the India boundaries file by the DataMeet India community (github.com/datameet/maps), used under the CC BY 4.0 licence.",
       ],
     },
     {
