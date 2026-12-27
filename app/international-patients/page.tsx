@@ -101,7 +101,7 @@ export default function Page() {
                   <span className="ix-line"><span>in India for <em>international</em></span></span>{" "}
                   <span className="ix-line"><span>patients</span></span>
                 </h1>
-                <p className="lede">Package prices in US dollars, a video consultation with Dr. Sumit Anand before you travel, and the same surgeon from your first message to your last follow-up. Surgery is at {site.hospital}, Gurugram, about an hour by road from Delhi airport.</p>
+                <p className="lede">Package prices in US dollars, a video consultation with Dr. Sumit Anand before you travel, and the same surgeon from your first message to your last follow-up. Surgery is at {site.hospital}, about an hour by road from Delhi airport.</p>
                 <div className="cta-row">
                   <a className="btn btn-primary btn-split" href="#contact">Send your reports <span className="ico"><Arrow /></span></a>
                   <a className="btn btn-ghost" href="#prices">See package prices</a>
