@@ -16,6 +16,7 @@ export const post: Post = {
     "persistent pain after knee replacement"
   ],
   "date": "2026-12-21",
+  "updated": "2026-12-27",
   "author": "Dr. Sumit Anand",
   "reviewed": "2026-12-21",
   "art": "knee",
@@ -141,7 +142,7 @@ export const post: Post = {
     },
     {
       "t": "p",
-      "x": "If a clear mechanical problem is found, results can be good. If the cause is unknown or lies outside the knee, results are less predictable. Dr. Anand's practice states that assessment looks for the cause before deciding on treatment."
+      "x": "If a clear mechanical problem is found, results can be good. If the cause is unknown or lies outside the knee, results are less predictable. Assessment looks for the cause before deciding on treatment."
     },
     {
       "t": "h2",
@@ -190,7 +191,11 @@ export const post: Post = {
       "a": "Yes. Pain from the hip, lower back or circulation can be felt in the knee, and a knee replacement will not help it. A good assessment examines the back and hip along with the knee before any decision about further surgery."
     }
   ],
-  "refs": [],
+  "refs": [
+    "American Academy of Orthopaedic Surgeons, OrthoInfo. [Total Knee Replacement](https://orthoinfo.aaos.org/en/treatment/total-knee-replacement)",
+    "American Academy of Orthopaedic Surgeons, OrthoInfo. [Infection After Joint Replacement](https://orthoinfo.aaos.org/en/diseases--conditions/joint-replacement-infection/)",
+    "American Academy of Orthopaedic Surgeons, OrthoInfo. [Fracture After Total Knee Replacement](https://orthoinfo.aaos.org/en/diseases--conditions/fracture-after-total-knee-replacement/)"
+  ],
   "related": [
     {
       "t": "Revision Joint Replacement: Why Implants Fail and How Redo Surgery Works",

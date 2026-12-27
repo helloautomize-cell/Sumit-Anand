@@ -15,6 +15,7 @@ export const post: Post = {
     "Knee replacement implants"
   ],
   "date": "2026-12-07",
+  "updated": "2026-12-27",
   "author": "Dr. Sumit Anand",
   "reviewed": "2026-12-07",
   "art": "knee",
@@ -141,7 +142,7 @@ export const post: Post = {
     },
     {
       "t": "p",
-      "x": "In Dr. Anand's usual plan, patients stand and walk a few steps with a walker on the first day, with a physiotherapist and nurse beside them. Most people go home on about day three or four, once they can walk safely with the walker, manage a few stairs and use the toilet. The same surgeon sees you on the ward, and a review follows at about day 15, when stitches are removed and exercises are progressed. These are typical patterns and vary from person to person. Our Answers page on [knee replacement recovery time](/answers/knee-replacement-recovery-time/) covers the weeks and months after discharge."
+      "x": "In Dr. Anand's usual plan, patients walk a few steps with a walker within a few hours to a day, with a physiotherapist and nurse beside them, and practise stairs from about day two. Most people go home on about day three or four, once they can walk safely with the walker, manage a few stairs and use the toilet. The same surgeon sees you on the ward, and a review follows at about day 15, when stitches are removed and exercises are progressed. These are typical patterns and vary from person to person. Our Answers page on [knee replacement recovery time](/answers/knee-replacement-recovery-time/) covers the weeks and months after discharge."
     },
     {
       "t": "h2",
@@ -150,11 +151,11 @@ export const post: Post = {
     },
     {
       "t": "p",
-      "x": "In Dr. Anand's usual plan, the pattern after a knee replacement runs roughly like this: standing and walking a few steps on day one; going home at about days three to four; a review, stitch removal and progression of exercises at about day 15; walking without support at around six weeks; and getting back to usual daily life and light work at around three months. Driving an automatic car and desk work are often possible from about four to six weeks, after advice from the team, while physical work usually takes longer. Swelling and warmth can take three to six months to settle, and the knee can keep improving for up to a year."
+      "x": "In Dr. Anand's usual plan, the pattern after a knee replacement runs roughly like this: walking within a few hours to a day; stairs from about day two; going home at about days three to four; a review, stitch removal and progression of exercises at about day 15; walking without support at around six weeks; and getting back to usual daily life and light work at around three months. Driving an automatic car and desk work are often possible from about four to six weeks, after advice from the team, while physical work usually takes longer. Swelling and warmth can take three to six months to settle, and the knee can keep improving for up to a year."
     },
     {
       "t": "p",
-      "x": "These are typical timelines, not promises. Some people move faster and some more slowly, and the plan is adjusted to you. Physiotherapy is the engine of recovery, and exercises are given by your treating team, so this article does not set out a programme."
+      "x": "These are typical timelines, not promises. Some people move faster and some more slowly, and the plan is adjusted to you. Physiotherapy is the engine of recovery, and exercises are given by your treating team."
     },
     {
       "t": "h2",
@@ -317,7 +318,7 @@ export const post: Post = {
     },
     {
       "q": "How long will I stay in hospital after knee replacement?",
-      "a": "In Dr. Anand's usual plan, most people stay about three to four days. You usually stand and walk a few steps with a walker on the first day, and go home once you can walk safely, manage a few stairs and use the toilet. Stay varies from person to person."
+      "a": "In Dr. Anand's usual plan, most people stay about three to four days. You usually walk a few steps with a walker within a few hours to a day, try stairs from about day two, and go home once you can walk safely, manage a few stairs and use the toilet. Stay varies from person to person."
     },
     {
       "q": "What are the risks of total knee replacement?",

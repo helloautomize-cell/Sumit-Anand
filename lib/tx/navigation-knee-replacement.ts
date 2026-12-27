@@ -16,7 +16,7 @@ const d: Tx = {
     kept: { t: "What robot/navigation adds", items: ["Live alignment of hip, knee and ankle", "Gap and ligament balance in numbers", "A record of every cut, saved", "Help with deformed or post-fracture knees"] },
     stat: { n: 3, suffix: "°", t: "or less: the alignment window most surgeons aim for" },
   },
-  ribbon: ["Infrared camera tracks the leg", "Readings to about 1 degree", "Same implant as a standard total knee", "Adds roughly 15 to 20 minutes", "Usually no CT scan needed", "Walking the next day"],
+  ribbon: ["Infrared camera tracks the leg", "Readings to about 1 degree", "Same implant as a standard total knee", "Adds roughly 15 to 20 minutes", "Usually no CT scan needed", "Walking within a day"],
   order: ["what", "vs", "case", "explore", "fit", "op", "evidence", "recovery", "risks", "doctor"],
   what: {
     head: "The same new knee, placed with a *second check*.",
@@ -112,7 +112,7 @@ const d: Tx = {
     ph: "Dr. Anand explaining the plan on a knee model",
     items: [
       { t: "Infection", how: "About 1 in 100", d: "Antibiotics at surgery and strict theatre routines keep this low. A deep infection usually needs further surgery." },
-      { t: "Blood clots", how: "Uncommon", d: "Early walking, ankle exercises, stockings and blood-thinning medicine for a few weeks reduce the risk." },
+      { t: "Blood clots", how: "Uncommon", d: "Walking early, mechanical calf pumps and aspirin for a few weeks reduce the risk. If your own risk is higher, a different blood thinner may be chosen." },
       { t: "Stiffness or ongoing pain", how: "Occasional", d: "Some knees stay stiff or ache. Physiotherapy helps most, and a few need a further procedure." },
       { t: "Pin site problems", how: "Rare", d: "The small pins that hold the markers can rarely cause a pin-site infection or, very rarely, a fracture through the pin hole." },
       { t: "Loosening over time", how: "Uncommon in the first 10 years", d: "Implants can loosen or wear over many years. Good alignment is one of the things that helps them last." },
@@ -130,7 +130,7 @@ const d: Tx = {
     { q: "Do I need a CT scan before surgery?", a: "Usually not. Many systems build the model during surgery from points the surgeon touches on the bone, and some use a scan beforehand. He tells you if your plan needs one. You need standing X-rays, often including a long-leg X-ray. A CT scan is only needed for some systems or unusual deformities." },
     { q: "Does robot/navigation make the operation longer?", a: "Yes, usually by about 15 to 20 minutes for setting up the markers and building the model. The anaesthesia and the cut on the skin are otherwise the same as a standard total knee replacement." },
     { q: "Will I have extra scars from the pins?", a: "Sometimes. The pins can often go in through the main cut. If not, there are one or two tiny cuts on the thigh or shin, each a few millimetres long, which usually heal to small marks." },
-    { q: "Is recovery faster with robot/navigation?", a: "Not noticeably. Recovery depends on the operation, your health and physiotherapy, all of which are the same as a standard total knee. Most people walk the next day, go home in three to four days and walk without support by about six weeks." },
+    { q: "Is recovery faster with robot/navigation?", a: "Not noticeably. Recovery depends on the operation, your health and physiotherapy, all of which are the same as a standard total knee. Most people walk within a few hours to a day, manage stairs from about day two, go home in three to four days and walk without support by about six weeks." },
     { q: "Can both knees be done with robot/navigation?", a: "Yes. Both knees can be replaced on the same day or a few weeks apart, with or without robot/navigation. The choice depends on your heart and lung health, your blood count and how much help you have at home." },
     { q: "Does robot/navigation cost more?", a: "There is usually an extra charge for the robot/navigation equipment and markers. The hospital gives a written estimate after your consultation, and most insurance policies cover medically needed knee replacement." },
   ],

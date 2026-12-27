@@ -15,13 +15,14 @@ export const post: Post = {
     "Blood thinners after knee replacement"
   ],
   "date": "2026-12-10",
+  "updated": "2026-12-27",
   "author": "Dr. Sumit Anand",
   "reviewed": "2026-12-10",
   "art": "knee",
   "icon": "circulation",
   "summary": [
     "Clots in the leg veins can follow knee or hip replacement, and teams plan prevention for each person.",
-    "Early walking, ankle exercises and, for many people, blood-thinning medicine lower the risk.",
+    "Early walking, mechanical calf pumps and aspirin, or another blood thinner for some people, lower the risk.",
     "Calf pain or swelling in one leg needs same-day assessment.",
     "Sudden breathlessness or chest pain is an emergency."
   ],
@@ -38,7 +39,7 @@ export const post: Post = {
     },
     {
       "t": "p",
-      "x": "A blood clot in a deep leg vein, called deep vein thrombosis (DVT), can follow joint replacement because the body clots more readily after surgery and the legs move less. A clot can break off and travel to the lungs (pulmonary embolism), which is an emergency. Early walking, ankle exercises, sometimes stockings, and in many cases a period of blood-thinning medicine chosen by your team reduce the risk."
+      "x": "A blood clot in a deep leg vein, called deep vein thrombosis (DVT), can follow joint replacement because the body clots more readily after surgery and the legs move less. A clot can break off and travel to the lungs (pulmonary embolism), which is an emergency. Early walking, ankle exercises, mechanical calf pumps and a few weeks of aspirin, or another medicine chosen for your own risk, reduce the risk."
     },
     {
       "t": "h2",
@@ -65,7 +66,7 @@ export const post: Post = {
     },
     {
       "t": "p",
-      "x": "Prevention usually combines several steps. In Dr. Anand's usual plan, patients stand and walk with a walker from the first day after knee replacement, do regular ankle and foot exercises, and may use compression stockings. Many people are also given blood-thinning medicine for a limited period after surgery, chosen by the team and adjusted to the person's other medicines and conditions. Staying hydrated and moving as advised helps too. Please do not start, stop or change any blood thinner on your own, and bring the full list of your medicines to every review."
+      "x": "Prevention usually combines several steps. In Dr. Anand's usual plan, patients walk with a walker within a few hours to a day after knee replacement and do regular ankle and foot exercises. That early movement is combined with mechanical prophylaxis (pumps that squeeze the calves or feet) and aspirin for a limited period. Stockings are not part of his routine. People at higher risk, those already on a blood thinner and those who cannot safely take aspirin are given a different plan. Staying hydrated and moving as advised helps too. Please do not start, stop or change any blood thinner on your own, and bring the full list of your medicines to every review."
     },
     {
       "t": "h2",
@@ -147,10 +148,15 @@ export const post: Post = {
     },
     {
       "q": "Can walking prevent blood clots after surgery?",
-      "a": "Early walking and ankle exercises help keep blood moving and are a key part of prevention, alongside other measures such as stockings or medicine where advised. Walk as your physiotherapist guides you, and ask before long trips. Ask your surgeon or physiotherapist how much walking suits you in the first weeks."
+      "a": "Early walking and ankle exercises help keep blood moving and are a key part of prevention, alongside mechanical calf pumps and aspirin or another medicine chosen for you. Walk as your physiotherapist guides you, and ask before long trips. Ask your surgeon or physiotherapist how much walking suits you in the first weeks."
     }
   ],
-  "refs": [],
+  "refs": [
+    "American Academy of Orthopaedic Surgeons, OrthoInfo. [Deep Vein Thrombosis](https://orthoinfo.aaos.org/en/diseases--conditions/deep-vein-thrombosis/)",
+    "National Institute for Health and Care Excellence. [Venous thromboembolism in over 16s (NG89)](https://www.nice.org.uk/guidance/NG89). 2018, updated 2019.",
+    "American Academy of Orthopaedic Surgeons. [Guideline on preventing venous thromboembolic disease after elective hip and knee arthroplasty, summary](https://pmc.ncbi.nlm.nih.gov/articles/PMC3326685).",
+    "Gainer J, Baker JF. [Aspirin for venous thromboembolism prophylaxis after hip and knee arthroplasty is not one-size-fits-all](https://www.aaos.org/aaosnow/2026/apr/clinical/clinical02/). AAOS Now, April 2026."
+  ],
   "related": [
     {
       "t": "Total Knee Replacement: Operation, Implants, Hospital Stay and Results",

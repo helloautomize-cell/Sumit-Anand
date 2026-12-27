@@ -16,6 +16,7 @@ export const post: Post = {
     "loose hip replacement pain"
   ],
   "date": "2026-12-21",
+  "updated": "2026-12-27",
   "author": "Dr. Sumit Anand",
   "reviewed": "2026-12-21",
   "art": "hip",
@@ -183,7 +184,11 @@ export const post: Post = {
       "a": "Groin or thigh pain with fever and a hot, red hip, with sudden severe pain after a fall, or with inability to bear weight needs urgent assessment. In India, call 108 or 112 or go to the nearest hospital emergency department."
     }
   ],
-  "refs": [],
+  "refs": [
+    "American Academy of Orthopaedic Surgeons, OrthoInfo. [Total Hip Replacement](https://orthoinfo.aaos.org/en/treatment/total-hip-replacement/)",
+    "American Academy of Orthopaedic Surgeons, OrthoInfo. [Infection After Joint Replacement](https://orthoinfo.aaos.org/en/diseases--conditions/joint-replacement-infection/)",
+    "American Academy of Orthopaedic Surgeons, OrthoInfo. [Revision Total Hip Replacement](https://orthoinfo.aaos.org/en/treatment/revision-total-hip-replacement/)"
+  ],
   "related": [
     {
       "t": "Revision Joint Replacement: Why Implants Fail and How Redo Surgery Works",

@@ -16,6 +16,7 @@ export const post: Post = {
     "fracture fixation or revision"
   ],
   "date": "2026-12-22",
+  "updated": "2026-12-27",
   "author": "Dr. Sumit Anand",
   "reviewed": "2026-12-22",
   "art": "hip",
@@ -177,7 +178,10 @@ export const post: Post = {
       "a": "Do not try to walk if you have severe pain or cannot bear weight. Keep the leg still, call 108 or 112 and go to the nearest hospital emergency department. Do not wait for an appointment or use WhatsApp for an emergency."
     }
   ],
-  "refs": [],
+  "refs": [
+    "American Academy of Orthopaedic Surgeons, OrthoInfo. [Fracture After Total Knee Replacement](https://orthoinfo.aaos.org/en/diseases--conditions/fracture-after-total-knee-replacement/)",
+    "American Academy of Orthopaedic Surgeons, OrthoInfo. [Fracture After Total Hip Replacement](https://orthoinfo.aaos.org/en/diseases--conditions/fracture-after-total-hip-replacement)"
+  ],
   "related": [
     {
       "t": "Revision Joint Replacement: Why Implants Fail and How Redo Surgery Works",

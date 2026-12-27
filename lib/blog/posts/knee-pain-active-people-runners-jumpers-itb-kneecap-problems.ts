@@ -18,6 +18,7 @@ export const post: Post = {
     "knee pain after gym"
   ],
   "date": "2026-12-26",
+  "updated": "2026-12-27",
   "author": "Dr. Sumit Anand",
   "reviewed": "2026-12-26",
   "art": "knee",
@@ -287,7 +288,7 @@ export const post: Post = {
       "items": [
         "**Calm the irritation.** Reduce, but do not necessarily stop, the activity that provokes the pain. Short-term pain relief and ice may help comfort. Your doctor advises on any medicine.",
         "**Find the load that suits you now.** The aim is a level of activity that does not leave the knee worse the next day. This is called load management.",
-        "**Rebuild strength and control.** The purpose of rehabilitation is to make the thigh, hip, buttock and calf muscles able to share the load, and to teach the knee to track well when landing, squatting and climbing. A physiotherapist designs and supervises it. This article does not give exercise sets or repetitions, because the right programme depends on the diagnosis and on you.",
+        "**Rebuild strength and control.** The purpose of rehabilitation is to make the thigh, hip, buttock and calf muscles able to share the load, and to teach the knee to track well when landing, squatting and climbing. A physiotherapist designs and supervises it. The right programme depends on the diagnosis and on you.",
         "**Fix the trigger.** Review shoes, surfaces, technique, bike set-up, training plan and recovery days.",
         "**Return in stages.** Increase running, jumping or sport step by step, with a plan for what to do if pain returns.",
         "**Look again if it is not working.** If pain does not improve after a well-delivered plan of a few months, the diagnosis should be reviewed, and a scan or other tests considered."
@@ -327,7 +328,7 @@ export const post: Post = {
     },
     {
       "t": "p",
-      "x": "Keyhole surgery (arthroscopy) uses small cuts and a camera and can address some of these. It does not help every painful knee, and small cuts do not mean no risk. Risks include infection, blood clots, bleeding, stiffness, persistent pain, swelling, numbness around the cuts, nerve or blood-vessel injury and anaesthesia risks. Our overview of [sports medicine](/treatments/sports-medicine/) and [arthroscopy](/treatments/arthroscopy/) describes what the practice offers. Where an operation is not on the practice's list, such as some kneecap realignment procedures, ask whether it is offered or whether referral would suit you."
+      "x": "Keyhole surgery (arthroscopy) uses small cuts and a camera and can address some of these. It does not help every painful knee, and small cuts do not mean no risk. Risks include infection, blood clots, bleeding, stiffness, persistent pain, swelling, numbness around the cuts, nerve or blood-vessel injury and anaesthesia risks. Our overview of [sports medicine](/treatments/sports-medicine/) and [arthroscopy](/treatments/arthroscopy/) describes what the practice offers. For operations such as some kneecap realignment procedures, ask whether it is offered or whether referral would suit you."
     },
     {
       "t": "h2",
@@ -425,7 +426,11 @@ export const post: Post = {
       "a": "Surgery is considered for repeated kneecap dislocation, a loose fragment of cartilage or bone, a locking meniscus tear, or persistent pain with a clear structural cause that has not improved after thorough rehabilitation. Most kneecap pain does not need surgery, and your surgeon will explain the options."
     }
   ],
-  "refs": [],
+  "refs": [
+    "American Academy of Orthopaedic Surgeons, OrthoInfo. [Patellofemoral Pain Syndrome](https://orthoinfo.aaos.org/en/diseases--conditions/patellofemoral-pain-syndrome/)",
+    "American Academy of Orthopaedic Surgeons, OrthoInfo. [Iliotibial Band Syndrome](https://orthoinfo.aaos.org/en/diseases--conditions/iliotibial-band-it-band-syndrome)",
+    "American Academy of Orthopaedic Surgeons, OrthoInfo. [Patellar Tendon Tear](https://orthoinfo.aaos.org/en/diseases--conditions/patellar-tendon-tear)"
+  ],
   "related": [
     {
       "t": "Kneecap Dislocation and Instability: Why It Slips and When the MPFL Needs Repair",

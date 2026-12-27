@@ -16,6 +16,7 @@ export const post: Post = {
     "bed height after knee replacement"
   ],
   "date": "2026-12-12",
+  "updated": "2026-12-27",
   "author": "Dr. Sumit Anand",
   "reviewed": "2026-12-12",
   "art": "knee",
@@ -153,7 +154,10 @@ export const post: Post = {
       "a": "For most people sleep improves over several weeks as pain and swelling settle. If sleep stays poor for months, if night pain is worsening or if mood is low, speak to your team so the cause can be found. Ask for help sooner if tiredness affects daily life."
     }
   ],
-  "refs": [],
+  "refs": [
+    "American Academy of Orthopaedic Surgeons, OrthoInfo. [Activities After Total Knee Replacement](https://orthoinfo.aaos.org/en/recovery/activities-after-knee-replacement/)",
+    "American Academy of Orthopaedic Surgeons, OrthoInfo. [Activities After Total Hip Replacement](https://orthoinfo.aaos.org/en/recovery/activities-after-hip-replacement/)"
+  ],
   "related": [
     {
       "t": "Physiotherapy After Knee and Hip Replacement: Milestones and Daily Life",

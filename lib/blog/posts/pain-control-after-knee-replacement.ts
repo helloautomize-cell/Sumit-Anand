@@ -15,6 +15,7 @@ export const post: Post = {
     "Ice and elevation after knee replacement"
   ],
   "date": "2026-12-11",
+  "updated": "2026-12-27",
   "author": "Dr. Sumit Anand",
   "reviewed": "2026-12-11",
   "art": "knee",
@@ -47,7 +48,7 @@ export const post: Post = {
     },
     {
       "t": "p",
-      "x": "Most people feel soreness, tightness and swelling in the knee for the first weeks, with pain that is worse after exercise and at night. Bruising can spread down the leg, and the knee may feel warm. Dr. Anand's practice notes that swelling and warmth can take three to six months to settle. A gradual improvement from week to week is the pattern to look for. Pain after knee replacement varies from person to person."
+      "x": "Most people feel soreness, tightness and swelling in the knee for the first weeks, with pain that is worse after exercise and at night. Bruising can spread down the leg, and the knee may feel warm. Dr. Anand notes that swelling and warmth can take three to six months to settle. A gradual improvement from week to week is the pattern to look for. Pain after knee replacement varies from person to person."
     },
     {
       "t": "h2",
@@ -122,7 +123,7 @@ export const post: Post = {
   "faqs": [
     {
       "q": "How long does pain last after knee replacement?",
-      "a": "Soreness usually improves week by week, but some pain, swelling and warmth can persist for months, and the knee can keep improving for up to a year. Dr. Anand's practice notes that swelling can take three to six months to settle. Recovery varies from person to person."
+      "a": "Soreness usually improves week by week, but some pain, swelling and warmth can persist for months, and the knee can keep improving for up to a year. Dr. Anand notes that swelling can take three to six months to settle. Recovery varies from person to person."
     },
     {
       "q": "Is knee replacement very painful?",
@@ -141,7 +142,11 @@ export const post: Post = {
       "a": "Worry if pain is getting worse, suddenly severe, or comes with fever, a leaking wound, spreading redness or heat, a hot swollen knee or a swollen painful calf. These need urgent assessment, and in India you can call 108 or 112 or go to the nearest emergency department."
     }
   ],
-  "refs": [],
+  "refs": [
+    "American Academy of Orthopaedic Surgeons, OrthoInfo. [Total Knee Replacement](https://orthoinfo.aaos.org/en/treatment/total-knee-replacement)",
+    "American Academy of Orthopaedic Surgeons, OrthoInfo. [Anesthesia for Hip and Knee Surgery](https://orthoinfo.aaos.org/en/treatment/anesthesia-for-hip-and-knee-surgery/)",
+    "National Institute for Health and Care Excellence. [Joint replacement (primary): hip, knee and shoulder (NG157)](https://www.nice.org.uk/guidance/ng157). 2020."
+  ],
   "related": [
     {
       "t": "Total Knee Replacement: Operation, Implants, Hospital Stay and Results",

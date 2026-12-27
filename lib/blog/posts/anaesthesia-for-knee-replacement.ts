@@ -15,6 +15,7 @@ export const post: Post = {
     "Anaesthesia risks older adults"
   ],
   "date": "2026-12-08",
+  "updated": "2026-12-27",
   "author": "Dr. Sumit Anand",
   "reviewed": "2026-12-08",
   "art": "knee",
@@ -47,7 +48,7 @@ export const post: Post = {
     },
     {
       "t": "p",
-      "x": "In spinal anaesthesia, local anaesthetic is injected into the fluid around the nerves in the lower back. Within minutes the legs become warm, heavy and numb, and you cannot feel the operation. Many people have light sedation as well, so they feel drowsy or sleep through most of it. Dr. Anand's practice describes spinal anaesthesia with sedation as the usual suggestion for knee and hip replacement."
+      "x": "In spinal anaesthesia, local anaesthetic is injected into the fluid around the nerves in the lower back. Within minutes the legs become warm, heavy and numb, and you cannot feel the operation. Many people have light sedation as well, so they feel drowsy or sleep through most of it. Dr. Anand describes spinal anaesthesia with sedation as the usual suggestion for knee and hip replacement."
     },
     {
       "t": "h2",
@@ -65,7 +66,7 @@ export const post: Post = {
     },
     {
       "t": "p",
-      "x": "A nerve block is an injection of local anaesthetic near the nerves that supply the knee, often guided by ultrasound. It numbs the area for several hours, and sometimes longer, which can reduce the amount of other pain medicine needed in the first day. Dr. Anand's practice lists a nerve block as part of pain control for knee replacement. A block may leave the leg weak or numb for a while, so you should not try to stand without help until the team says it is safe. See also [pain control after knee replacement](/blog/pain-control-after-knee-replacement/)."
+      "x": "A nerve block is an injection of local anaesthetic near the nerves that supply the knee, often guided by ultrasound. It numbs the area for several hours, and sometimes longer, which can reduce the amount of other pain medicine needed in the first day. Dr. Anand lists a nerve block as part of pain control for knee replacement. A block may leave the leg weak or numb for a while, so you should not try to stand without help until the team says it is safe. See also [pain control after knee replacement](/blog/pain-control-after-knee-replacement/)."
     },
     {
       "t": "h2",
@@ -149,7 +150,10 @@ export const post: Post = {
       "a": "Blood thinners affect when and how a spinal or block can be done safely. Do not stop or continue them on your own. Tell the surgical and anaesthesia team about every medicine, and follow the instructions they give you for your own case."
     }
   ],
-  "refs": [],
+  "refs": [
+    "American Academy of Orthopaedic Surgeons, OrthoInfo. [Anesthesia for Hip and Knee Surgery](https://orthoinfo.aaos.org/en/treatment/anesthesia-for-hip-and-knee-surgery/)",
+    "National Institute for Health and Care Excellence. [Joint replacement (primary): hip, knee and shoulder (NG157)](https://www.nice.org.uk/guidance/ng157). 2020."
+  ],
   "related": [
     {
       "t": "Total Knee Replacement: Operation, Implants, Hospital Stay and Results",

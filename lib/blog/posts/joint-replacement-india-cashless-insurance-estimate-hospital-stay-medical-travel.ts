@@ -17,6 +17,7 @@ export const post: Post = {
     "hip replacement planning"
   ],
   "date": "2026-12-26",
+  "updated": "2026-12-27",
   "author": "Dr. Sumit Anand",
   "reviewed": "2026-12-26",
   "art": "prep",
@@ -188,7 +189,7 @@ export const post: Post = {
       "items": [
         "**Admission** happens on the day before or the morning of surgery, after documents and pre-authorisation are in place.",
         "**Surgery** takes place under spinal or general anaesthesia, with nerve blocks for pain. See our guides to [total knee replacement](/blog/total-knee-replacement-operation-hospital-stay-risks/) and [total hip replacement](/blog/total-hip-replacement-approaches-implants-recovery/).",
-        "**The first day** usually involves sitting up and standing with a physiotherapist, pain relief, medicines to lower the chance of blood clots and checks of the wound and of your general condition. See [blood clots after joint replacement](/blog/blood-clots-after-joint-replacement/).",
+        "**The first day** usually involves walking with a physiotherapist within a few hours to a day, pain relief, mechanical calf pumps and aspirin (or another medicine chosen for you) to lower the chance of blood clots, and checks of the wound and of your general condition. See [blood clots after joint replacement](/blog/blood-clots-after-joint-replacement/).",
         "**The following days** build up walking, stairs and bending, with exercises and guidance for home. See [physiotherapy after knee and hip replacement](/blog/physiotherapy-after-knee-hip-replacement/).",
         "**Discharge** follows when you are medically stable, walking safely, with pain controlled and the wound in good condition, and you have the discharge summary, instructions, medicines and follow-up plan."
       ]

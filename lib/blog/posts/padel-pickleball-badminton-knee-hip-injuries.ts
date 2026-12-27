@@ -16,6 +16,7 @@ export const post: Post = {
     "racquet sport injuries"
   ],
   "date": "2026-12-25",
+  "updated": "2026-12-27",
   "author": "Dr. Sumit Anand",
   "reviewed": "2026-12-25",
   "art": "sport",
@@ -176,7 +177,11 @@ export const post: Post = {
       "a": "Court shoes designed for sideways movement and grip are better than running shoes for racquet sports. They support quick stops and turns, and they reduce the chance of a rolled ankle or twisted knee. Replace them when the sole or cushioning is worn."
     }
   ],
-  "refs": [],
+  "refs": [
+    "American Academy of Orthopaedic Surgeons, OrthoInfo. [ACL Injury: Does It Require Surgery?](https://orthoinfo.aaos.org/en/treatment/acl-injury-does-it-require-surgery/)",
+    "American Academy of Orthopaedic Surgeons, OrthoInfo. [Meniscus Repair](https://orthoinfo.aaos.org/en/treatment/meniscus-repair/)",
+    "American Academy of Orthopaedic Surgeons, OrthoInfo. [Collateral Ligament Injuries](https://orthoinfo.aaos.org/en/diseases--conditions/collateral-ligament-injuries/)"
+  ],
   "related": [
     {
       "t": "Knee Pain in Active People: Runner's Knee, Jumper's Knee, ITB Syndrome and Kneecap Problems",

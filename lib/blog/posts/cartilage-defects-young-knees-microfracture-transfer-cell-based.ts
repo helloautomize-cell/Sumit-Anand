@@ -16,6 +16,7 @@ export const post: Post = {
     "focal cartilage lesion"
   ],
   "date": "2026-12-24",
+  "updated": "2026-12-27",
   "author": "Dr. Sumit Anand",
   "reviewed": "2026-12-24",
   "art": "knee",
@@ -217,7 +218,9 @@ export const post: Post = {
       "a": "It is a specialised, two-stage procedure done at specific centres. Whether it is offered, and whether it suits you, depends on defect size, age and knee condition. Ask your surgeon whether it is offered or whether referral would suit you."
     }
   ],
-  "refs": [],
+  "refs": [
+    "American Academy of Orthopaedic Surgeons, OrthoInfo. [Articular Cartilage Restoration](https://orthoinfo.aaos.org/en/treatment/articular-cartilage-restoration/)"
+  ],
   "related": [
     {
       "t": "Meniscus and Cartilage Damage in the Knee: Repair, Trim or Treat Without Surgery",

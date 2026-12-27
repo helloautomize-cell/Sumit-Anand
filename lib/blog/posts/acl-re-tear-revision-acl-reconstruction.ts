@@ -16,6 +16,7 @@ export const post: Post = {
     "failed ACL reconstruction"
   ],
   "date": "2026-12-23",
+  "updated": "2026-12-27",
   "author": "Dr. Sumit Anand",
   "reviewed": "2026-12-23",
   "art": "sport",
@@ -185,7 +186,9 @@ export const post: Post = {
       "a": "It typically takes many months and often longer than after a first operation, and a two-stage plan takes longer still. It depends on rehabilitation, graft healing, strength testing and the sport, not on the calendar alone."
     }
   ],
-  "refs": [],
+  "refs": [
+    "American Academy of Orthopaedic Surgeons, OrthoInfo. [ACL Injury: Does It Require Surgery?](https://orthoinfo.aaos.org/en/treatment/acl-injury-does-it-require-surgery/)"
+  ],
   "related": [
     {
       "t": "Knee Ligament Injuries: ACL, PCL, MCL and LCL Explained",

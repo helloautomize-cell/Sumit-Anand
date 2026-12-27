@@ -16,6 +16,7 @@ export const post: Post = {
     "tendon pain knee sport"
   ],
   "date": "2026-12-25",
+  "updated": "2026-12-27",
   "author": "Dr. Sumit Anand",
   "reviewed": "2026-12-25",
   "art": "sport",
@@ -92,7 +93,7 @@ export const post: Post = {
       "t": "ul",
       "items": [
         "**Adjust the load.** Reduce, but do not always stop, jumping and sprinting for a while.",
-        "**Progressive loading rehabilitation.** A physiotherapist designs a programme that starts with what the tendon tolerates and gradually builds strength and the ability to absorb impact. This article gives no exercises, sets or repetitions, because the plan depends on your tendon and sport.",
+        "**Progressive loading rehabilitation.** A physiotherapist designs a programme that starts with what the tendon tolerates and gradually builds strength and the ability to absorb impact. The right exercises depend on your tendon and sport, so ask your physiotherapist to set them.",
         "**Strength through the leg,** including the hip, buttock and calf, and changes to surface, footwear and recovery.",
         "**Short-term pain relief** as advised by your doctor."
       ]
@@ -169,7 +170,10 @@ export const post: Post = {
       "a": "Rarely. Surgery is considered only when a long, well-delivered rehabilitation programme has not worked and the diagnosis is clear. Most people improve with progressive loading and sport modification, so your surgeon will look at your rehabilitation history before suggesting an operation."
     }
   ],
-  "refs": [],
+  "refs": [
+    "American Academy of Orthopaedic Surgeons, OrthoInfo. [Patellar Tendon Tear](https://orthoinfo.aaos.org/en/diseases--conditions/patellar-tendon-tear)",
+    "American Academy of Orthopaedic Surgeons, OrthoInfo. [Overuse Injuries in Children](https://orthoinfo.aaos.org/en/diseases--conditions/overuse-injuries-in-children/)"
+  ],
   "related": [
     {
       "t": "Knee Pain in Active People: Runner's Knee, Jumper's Knee, ITB Syndrome and Kneecap Problems",

@@ -16,6 +16,7 @@ export const post: Post = {
     "degenerative changes knee MRI"
   ],
   "date": "2026-12-24",
+  "updated": "2026-12-27",
   "author": "Dr. Sumit Anand",
   "reviewed": "2026-12-24",
   "art": "knee",
@@ -48,7 +49,7 @@ export const post: Post = {
     },
     {
       "t": "p",
-      "x": "An X-ray shows bone, joint spacing and alignment. An MRI also shows soft tissues: menisci, ligaments, tendons, cartilage, joint fluid and bruising inside the bone. Neither replaces an examination, and Dr. Anand's practice requests tests when they could change the plan."
+      "x": "An X-ray shows bone, joint spacing and alignment. An MRI also shows soft tissues: menisci, ligaments, tendons, cartilage, joint fluid and bruising inside the bone. Neither replaces an examination, and Dr. Anand requests tests when they could change the plan."
     },
     {
       "t": "h2",
@@ -193,14 +194,18 @@ export const post: Post = {
     },
     {
       "q": "Does a meniscus tear on MRI mean I need surgery?",
-      "a": "Not necessarily. Many people have meniscus tears on MRI without symptoms, particularly over 40. Dr. Anand's practice states that some tears are repaired, some trimmed and some treated with exercise. The examination guides the choice."
+      "a": "Not necessarily. Many people have meniscus tears on MRI without symptoms, particularly over 40. Some tears are repaired, some trimmed and some treated with exercise. The examination guides the choice."
     },
     {
       "q": "Can an MRI miss a knee problem?",
       "a": "Yes. MRI is accurate but not perfect. Some tears, including root and ramp tears, are easy to miss, and some findings are over-called. If your report and examination disagree, ask your surgeon to review the images."
     }
   ],
-  "refs": [],
+  "refs": [
+    "American Academy of Orthopaedic Surgeons, OrthoInfo. [ACL Injury: Does It Require Surgery?](https://orthoinfo.aaos.org/en/treatment/acl-injury-does-it-require-surgery/)",
+    "American Academy of Orthopaedic Surgeons, OrthoInfo. [Meniscus Repair](https://orthoinfo.aaos.org/en/treatment/meniscus-repair/)",
+    "American Academy of Orthopaedic Surgeons, OrthoInfo. [Articular Cartilage Restoration](https://orthoinfo.aaos.org/en/treatment/articular-cartilage-restoration/)"
+  ],
   "related": [
     {
       "t": "Meniscus and Cartilage Damage in the Knee: Repair, Trim or Treat Without Surgery",

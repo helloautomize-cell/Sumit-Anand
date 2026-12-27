@@ -16,6 +16,7 @@ export const post: Post = {
     "osteonecrosis femoral head"
   ],
   "date": "2026-12-19",
+  "updated": "2026-12-27",
   "author": "Dr. Sumit Anand",
   "reviewed": "2026-12-19",
   "art": "hip",
@@ -39,7 +40,7 @@ export const post: Post = {
     },
     {
       "t": "p",
-      "x": "In AVN the ball of the hip (the femoral head) loses part of its blood supply, so the bone weakens and can collapse. Dr. Anand's practice lists it as common in adults aged about 25 to 50, with steroid use (including steroid-containing \"desi\" medicines), heavy alcohol use and sickle cell disease among the risk factors. It usually causes groin pain that grows over weeks to months. An MRI finds it earlier than an X-ray. Joint-preserving options may be considered before the ball collapses, and replacement is the usual treatment after collapse."
+      "x": "In AVN the ball of the hip (the femoral head) loses part of its blood supply, so the bone weakens and can collapse. Dr. Anand lists it as common in adults aged about 25 to 50, with steroid use (including steroid-containing \"desi\" medicines), heavy alcohol use and sickle cell disease among the risk factors. It usually causes groin pain that grows over weeks to months. An MRI finds it earlier than an X-ray. Joint-preserving options may be considered before the ball collapses, and replacement is the usual treatment after collapse."
     },
     {
       "t": "h2",
@@ -62,7 +63,7 @@ export const post: Post = {
     {
       "t": "ul",
       "items": [
-        "**Steroids:** high-dose or prolonged steroid courses are a well-known cause. Dr. Anand's practice specifically lists steroid-containing \"desi\" medicines, which can be taken without the person knowing they contain steroids. Never stop a prescribed steroid suddenly, and discuss concerns with the prescribing doctor.",
+        "**Steroids:** high-dose or prolonged steroid courses are a well-known cause. Dr. Anand specifically lists steroid-containing \"desi\" medicines, which can be taken without the person knowing they contain steroids. Never stop a prescribed steroid suddenly, and discuss concerns with the prescribing doctor.",
         "**Heavy alcohol use:** a recognised risk factor.",
         "**Sickle cell disease:** which affects blood flow in small vessels.",
         "**Hip injury,** such as a fracture or dislocation, and other conditions your doctor will ask about."
@@ -168,7 +169,10 @@ export const post: Post = {
       "a": "It often does. Each hip is staged separately, and the plan may differ between the two. If you have AVN in one hip, mention pain on the other side so that it can be checked."
     }
   ],
-  "refs": [],
+  "refs": [
+    "American Academy of Orthopaedic Surgeons, OrthoInfo. [Osteonecrosis of the Hip](https://orthoinfo.aaos.org/en/diseases--conditions/osteonecrosis-of-the-hip)",
+    "American Academy of Orthopaedic Surgeons, OrthoInfo. [Total Hip Replacement](https://orthoinfo.aaos.org/en/treatment/total-hip-replacement/)"
+  ],
   "related": [
     {
       "t": "Hip and Groin Pain in Adults: Causes Beyond Arthritis Explained",

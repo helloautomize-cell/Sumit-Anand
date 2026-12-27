@@ -18,6 +18,7 @@ export const post: Post = {
     "hip pain or back pain"
   ],
   "date": "2026-12-22",
+  "updated": "2026-12-27",
   "author": "Dr. Sumit Anand",
   "reviewed": "2026-12-22",
   "art": "hip",
@@ -137,7 +138,7 @@ export const post: Post = {
     },
     {
       "t": "p",
-      "x": "Avascular necrosis (AVN) means the bone of the ball loses its blood supply, the bone weakens, and the surface can collapse. Dr. Anand's practice lists it as common in adults aged roughly 25 to 50, with risk factors including steroid use (also steroid-containing \"desi\" medicines), heavy alcohol use and sickle cell disease. Pain is felt in the groin and often starts gradually, then worsens as the ball collapses."
+      "x": "Avascular necrosis (AVN) means the bone of the ball loses its blood supply, the bone weakens, and the surface can collapse. Dr. Anand lists it as common in adults aged roughly 25 to 50, with risk factors including steroid use (also steroid-containing \"desi\" medicines), heavy alcohol use and sickle cell disease. Pain is felt in the groin and often starts gradually, then worsens as the ball collapses."
     },
     {
       "t": "p",
@@ -271,7 +272,7 @@ export const post: Post = {
     },
     {
       "t": "p",
-      "x": "Dr. Anand's practice states that many hip problems can be managed without surgery, and its Answers page on [a damaged hip without surgery](/answers/damaged-hip-without-surgery/) sets out the options. In general terms they are:"
+      "x": "Many hip problems can be managed without surgery, and our Answers page on [a damaged hip without surgery](/answers/damaged-hip-without-surgery/) sets out the options. In general terms they are:"
     },
     {
       "t": "ul",
@@ -287,7 +288,7 @@ export const post: Post = {
     },
     {
       "t": "p",
-      "x": "Rehabilitation exercises are given by the treating team, and this article does not provide an exercise programme."
+      "x": "Rehabilitation exercises are given by the treating team."
     },
     {
       "t": "h2",
@@ -381,11 +382,11 @@ export const post: Post = {
     },
     {
       "q": "Is groin pain always a hip problem?",
-      "a": "No. Groin pain often comes from the hip joint, but it may also come from muscle strain, the lower back, a hernia or other abdominal causes. Dr. Anand's practice notes that groin pain and stiffness have several causes, including the spine and the knee, so examination matters."
+      "a": "No. Groin pain often comes from the hip joint, but it may also come from muscle strain, the lower back, a hernia or other abdominal causes. Dr. Anand notes that groin pain and stiffness have several causes, including the spine and the knee, so examination matters."
     },
     {
       "q": "When should I get an MRI for hip pain?",
-      "a": "An MRI is useful when an early joint problem is suspected, when an X-ray does not explain the pain, or before planning surgery. Dr. Anand's practice requests tests only when they could change the plan. Scan findings must be matched to symptoms, since many painless hips show changes."
+      "a": "An MRI is useful when an early joint problem is suspected, when an X-ray does not explain the pain, or before planning surgery. Dr. Anand requests tests only when they could change the plan. Scan findings must be matched to symptoms, since many painless hips show changes."
     },
     {
       "q": "Can hip pain go away without surgery?",
@@ -401,14 +402,19 @@ export const post: Post = {
     },
     {
       "q": "What age group gets avascular necrosis of the hip?",
-      "a": "Dr. Anand's practice lists avascular necrosis as common in adults aged about 25 to 50. Risk factors include steroid use, heavy alcohol use and sickle cell disease. Early groin pain in a younger adult with these risk factors should be examined and scanned."
+      "a": "Dr. Anand lists avascular necrosis as common in adults aged about 25 to 50. Risk factors include steroid use, heavy alcohol use and sickle cell disease. Early groin pain in a younger adult with these risk factors should be examined and scanned."
     },
     {
       "q": "When should hip pain be treated as an emergency?",
       "a": "A fall followed by hip or groin pain and difficulty standing or walking can mean a fracture and needs urgent care. A hot, red, swollen hip with fever, or sudden severe pain with inability to bear weight, also needs same-day assessment. Call 108 or 112 in an emergency."
     }
   ],
-  "refs": [],
+  "refs": [
+    "American Academy of Orthopaedic Surgeons, OrthoInfo. [Osteoarthritis of the Hip](https://orthoinfo.aaos.org/en/diseases--conditions/osteoarthritis-of-the-hip/)",
+    "American Academy of Orthopaedic Surgeons, OrthoInfo. [Osteonecrosis of the Hip](https://orthoinfo.aaos.org/en/diseases--conditions/osteonecrosis-of-the-hip)",
+    "American Academy of Orthopaedic Surgeons, OrthoInfo. [Femoroacetabular Impingement](https://orthoinfo.aaos.org/en/diseases--conditions/femoroacetabular-impingement)",
+    "American Academy of Orthopaedic Surgeons, OrthoInfo. [Hip Bursitis](https://orthoinfo.aaos.org/en/diseases--conditions/hip-bursitis/)"
+  ],
   "related": [
     {
       "t": "Femoroacetabular Impingement (FAI): Pinching Hip Pain in Active Adults",

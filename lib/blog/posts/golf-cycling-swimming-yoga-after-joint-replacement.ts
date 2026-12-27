@@ -16,6 +16,7 @@ export const post: Post = {
     "sports after hip replacement"
   ],
   "date": "2026-12-13",
+  "updated": "2026-12-27",
   "author": "Dr. Sumit Anand",
   "reviewed": "2026-12-13",
   "art": "sport",
@@ -39,7 +40,7 @@ export const post: Post = {
     },
     {
       "t": "p",
-      "x": "After knee or hip replacement, low-impact activities such as walking, swimming, cycling, golf and dancing are realistic for many people, usually from about three months. Dr. Anand's practice lists these as achievable between three and twelve months after hip replacement. Running, jumping and contact sport are generally not advised. Yoga can be possible with modifications that avoid deep bending, deep squatting and extreme positions. Your surgeon and physiotherapist decide the timing for you."
+      "x": "After knee or hip replacement, low-impact activities such as walking, swimming, cycling, golf and dancing are realistic for many people, usually from about three months. Dr. Anand lists these as achievable between three and twelve months after hip replacement. Running, jumping and contact sport are generally not advised. Yoga can be possible with modifications that avoid deep bending, deep squatting and extreme positions. Your surgeon and physiotherapist decide the timing for you."
     },
     {
       "t": "h2",
@@ -57,7 +58,7 @@ export const post: Post = {
     },
     {
       "t": "p",
-      "x": "High-impact activities, such as running, jumping and sports with a risk of twisting or collision, put heavy repeated load on an implant and are generally not advised after joint replacement. Dr. Anand's practice advises against deep squatting after knee replacement, because it loads the plastic insert and kneecap, and it advises avoiding the Indian-style toilet. After hip replacement, precautions against bending past 90 degrees and crossing the legs usually apply for about six weeks. Ask your surgeon before taking up any sport you did not do before surgery."
+      "x": "High-impact activities, such as running, jumping and sports with a risk of twisting or collision, put heavy repeated load on an implant and are generally not advised after joint replacement. Dr. Anand advises against deep squatting after knee replacement, because it loads the plastic insert and kneecap, and avoiding the Indian-style toilet. After hip replacement, precautions against bending past 90 degrees and crossing the legs usually apply for about six weeks. Ask your surgeon before taking up any sport you did not do before surgery."
     },
     {
       "t": "h2",
@@ -132,7 +133,7 @@ export const post: Post = {
   "faqs": [
     {
       "q": "When can I play golf after hip replacement?",
-      "a": "Dr. Anand's practice lists golf as realistic between three and twelve months after hip replacement. Most people start with putting and chipping, then build up with their surgeon's agreement. Warm up, avoid deep bends and wear shoes with good grip."
+      "a": "Dr. Anand lists golf as realistic between three and twelve months after hip replacement. Most people start with putting and chipping, then build up with their surgeon's agreement. Warm up, avoid deep bends and wear shoes with good grip."
     },
     {
       "q": "Is cycling safe after knee replacement?",
@@ -151,7 +152,10 @@ export const post: Post = {
       "a": "High-impact activity and contact sport are generally not advised, because they place heavy, repeated load on an implant and risk falls. Ask your surgeon about your own situation, particularly if you are younger and very active. Low-impact options such as walking, swimming and cycling are usually preferred."
     }
   ],
-  "refs": [],
+  "refs": [
+    "American Academy of Orthopaedic Surgeons, OrthoInfo. [Activities After Total Knee Replacement](https://orthoinfo.aaos.org/en/recovery/activities-after-knee-replacement/)",
+    "American Academy of Orthopaedic Surgeons, OrthoInfo. [Activities After Total Hip Replacement](https://orthoinfo.aaos.org/en/recovery/activities-after-hip-replacement/)"
+  ],
   "related": [
     {
       "t": "Physiotherapy After Knee and Hip Replacement: Milestones and Daily Life",

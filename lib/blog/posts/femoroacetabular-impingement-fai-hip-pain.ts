@@ -16,6 +16,7 @@ export const post: Post = {
     "hip impingement treatment"
   ],
   "date": "2026-12-19",
+  "updated": "2026-12-27",
   "author": "Dr. Sumit Anand",
   "reviewed": "2026-12-19",
   "art": "hip",
@@ -86,7 +87,7 @@ export const post: Post = {
     },
     {
       "t": "p",
-      "x": "The examination looks at hip movement, especially bending and turning inwards, and at the pain produced by pushing the hip into the pinching position. A standing X-ray of the pelvis shows the shape of the ball and socket. An MRI is requested only when it could change the plan. It may show damage to the labrum or cartilage. Dr. Anand's practice states that tests are done when they could change the plan, so you should not expect an MRI for every sore hip."
+      "x": "The examination looks at hip movement, especially bending and turning inwards, and at the pain produced by pushing the hip into the pinching position. A standing X-ray of the pelvis shows the shape of the ball and socket. An MRI is requested only when it could change the plan. It may show damage to the labrum or cartilage. Tests are done when they could change the plan, so you should not expect an MRI for every sore hip."
     },
     {
       "t": "h2",
@@ -153,7 +154,7 @@ export const post: Post = {
     },
     {
       "q": "Do I need an MRI for FAI?",
-      "a": "Not always. The diagnosis rests on history, examination and a standing X-ray. An MRI is requested when it could change the plan, for example to look at the labrum or cartilage before surgery. Dr. Anand's practice does tests only when they could change the plan."
+      "a": "Not always. The diagnosis rests on history, examination and a standing X-ray. An MRI is requested when it could change the plan, for example to look at the labrum or cartilage before surgery. Dr. Anand does tests only when they could change the plan."
     },
     {
       "q": "Is surgery always needed for hip impingement?",
@@ -164,7 +165,10 @@ export const post: Post = {
       "a": "Usually yes, with adjustments. Reduce deep bending under load, pivoting and heavy squats while the hip is painful, and keep up other exercise. A physiotherapist can adapt your training. Sudden sharp pain, locking or a fall needs assessment."
     }
   ],
-  "refs": [],
+  "refs": [
+    "American Academy of Orthopaedic Surgeons, OrthoInfo. [Femoroacetabular Impingement](https://orthoinfo.aaos.org/en/diseases--conditions/femoroacetabular-impingement)",
+    "American Academy of Orthopaedic Surgeons, OrthoInfo. [Hip Arthroscopy](https://orthoinfo.aaos.org/en/treatment/hip-arthroscopy/)"
+  ],
   "related": [
     {
       "t": "Hip and Groin Pain in Adults: Causes Beyond Arthritis Explained",

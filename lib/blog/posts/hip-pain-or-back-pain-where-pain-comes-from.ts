@@ -16,6 +16,7 @@ export const post: Post = {
     "referred pain hip"
   ],
   "date": "2026-12-20",
+  "updated": "2026-12-27",
   "author": "Dr. Sumit Anand",
   "reviewed": "2026-12-20",
   "art": "hip",
@@ -102,7 +103,7 @@ export const post: Post = {
     },
     {
       "t": "p",
-      "x": "Dr. Anand's practice says examination comes first and tests only when they could change the plan."
+      "x": "Dr. Anand says examination comes first and tests only when they could change the plan."
     },
     {
       "t": "h2",
@@ -173,7 +174,11 @@ export const post: Post = {
       "a": "New leg weakness, numbness around the genitals or buttocks, loss of control of urine or bowels, difficulty passing urine, or severe back pain with fever need emergency care. In India, call 108 or 112 or go to the nearest hospital emergency department."
     }
   ],
-  "refs": [],
+  "refs": [
+    "American Academy of Orthopaedic Surgeons, OrthoInfo. [Osteoarthritis of the Hip](https://orthoinfo.aaos.org/en/diseases--conditions/osteoarthritis-of-the-hip/)",
+    "American Academy of Orthopaedic Surgeons, OrthoInfo. [Hip Bursitis](https://orthoinfo.aaos.org/en/diseases--conditions/hip-bursitis/)",
+    "American Academy of Orthopaedic Surgeons, OrthoInfo. [Snapping Hip](https://orthoinfo.aaos.org/en/diseases--conditions/snapping-hip/)"
+  ],
   "related": [
     {
       "t": "Hip and Groin Pain in Adults: Causes Beyond Arthritis Explained",

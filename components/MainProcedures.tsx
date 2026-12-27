@@ -70,7 +70,7 @@ const cards = [
   {
     k: "hip", n: "02", body: "Hip", t: "Total hip replacement", href: "/treatments/total-hip-replacement/",
     d: "A new ball, liner and cup, sized and angled to your own anatomy and leg length.",
-    pts: [["route", "Planned for leg length"], ["clock", "Walking with support from day 1"], ["check", "Fellowship-trained in hip surgery"]],
+    pts: [["route", "Planned for leg length"], ["clock", "Walking within a few hours to a day"], ["check", "Fellowship-trained in hip surgery"]],
     topic: "total hip replacement", Art: HipArt,
   },
   {

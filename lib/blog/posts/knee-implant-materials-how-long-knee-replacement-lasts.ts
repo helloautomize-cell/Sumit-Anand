@@ -15,6 +15,7 @@ export const post: Post = {
     "Knee replacement wear and loosening"
   ],
   "date": "2026-12-09",
+  "updated": "2026-12-27",
   "author": "Dr. Sumit Anand",
   "reviewed": "2026-12-09",
   "art": "knee",
@@ -96,7 +97,7 @@ export const post: Post = {
     },
     {
       "t": "p",
-      "x": "A worn or loose knee replacement can often be treated with revision surgery, which repairs, redoes or replaces part or all of the implant. Revision is more complex than a first replacement, and its results depend on the cause, bone quality and overall health. Not every painful knee replacement needs revision, and the cause must be found first. Dr. Anand's practice offers [revision knee replacement](/treatments/revision-knee-replacement/)."
+      "x": "A worn or loose knee replacement can often be treated with revision surgery, which repairs, redoes or replaces part or all of the implant. Revision is more complex than a first replacement, and its results depend on the cause, bone quality and overall health. Not every painful knee replacement needs revision, and the cause must be found first. Dr. Anand offers [revision knee replacement](/treatments/revision-knee-replacement/)."
     },
     {
       "t": "h2",

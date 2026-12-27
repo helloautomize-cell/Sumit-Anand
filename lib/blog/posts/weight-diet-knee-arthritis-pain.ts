@@ -15,6 +15,7 @@ export const post: Post = {
     "BMI knee replacement"
   ],
   "date": "2026-12-04",
+  "updated": "2026-12-27",
   "author": "Dr. Sumit Anand",
   "reviewed": "2026-12-04",
   "art": "knee",
@@ -47,7 +48,7 @@ export const post: Post = {
     },
     {
       "t": "p",
-      "x": "The knee carries more than your body weight when you walk, climb stairs or rise from a chair, and the force rises with each extra kilogram. Dr. Anand's practice notes that each extra kilogram of weight adds several kilograms of force per step."
+      "x": "The knee carries more than your body weight when you walk, climb stairs or rise from a chair, and the force rises with each extra kilogram. Dr. Anand notes that each extra kilogram of weight adds several kilograms of force per step."
     },
     {
       "t": "h2",
@@ -69,7 +70,7 @@ export const post: Post = {
     },
     {
       "t": "p",
-      "x": "Movement matters too, and it should be gentle. Cycling on a stationary bike, swimming, walking on level ground and seated strengthening for the thigh muscles often feel better than long walks. A mild ache that settles within a day is generally acceptable. A physiotherapist can design a routine for your knee. This article does not give a specific exercise plan."
+      "x": "Movement matters too, and it should be gentle. Cycling on a stationary bike, swimming, walking on level ground and seated strengthening for the thigh muscles often feel better than long walks. A mild ache that settles within a day is generally acceptable. A physiotherapist can design a routine for your knee."
     },
     {
       "t": "h2",

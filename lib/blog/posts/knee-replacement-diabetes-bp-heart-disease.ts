@@ -15,6 +15,7 @@ export const post: Post = {
     "Pre-operative tests knee replacement"
   ],
   "date": "2026-12-12",
+  "updated": "2026-12-27",
   "author": "Dr. Sumit Anand",
   "reviewed": "2026-12-12",
   "art": "knee",
@@ -144,7 +145,11 @@ export const post: Post = {
       "a": "No. Age alone does not decide suitability, and many people in their seventies and eighties do well. Overall fitness, how well long-term conditions are controlled, strength and independence matter more. The decision is made together with your surgeon. Bring your reports and medicine list so the team can judge your overall fitness."
     }
   ],
-  "refs": [],
+  "refs": [
+    "American Academy of Orthopaedic Surgeons, OrthoInfo. [Total Knee Replacement](https://orthoinfo.aaos.org/en/treatment/total-knee-replacement)",
+    "American Academy of Orthopaedic Surgeons, OrthoInfo. [Preparing for Joint Replacement Surgery](https://orthoinfo.aaos.org/en/treatment/preparing-for-joint-replacement-surgery)",
+    "National Institute for Health and Care Excellence. [Joint replacement (primary): hip, knee and shoulder (NG157)](https://www.nice.org.uk/guidance/ng157). 2020."
+  ],
   "related": [
     {
       "t": "Total Knee Replacement: Operation, Implants, Hospital Stay and Results",

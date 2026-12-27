@@ -106,7 +106,7 @@ export const intlChapters: Chapter[] = [
         type: "steps",
         items: [
           { when: "When you book", t: "Aisle seat and assistance", d: "Extra legroom if you can, and free wheelchair assistance at both airports." },
-          { when: "On the day", t: "Medicine and stockings", d: "Take your blood thinner as prescribed, and wear stockings if advised." },
+          { when: "On the day", t: "Your clot medicine", d: "Take aspirin or your blood thinner exactly as prescribed." },
           { when: "In the air", t: "Move often", d: "Ankle pumps every half hour, a walk up the aisle every hour or two, plenty of water." },
           { when: "Back home", t: "Video reviews", d: "Typically at six weeks, three months, six months and a year, with X-rays taken near you." },
         ],

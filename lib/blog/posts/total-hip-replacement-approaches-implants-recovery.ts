@@ -16,6 +16,7 @@ export const post: Post = {
     "hip replacement surgeon Gurugram"
   ],
   "date": "2026-12-14",
+  "updated": "2026-12-27",
   "author": "Dr. Sumit Anand",
   "reviewed": "2026-12-14",
   "art": "hip",
@@ -140,6 +141,14 @@ export const post: Post = {
       "x": "An approach is the route the surgeon takes to reach the hip. The main routes are through the back (posterior), the side (lateral) and the front (anterior). The anterior approach is one of several routes, and long-term results are similar across approaches. Your surgeon explains which route is planned for you and why. Each route has its own balance of muscle handling, visibility, early precautions and risk of complications, and no single approach suits every hip. Our article on [hip replacement approaches](/blog/hip-replacement-approaches-anterior-posterior-lateral/) compares them."
     },
     {
+      "t": "h3",
+      "x": "What is the direct anterior approach?"
+    },
+    {
+      "t": "p",
+      "x": "The direct anterior approach reaches the hip from the front, working between muscles, and is increasingly asked for. Pooled trials show somewhat faster early recovery than the posterior approach, at the cost of a longer operation and a clearly higher chance of numbness over the outer thigh. Long-term results are similar. Whether it suits your hip depends on your anatomy, bone and any earlier surgery. Read more about [the direct anterior approach](/treatments/total-hip-replacement/#anterior-approach)."
+    },
+    {
       "t": "h2",
       "id": "what-are-the-implants-made-of",
       "x": "What are the implants made of?"
@@ -231,7 +240,7 @@ export const post: Post = {
         "**Dislocation:** the new ball can come out of the socket, mostly in the early weeks. It is usually reduced without surgery, and following movement advice helps prevent it.",
         "**Leg length difference:** occasional, and usually unnoticed after a few months.",
         "**Infection:** of the wound or deep around the implant. Deep infection may need further surgery.",
-        "**Blood clots:** uncommon. Early walking, ankle exercises, stockings and blood thinners for a few weeks reduce the risk.",
+        "**Blood clots:** uncommon. Early walking, ankle exercises, mechanical calf pumps and aspirin for a few weeks reduce the risk; a different blood thinner may be chosen if your own risk is higher.",
         "**Fracture around the implant:** uncommon. It can occur during surgery or after a later fall, and most are fixed when found.",
         "**Nerve injury:** rare. The sciatic nerve runs behind the hip, and problems often recover over months.",
         "**Bleeding, stiffness, anaesthesia-related risks and, over time, wear or loosening of the implant**"
@@ -348,7 +357,7 @@ export const post: Post = {
     },
     {
       "q": "How long will I stay in hospital after hip replacement?",
-      "a": "In Dr. Anand's usual plan, most people stand and walk with a walker on the day of surgery or the next morning, and go home at about three to four days, once they walk safely, manage stairs and manage the toilet and dressing. Stay varies from person to person."
+      "a": "In Dr. Anand's usual plan, most people walk with a walker within a few hours or by the next morning, practise stairs from about day two, and go home at about three to four days, once they walk safely, manage stairs and manage the toilet and dressing. Stay varies from person to person."
     },
     {
       "q": "When can I walk without a stick after hip replacement?",
@@ -376,6 +385,8 @@ export const post: Post = {
     }
   ],
   "refs": [
+    "Ang JJM, Onggo JR, Stokes CM, Ambikaipalan A. Comparing direct anterior approach versus posterior approach or lateral approach in total hip arthroplasty: a systematic review and meta-analysis. Eur J Orthop Surg Traumatol. 2023;33:2773-2792. [Link](https://doi.org/10.1007/s00590-023-03528-8)",
+    "Yang XT, et al. Direct anterior approach versus posterolateral approach in total hip arthroplasty: a meta-analysis of randomized controlled trials. Orthop Surg. 2020;12(4):1065-1073. [Full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC7454221/)",
     "Evans JT, et al. How long does a hip replacement last? The Lancet. 2019;393:647-654.",
     "Learmonth ID, Young C, Rorabeck C. The operation of the century: total hip replacement. The Lancet. 2007;370:1508-1519."
   ],

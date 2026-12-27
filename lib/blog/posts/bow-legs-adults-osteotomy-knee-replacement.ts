@@ -15,6 +15,7 @@ export const post: Post = {
     "Bow leg knee pain"
   ],
   "date": "2026-12-03",
+  "updated": "2026-12-27",
   "author": "Dr. Sumit Anand",
   "reviewed": "2026-12-03",
   "art": "knee",
@@ -47,7 +48,7 @@ export const post: Post = {
     },
     {
       "t": "p",
-      "x": "Some people are born with a bowed shape. In others it develops slowly as the inner cartilage thins and the knee settles into a bowed position. Bow legs are listed on the practice website as a recognised risk factor for knee osteoarthritis."
+      "x": "Some people are born with a bowed shape. In others it develops slowly as the inner cartilage thins and the knee settles into a bowed position. Bow legs are a recognised risk factor for knee osteoarthritis."
     },
     {
       "t": "p",
@@ -86,7 +87,7 @@ export const post: Post = {
     },
     {
       "t": "p",
-      "x": "Dr. Anand's practice describes robot/navigation as an option for badly bent knees or difficult alignment. It helps measure alignment during surgery and does not guarantee a perfect result. Read more about [robot/navigation knee replacement accuracy](/answers/navigation-assisted-knee-replacement-accuracy/) and [partial or total knee replacement](/answers/partial-vs-total-knee-replacement/)."
+      "x": "Dr. Anand describes robot/navigation as an option for badly bent knees or difficult alignment. It helps measure alignment during surgery and does not guarantee a perfect result. Read more about [robot/navigation knee replacement accuracy](/answers/navigation-assisted-knee-replacement-accuracy/) and [partial or total knee replacement](/answers/partial-vs-total-knee-replacement/)."
     },
     {
       "t": "h2",
@@ -138,7 +139,11 @@ export const post: Post = {
       "a": "Many people with early arthritis do well for years with strengthening and weight care. Waiting is reasonable when symptoms are manageable, and watching changes over time is part of the plan. A surgeon can tell you which changes should prompt a review."
     }
   ],
-  "refs": [],
+  "refs": [
+    "American Academy of Orthopaedic Surgeons, OrthoInfo. [Osteotomy of the Knee](https://orthoinfo.aaos.org/en/treatment/osteotomy-of-the-knee)",
+    "American Academy of Orthopaedic Surgeons, OrthoInfo. [Arthritis of the Knee](https://orthoinfo.aaos.org/en/diseases--conditions/arthritis-of-the-knee)",
+    "American Academy of Orthopaedic Surgeons, OrthoInfo. [Total Knee Replacement](https://orthoinfo.aaos.org/en/treatment/total-knee-replacement)"
+  ],
   "related": [
     {
       "t": "Knee Osteoarthritis: Stages, X-ray Grades and Treatment Options",

@@ -18,6 +18,7 @@ export const post: Post = {
     "redo joint replacement surgery"
   ],
   "date": "2026-12-22",
+  "updated": "2026-12-27",
   "author": "Dr. Sumit Anand",
   "reviewed": "2026-12-22",
   "art": "knee",
@@ -43,7 +44,7 @@ export const post: Post = {
     },
     {
       "t": "p",
-      "x": "Revision surgery repairs, redoes or replaces an existing joint implant, usually because of pain, loosening, wear, infection or instability. Not every painful replacement needs another operation, because pain has many causes, including some outside the joint. The first step is finding the cause with a history, examination, X-rays and, when needed, blood tests and further imaging. Revision can range from changing a worn plastic part to replacing the whole implant, and it is usually a bigger operation than the first with a longer recovery. Dr. Anand's practice offers revision knee and hip replacement. A hot, red, swollen joint with fever, or sudden severe pain after a fall, needs urgent care."
+      "x": "Revision surgery repairs, redoes or replaces an existing joint implant, usually because of pain, loosening, wear, infection or instability. Not every painful replacement needs another operation, because pain has many causes, including some outside the joint. The first step is finding the cause with a history, examination, X-rays and, when needed, blood tests and further imaging. Revision can range from changing a worn plastic part to replacing the whole implant, and it is usually a bigger operation than the first with a longer recovery. Dr. Anand offers revision knee and hip replacement. A hot, red, swollen joint with fever, or sudden severe pain after a fall, needs urgent care."
     },
     {
       "t": "callout",
@@ -185,7 +186,7 @@ export const post: Post = {
     },
     {
       "t": "p",
-      "x": "No. The practice states that pain after replacement has many causes, including infection, loosening, stiffness, alignment, soft tissue problems and pain referred from the spine, and that assessment looks for the cause before deciding on treatment. In a hip, pain in the groin or thigh may come from the tendons around the joint, from the back or from the implant. In a knee, pain may come from the kneecap, the soft tissues or the hip or spine above. Treating the wrong source means repeating an operation without relief, so the cause must be established first. Our articles on a [painful or stiff knee replacement after a year](/blog/painful-stiff-knee-replacement-after-a-year/) and [groin or thigh pain after hip replacement](/blog/groin-thigh-pain-after-hip-replacement/) go through the causes in each joint."
+      "x": "No. Pain after replacement has many causes, including infection, loosening, stiffness, alignment, soft tissue problems and pain referred from the spine, and assessment looks for the cause before deciding on treatment. In a hip, pain in the groin or thigh may come from the tendons around the joint, from the back or from the implant. In a knee, pain may come from the kneecap, the soft tissues or the hip or spine above. Treating the wrong source means repeating an operation without relief, so the cause must be established first. Our articles on a [painful or stiff knee replacement after a year](/blog/painful-stiff-knee-replacement-after-a-year/) and [groin or thigh pain after hip replacement](/blog/groin-thigh-pain-after-hip-replacement/) go through the causes in each joint."
     },
     {
       "t": "h2",

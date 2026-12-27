@@ -16,6 +16,7 @@ export const post: Post = {
     "hip replacement from abroad"
   ],
   "date": "2026-12-26",
+  "updated": "2026-12-27",
   "author": "Dr. Sumit Anand",
   "reviewed": "2026-12-26",
   "art": "prep",
@@ -161,7 +162,11 @@ export const post: Post = {
       "a": "Your surgeon will decide after checking the wound and your mobility. Long flights raise the chance of blood clots, so you may be asked to wait and take precautions. Do not book a fixed ticket before you have this advice."
     }
   ],
-  "refs": [],
+  "refs": [
+    "American Academy of Orthopaedic Surgeons, OrthoInfo. [Preparing for Joint Replacement Surgery](https://orthoinfo.aaos.org/en/treatment/preparing-for-joint-replacement-surgery)",
+    "National Institute for Health and Care Excellence. [Joint replacement (primary): hip, knee and shoulder (NG157)](https://www.nice.org.uk/guidance/ng157). 2020.",
+    "American Academy of Orthopaedic Surgeons, OrthoInfo. [Deep Vein Thrombosis](https://orthoinfo.aaos.org/en/diseases--conditions/deep-vein-thrombosis/)"
+  ],
   "related": [
     {
       "t": "Joint Replacement in India: Cashless Insurance, What the Estimate Covers, Hospital Stay and Medical Travel",

@@ -41,7 +41,7 @@ const journey = [
   { icon: "camera", when: "Within days", t: "Video consultation", d: "Dr. Anand goes through your reports with you on a video call, explains your options and tells you whether surgery is likely to help." },
   { icon: "id", when: "Before you book travel", t: "Written estimate and visa letter", d: "You receive a written estimate in US dollars and, if you go ahead, the hospital letter you need for your medical visa." },
   { icon: "plane", when: "Days 1 to 2", t: "Arrive and get checked", d: "Fly into Delhi and travel to the hospital by road. Blood tests, an ECG (heart tracing) and a physician check confirm you are fit for surgery." },
-  { icon: "knee", when: "Days 2 to 7", t: "Surgery and hospital stay", d: "Most people stand with help the day after surgery and leave hospital after 3 to 4 days, walking with a walker." },
+  { icon: "knee", when: "Days 2 to 7", t: "Surgery and hospital stay", d: "Most people walk with a walker within a few hours to a day of surgery, practise stairs from about day 2 and leave hospital after 3 to 4 days." },
   { icon: "clock", when: "Until about day 21", t: "Recover nearby", d: "Daily physiotherapy near the hospital, a check of the wound and the bend around day 15, and a final review before you fly." },
   { icon: "globe", when: "Back home", t: "Video follow-up", d: "You fly home with a written exercise plan. Reviews continue over video, with X-rays taken near where you live." },
 ];

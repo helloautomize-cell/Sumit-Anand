@@ -8,7 +8,7 @@ const d: Tx = {
   parent: { href: "/hip/", t: "Hip care" }, reviewed: "2026-12-03",
   hero: {
     variant: "mosaic", lines: ["A new ball,", "a new socket,", "a new *stride*."], eyebrow: "Total hip replacement",
-    lede: "A total hip replacement replaces the worn ball and socket of the hip with smooth new surfaces. It is one of the most reliable operations in medicine for relieving hip pain from arthritis or avascular necrosis, and most people walk the next day.",
+    lede: "A total hip replacement replaces the worn ball and socket of the hip with smooth new surfaces. It is one of the most reliable operations in medicine for relieving hip pain from arthritis or avascular necrosis, and most people walk within a few hours to a day.",
     pics: [
       { src: "hip-replacement-operating-theatre.webp", alt: "Dr. Sumit Anand during a hip replacement operation", cap: "Hip replacement in theatre" },
       { ph: "Patient putting on socks easily, three months after a hip replacement" },
@@ -17,8 +17,8 @@ const d: Tx = {
     kept: { t: "What a new hip gives back", items: ["Relief from groin and thigh pain", "Sleep without hip pain", "Putting on socks and shoes", "Walking without a limp"] },
     stat: { n: 58, suffix: "%", t: "of hip replacements still in place after 25 years, in pooled registry data" },
   },
-  ribbon: ["Walking the next day", "Home in 3 to 4 days", "About 1 to 1.5 hours in theatre", "Ball, liner, cup and stem", "Cemented or uncemented", "Called the operation of the century"],
-  order: ["what", "explore", "fit", "vs", "recovery", "op", "evidence", "risks", "doctor"],
+  ribbon: ["Walking within a day", "Home in 3 to 4 days", "About 1 to 1.5 hours in theatre", "Ball, liner, cup and stem", "Cemented or uncemented", "Called the operation of the century"],
+  order: ["what", "explore", "fit", "vs", "recovery", "op", "front", "evidence", "risks", "doctor"],
   what: {
     head: "Replacing a worn ball and *socket*.",
     paras: [
@@ -26,6 +26,16 @@ const d: Tx = {
       "In a total hip replacement, the worn socket is shaped and lined with a metal cup and a smooth liner, and the worn ball is replaced by a new head on a stem that fits inside the thigh bone. The new parts are sized to your anatomy so the leg lengths and the hip's balance are restored as closely as possible.",
       "A total hip replacement is offered when hip pain keeps limiting walking, sleep and daily tasks despite exercises, weight management, a walking stick and medicines. It is not a race: it is done when the hip is holding back the life you want to lead.",
     ],
+  },
+  front: {
+    "label": "Direct anterior approach",
+    "head": "Hip replacement from the *front*.",
+    "paras": [
+      "In the direct anterior approach (DAA) the surgeon reaches the hip through a cut at the front, working through a natural gap between muscles instead of cutting through them. You usually lie on your back. It is now very much in demand, and many patients ask for it by name.",
+      "What it can offer: pooled results of randomised trials show faster early recovery and a slightly shorter hospital stay than the approach from the back, and some show less pain in the first days. Fewer early movement precautions are often advised.",
+      "What to weigh: the operation usually takes longer, numbness over the outer thigh from a small skin nerve is clearly more common, some pooled studies report more cracks in the thigh bone during surgery, and there is a learning curve for the surgeon. The early advantage narrows over the following weeks to months, and long-term results are similar between approaches.",
+      "It does not suit every hip. Body shape, bone strength, earlier surgery or metalwork and unusual anatomy all matter. Ask at your consultation whether the front route is right for your hip."
+    ]
   },
   explore: {
     label: "Parts of a new hip", head: "Four parts, one *smooth* joint.", lede: "A total hip replacement is made of four parts that work together. Tap each to see what it does.",
@@ -66,9 +76,9 @@ const d: Tx = {
     ],
   },
   recovery: {
-    head: "Standing *tomorrow*, walking freely in weeks.", lede: "Hip replacement recovery is usually quicker than people expect. A typical timeline:",
+    head: "Walking *within a day*, freely in weeks.", lede: "Hip replacement recovery is usually quicker than people expect. A typical timeline:",
     items: [
-      { when: "Day 0 to 1", t: "First steps", d: "Most people stand and walk with a walker the same day or the next morning. The physiotherapist shows you how to get in and out of bed safely.", img: "Patient taking first steps with a walker" },
+      { when: "Day 0 to 1", t: "First steps", d: "Most people walk with a walker within a few hours or by the next morning. The physiotherapist shows you how to get in and out of bed safely, and stair practice starts around day 2.", img: "Patient taking first steps with a walker" },
       { when: "Day 3 to 4", t: "Home", d: "You go home once you walk safely, manage stairs and can use the toilet and dress with any aids you need.", img: "Patient climbing stairs with crutches" },
       { when: "Day 12 to 15", t: "First review", d: "The wound is checked, stitches or clips are removed if needed, and your walking is reviewed.", img: "Wound check in clinic" },
       { when: "Weeks 4 to 6", t: "Walking without support", d: "Most people walk without a stick at around six weeks. Hip precautions, such as avoiding deep bending, are usually relaxed around this time.", img: "Patient walking outdoors without support" },
@@ -80,7 +90,7 @@ const d: Tx = {
     head: "A new hip in about *an hour*.",
     steps: [
       { t: "Anaesthesia", d: "Usually a spinal anaesthetic with sedation if you wish. Antibiotics are given and a medicine to reduce bleeding.", img: "Anaesthetist preparing the spinal injection" },
-      { t: "The approach", d: "You lie on your side. A cut of about 10 to 15 cm on the side or back of the hip gives access to the joint between the muscles.", img: "Patient positioned on the side for hip surgery" },
+      { t: "The approach", d: "Usually you lie on your side, and a cut of about 10 to 15 cm on the side or back of the hip gives access to the joint. In the direct anterior approach you lie on your back and the cut is at the front.", img: "Patient positioned on the side for hip surgery" },
       { t: "Removing the worn ball", d: "The hip is gently moved out of its socket and the worn ball is removed at a planned level on the thigh bone.", img: "Removed femoral head showing worn cartilage" },
       { t: "Preparing the socket", d: "The socket is shaped with round reamers until healthy bone is reached, and the new cup and liner are fitted.", img: "Reamer shaping the hip socket" },
       { t: "Preparing the thigh bone", d: "The thigh bone is shaped with rasps to take the stem. A trial head is fitted and leg length and stability are checked.", img: "Trial stem and head in place" },
@@ -103,7 +113,7 @@ const d: Tx = {
       { t: "Dislocation", how: "About 1 to 2 in 100", d: "The new ball can slip out of the socket, most often in the first weeks. It is usually put back without surgery. Following the movement advice helps prevent it." },
       { t: "Leg length difference", how: "Occasional", d: "The leg can feel slightly longer or shorter. Careful planning keeps differences small, and most are not noticed after a few months." },
       { t: "Infection", how: "About 1 in 100", d: "Antibiotics and sterile routines keep this low. A deep infection may need further surgery." },
-      { t: "Blood clots", how: "Uncommon", d: "Early walking, exercises, stockings and blood thinners for a few weeks reduce the risk." },
+      { t: "Blood clots", how: "Uncommon", d: "Walking early, mechanical calf pumps and aspirin for a few weeks reduce the risk. If your own risk is higher, a different blood thinner may be chosen." },
       { t: "Fracture around the implant", how: "Uncommon", d: "The thigh bone can crack during surgery or after a fall years later. Most are fixed when found." },
       { t: "Nerve injury", how: "Rare", d: "The sciatic nerve runs behind the hip. Injury is rare and often recovers over months." },
     ],
@@ -120,7 +130,7 @@ const d: Tx = {
     { q: "What are hip precautions?", a: "For the first six weeks or so you avoid bending the hip past 90 degrees, crossing your legs and very low seats, depending on the approach used. A raised toilet seat and a long-handled shoe horn make this easier." },
     { q: "Will my legs be the same length?", a: "The aim is equal leg lengths and good stability, planned on the X-ray before surgery. Small differences can happen and usually are not noticed. Occasionally a shoe raise is used." },
     { q: "Can both hips be replaced?", a: "Yes. Both hips can be replaced at the same operation or a few weeks to months apart. The choice depends on your health and how much help you have at home." },
-    { q: "What is the anterior approach?", a: "It is one of several routes to the hip, through the front. Large studies show similar long-term results between approaches. What matters most is careful surgery and correct implant placement, and he explains which approach he uses and why." },
+    { q: "What is the anterior approach?", a: "The direct anterior approach reaches the hip from the front, between muscles. Early recovery is often a little faster, with a higher chance of numbness over the outer thigh. Long-term results are similar between approaches, so careful surgery and correct implant placement matter most. He explains which approach he advises for your hip and why." },
     { q: "What does it cost, and does insurance cover it?", a: "The cost depends on the implant type, the room category and your insurance. Most health insurance policies cover medically needed hip replacement. The hospital gives a written estimate after your consultation." },
   ],
   related: [

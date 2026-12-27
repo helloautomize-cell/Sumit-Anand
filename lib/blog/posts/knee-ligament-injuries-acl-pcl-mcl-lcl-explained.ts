@@ -18,6 +18,7 @@ export const post: Post = {
     "do I need ACL surgery"
   ],
   "date": "2026-12-24",
+  "updated": "2026-12-27",
   "author": "Dr. Sumit Anand",
   "reviewed": "2026-12-24",
   "art": "sport",
@@ -202,7 +203,7 @@ export const post: Post = {
         "**MCL:** most isolated MCL tears heal without surgery, usually with a brace for a period and rehabilitation. Surgery is considered for some complete tears with persistent instability or when it comes with other major injuries.",
         "**PCL:** many isolated PCL injuries are managed without surgery with rehabilitation, particularly partial tears. Surgery is considered for complete tears with persistent instability and for combined injuries.",
         "**LCL and outer corner:** complete tears, especially with other ligament injuries, often benefit from surgery because they heal poorly.",
-        "**ACL:** the decision is individual, and Dr. Anand's practice states that not every ACL tear needs surgery. A person with a knee that does not give way and who is happy to avoid pivoting sport may do well with rehabilitation. A person who has giving way during daily life, who wants to return to pivoting sport such as football, cricket or badminton, or who has a meniscus tear that needs repair, is more likely to be advised surgery."
+        "**ACL:** the decision is individual, and Not every ACL tear needs surgery. A person with a knee that does not give way and who is happy to avoid pivoting sport may do well with rehabilitation. A person who has giving way during daily life, who wants to return to pivoting sport such as football, cricket or badminton, or who has a meniscus tear that needs repair, is more likely to be advised surgery."
       ]
     },
     {
@@ -225,7 +226,7 @@ export const post: Post = {
     },
     {
       "t": "p",
-      "x": "Rehabilitation is a partner to surgery and not an optional extra, and it is also the treatment when surgery is not chosen. It aims to settle swelling, regain full straightening and bending, rebuild muscle strength, retrain balance and control and then reintroduce running, jumping and sport in stages. Your physiotherapist gives the exercises, and this article does not provide a programme. Many people also do a period of strengthening before surgery so that the knee is calmer and stronger going in."
+      "x": "Rehabilitation is a partner to surgery and not an optional extra, and it is also the treatment when surgery is not chosen. It aims to settle swelling, regain full straightening and bending, rebuild muscle strength, retrain balance and control and then reintroduce running, jumping and sport in stages. Your physiotherapist gives the exercises. Many people also do a period of strengthening before surgery so that the knee is calmer and stronger going in."
     },
     {
       "t": "h2",
@@ -423,7 +424,7 @@ export const post: Post = {
     },
     {
       "q": "Does every torn ACL need surgery?",
-      "a": "No. Dr. Anand's practice states that the decision depends on instability, activity level, age, other injuries and goals, and that rehabilitation alone works for some people. A knee that gives way in daily life or a wish to return to pivoting sport makes surgery more likely."
+      "a": "No. The decision depends on instability, activity level, age, other injuries and goals, and rehabilitation alone works for some people. A knee that gives way in daily life or a wish to return to pivoting sport makes surgery more likely."
     },
     {
       "q": "Can a torn MCL heal without surgery?",

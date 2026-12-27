@@ -652,7 +652,7 @@ export const answers: Answer[] = [
    },
    {
     "q": "Is knee replacement very painful?",
-    "a": "Pain is real but well controlled today. We use nerve blocks, spinal anaesthesia and regular pain relief by class, so most patients stand on the first day. Discomfort is highest in the first two weeks and settles steadily over six to eight weeks."
+    "a": "Pain is real but well controlled today. We use nerve blocks, spinal anaesthesia and regular pain relief by class, so most patients walk within a few hours to a day. Discomfort is highest in the first two weeks and settles steadily over six to eight weeks."
    },
    {
     "q": "Can injections avoid knee replacement?",
@@ -1114,7 +1114,7 @@ export const answers: Answer[] = [
     "blocks": [
      {
       "t": "p",
-      "x": "Older patients have a slightly higher risk of confusion after anaesthesia, chest infection, blood clots and falls during the first weeks. Each can be reduced. We use spinal anaesthesia where suitable, get patients standing on the first day, use clot-prevention medicine and compression, and teach the family how to make the home safe. Glasses, hearing aids, regular medicines and a familiar family member at the bedside also reduce confusion in the first nights."
+      "x": "Older patients have a slightly higher risk of confusion after anaesthesia, chest infection, blood clots and falls during the first weeks. Each can be reduced. We use spinal anaesthesia where suitable, get patients walking within a few hours to a day, use mechanical calf pumps and aspirin, or another blood thinner where needed, to prevent clots, and teach the family how to make the home safe. Glasses, hearing aids, regular medicines and a familiar family member at the bedside also reduce confusion in the first nights."
      },
      {
       "t": "p",
@@ -1132,7 +1132,7 @@ export const answers: Answer[] = [
     ]
    }
   ],
-  "quick": "Yes, knee replacement in elderly patients is safe in most cases, including people in their seventies and eighties, provided heart, lungs, kidneys and blood sugar are checked and controlled first. Age matters less than overall fitness. Most older patients walk with support on the first day and regain independent walking within six to eight weeks.",
+  "quick": "Yes, knee replacement in elderly patients is safe in most cases, including people in their seventies and eighties, provided heart, lungs, kidneys and blood sugar are checked and controlled first. Age matters less than overall fitness. Most older patients walk with support within a day and regain independent walking within six to eight weeks.",
   "keyPoints": [
    "Fitness, not age, decides whether knee replacement is safe.",
    "Pre-operative checks include ECG, echo when needed, sugar control, kidney tests and haemoglobin.",
@@ -1168,7 +1168,7 @@ export const answers: Answer[] = [
    },
    {
     "q": "How long does an elderly patient stay in hospital after knee replacement?",
-    "a": "Most patients stay three to five days. Older patients with other illnesses may need an extra day or two. Discharge happens when they can walk safely with a walker, climb a few steps, manage the toilet and have pain controlled with tablets."
+    "a": "Most patients go home in three to four days. Older patients with other illnesses may need an extra day or two. Discharge happens when they can walk safely with a walker, climb a few steps, manage the toilet and have pain controlled with tablets."
    },
    {
     "q": "Will my parent need someone at home after knee replacement?",
@@ -1386,7 +1386,7 @@ export const answers: Answer[] = [
   "n": 9,
   "slug": "knee-replacement-recovery-time",
   "title": "Knee Replacement Recovery Time: Week-by-Week Timeline",
-  "description": "Knee replacement recovery time: walking on day one, a stick by 3 to 6 weeks, driving by 6 weeks and near-full recovery by 3 to 6 months. See each stage.",
+  "description": "Knee replacement recovery time: walking within a day, a stick by 3 to 6 weeks, driving by 6 weeks and near-full recovery by 3 to 6 months. See each stage.",
   "h1": "How long does it take to recover from knee replacement?",
   "keyword": "knee replacement recovery time",
   "cluster": "Total Knee Replacement",
@@ -1479,9 +1479,9 @@ export const answers: Answer[] = [
     ]
    }
   ],
-  "quick": "Knee replacement recovery time follows a clear pattern: walking with a walker on day one, home in three to five days, a stick by three to six weeks, driving and desk work by about six weeks, and most daily activities by three months. Swelling and stiffness keep improving for six months to a year.",
+  "quick": "Knee replacement recovery time follows a clear pattern: walking with a walker within a few hours to a day, stairs from about day two, home in three to four days, a stick by three to six weeks, driving and desk work by about six weeks, and most daily activities by three months. Swelling and stiffness keep improving for six months to a year.",
   "keyPoints": [
-   "Most patients stand and walk with support within 24 hours of surgery.",
+   "Most patients walk with support within a few hours to a day of surgery.",
    "Daily physiotherapy for the first six to eight weeks drives the result.",
    "Bending the knee to 90 degrees by two weeks and 110 degrees or more by six weeks is the usual target.",
    "Desk workers return at four to six weeks. Physical jobs need about three months.",
@@ -1503,7 +1503,7 @@ export const answers: Answer[] = [
   "faqs": [
    {
     "q": "How soon can I walk after knee replacement?",
-    "a": "Most patients walk a few steps with a walker within 24 hours of surgery. Walking distance increases daily. By the time you go home, usually on day three to five, you can walk in the corridor and manage a few steps with supervision."
+    "a": "Most patients walk a few steps with a walker within a few hours to a day of surgery. Stair practice starts around day two. Walking distance increases daily. By the time you go home, usually on day three to four, you can walk in the corridor and manage a few steps with supervision."
    },
    {
     "q": "When can I return to work after knee replacement?",
@@ -1989,7 +1989,7 @@ export const answers: Answer[] = [
     "blocks": [
      {
       "t": "p",
-      "x": "Hip replacement is safe for most people above 65 who pass a medical check of heart, lungs, kidneys and sugar. Most patients walk with a walker the next day and are independent within six weeks. Cost depends on implant type and stay. Our page on [hip replacement cost in Gurugram](/answers/hip-replacement-cost-gurugram/) explains the ranges. Our page on [when hip replacement is really needed](/hip/) adds background."
+      "x": "Hip replacement is safe for most people above 65 who pass a medical check of heart, lungs, kidneys and sugar. Most patients walk with a walker within a few hours to a day and are independent within six weeks. Cost depends on implant type and stay. Our page on [hip replacement cost in Gurugram](/answers/hip-replacement-cost-gurugram/) explains the ranges. Our page on [when hip replacement is really needed](/hip/) adds background."
      }
     ]
    }
@@ -2022,7 +2022,7 @@ export const answers: Answer[] = [
    },
    {
     "q": "Is hip replacement surgery suitable for someone above 65 years of age?",
-    "a": "Yes. Most people above 65 benefit greatly from hip replacement if they are medically fit. Heart, lung, kidney and sugar checks are done first. Older patients usually walk with support the next day and regain independent walking within about six weeks."
+    "a": "Yes. Most people above 65 benefit greatly from hip replacement if they are medically fit. Heart, lung, kidney and sugar checks are done first. Older patients usually walk with support within a day and regain independent walking within about six weeks."
    },
    {
     "q": "How long does a hip replacement last?",
@@ -2038,7 +2038,7 @@ export const answers: Answer[] = [
    },
    {
     "q": "What is the recovery time after total hip replacement?",
-    "a": "Most patients walk with a walker on day one, go home in three to five days, change to a stick at three to four weeks and walk independently by six weeks. Driving is usually possible at about six weeks, and full recovery takes three to six months."
+    "a": "Most patients walk with a walker within a few hours to a day, start stairs around day two, go home in three to four days, change to a stick at three to four weeks and walk independently by six weeks. Driving is usually possible at about six weeks, and full recovery takes three to six months."
    }
   ],
   "consult": "If hip pain is limiting you, an assessment can clarify your options. You can [book a hip assessment at Miracle Apollo Spectra, Gurugram](/contact/), or call or WhatsApp +91 93303 93301.",

@@ -16,6 +16,7 @@ export const post: Post = {
     "recurrent patella dislocation"
   ],
   "date": "2026-12-25",
+  "updated": "2026-12-27",
   "author": "Dr. Sumit Anand",
   "reviewed": "2026-12-25",
   "art": "knee",
@@ -113,7 +114,7 @@ export const post: Post = {
     },
     {
       "t": "p",
-      "x": "Several procedures exist, and surgery is individual. They include removing or fixing a loose fragment, often by keyhole surgery, reconstructing the MPFL with a tendon graft, tightening or releasing soft tissue and, in selected people, realigning the bone. The practice lists arthroscopy and sports injury care. If you need a procedure that is not offered, ask whether referral would suit you."
+      "x": "Several procedures exist, and surgery is individual. They include removing or fixing a loose fragment, often by keyhole surgery, reconstructing the MPFL with a tendon graft, tightening or releasing soft tissue and, in selected people, realigning the bone. Dr. Anand offers arthroscopy and sports injury care. If you need a procedure that is not offered, ask whether referral would suit you."
     },
     {
       "t": "h2",
@@ -165,7 +166,9 @@ export const post: Post = {
       "a": "Your doctor may advise a support for a short time or for sport, which can improve confidence and protect the knee. It does not replace strengthening, and it does not change the shape of the bone. Follow your surgeon's advice about when and for how long."
     }
   ],
-  "refs": [],
+  "refs": [
+    "American Academy of Orthopaedic Surgeons, OrthoInfo. [Unstable Kneecap](https://orthoinfo.aaos.org/en/diseases--conditions/unstable-kneecap)"
+  ],
   "related": [
     {
       "t": "Knee Pain in Active People: Runner's Knee, Jumper's Knee, ITB Syndrome and Kneecap Problems",

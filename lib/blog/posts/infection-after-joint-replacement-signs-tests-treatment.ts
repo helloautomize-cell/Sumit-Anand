@@ -16,6 +16,7 @@ export const post: Post = {
     "two-stage revision infection"
   ],
   "date": "2026-12-20",
+  "updated": "2026-12-27",
   "author": "Dr. Sumit Anand",
   "reviewed": "2026-12-20",
   "art": "knee",
@@ -179,7 +180,9 @@ export const post: Post = {
       "a": "Please see your doctor first. Antibiotics taken before joint fluid or tissue samples are collected can hide the organism and make diagnosis and treatment harder. Urgent signs such as fever with a hot swollen joint need same-day assessment."
     }
   ],
-  "refs": [],
+  "refs": [
+    "American Academy of Orthopaedic Surgeons, OrthoInfo. [Infection After Joint Replacement](https://orthoinfo.aaos.org/en/diseases--conditions/joint-replacement-infection/)"
+  ],
   "related": [
     {
       "t": "Revision Joint Replacement: Why Implants Fail and How Redo Surgery Works",

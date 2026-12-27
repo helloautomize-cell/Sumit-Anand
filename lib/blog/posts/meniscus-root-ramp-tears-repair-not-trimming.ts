@@ -16,6 +16,7 @@ export const post: Post = {
     "hidden meniscus tear"
   ],
   "date": "2026-12-23",
+  "updated": "2026-12-27",
   "author": "Dr. Sumit Anand",
   "reviewed": "2026-12-23",
   "art": "knee",
@@ -170,7 +171,9 @@ export const post: Post = {
       "a": "Often. Trimming a root tear does not restore the meniscus's function, whereas repair aims to. Repair is more likely to help when the cartilage is still in good condition. Your surgeon decides based on your knee, age and activity."
     }
   ],
-  "refs": [],
+  "refs": [
+    "American Academy of Orthopaedic Surgeons, OrthoInfo. [Meniscus Repair](https://orthoinfo.aaos.org/en/treatment/meniscus-repair/)"
+  ],
   "related": [
     {
       "t": "Meniscus and Cartilage Damage in the Knee: Repair, Trim or Treat Without Surgery",

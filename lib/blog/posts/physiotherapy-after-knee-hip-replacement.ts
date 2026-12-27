@@ -16,13 +16,14 @@ export const post: Post = {
     "walking after joint replacement"
   ],
   "date": "2026-12-11",
+  "updated": "2026-12-27",
   "author": "Dr. Sumit Anand",
   "reviewed": "2026-12-11",
   "art": "knee",
   "icon": "recovery",
   "summary": [
     "Physiotherapy turns a new joint into a working one, and daily effort matters more than any single session.",
-    "In Dr. Anand's usual plan, most people stand on day one, go home at about three to four days, walk unsupported at about six weeks and return to usual daily life at about three months.",
+    "In Dr. Anand's usual plan, most people walk within a few hours to a day, start stairs around day two, go home at about three to four days, walk unsupported at about six weeks and return to usual daily life at about three months.",
     "Recovery continues for up to a year, and timelines vary from person to person.",
     "Fever, wound leakage, a hot red joint, calf swelling or breathlessness needs urgent assessment."
   ],
@@ -39,7 +40,7 @@ export const post: Post = {
     },
     {
       "t": "p",
-      "x": "Physiotherapy after knee or hip replacement helps you walk safely, regain movement, rebuild muscle strength and return to daily activities, and it is guided by your treating team. In Dr. Anand's usual plan most people stand on the first day, go home at about three to four days, are walking without support at around six weeks, and are back to usual daily life by about three months, with improvement continuing for up to a year. Timelines vary from person to person, and your physiotherapist should prescribe and progress the exercises for your own joint."
+      "x": "Physiotherapy after knee or hip replacement helps you walk safely, regain movement, rebuild muscle strength and return to daily activities, and it is guided by your treating team. In Dr. Anand's usual plan most people walk within a few hours to a day, start stairs around day two, go home at about three to four days, are walking without support at around six weeks, and are back to usual daily life by about three months, with improvement continuing for up to a year. Timelines vary from person to person, and your physiotherapist should prescribe and progress the exercises for your own joint."
     },
     {
       "t": "h2",
@@ -61,7 +62,7 @@ export const post: Post = {
     },
     {
       "t": "p",
-      "x": "In the hospital, rehabilitation starts early. In Dr. Anand's usual plan, patients stand and take a few steps with a walker on the first day after knee replacement, and on day zero or one after hip replacement, with a physiotherapist guiding them. Early walking helps circulation, lowers the risk of blood clots and restores confidence. Physiotherapists also teach safe ways to get in and out of bed, use the toilet, manage a few stairs and dress. Before discharge, you should be able to walk safely with the walker, manage a few stairs if your home needs them, and use the toilet and dress with any aids."
+      "x": "In the hospital, rehabilitation starts early. In Dr. Anand's usual plan, patients walk with a walker within a few hours to a day after knee or hip replacement, and practise stairs from about day two, with a physiotherapist guiding them. Early walking helps circulation, lowers the risk of blood clots and restores confidence. Physiotherapists also teach safe ways to get in and out of bed, use the toilet, manage a few stairs and dress. Before discharge, you should be able to walk safely with the walker, manage a few stairs if your home needs them, and use the toilet and dress with any aids."
     },
     {
       "t": "p",
@@ -186,7 +187,7 @@ export const post: Post = {
     },
     {
       "t": "p",
-      "x": "Stiffness is the most common problem after knee replacement, and skipping exercises in the first six weeks is its most common cause. Dr. Anand's practice sets a bend of about 110 degrees or more by six weeks as the target. Climbing stairs needs about 90 degrees of bend and rising from a chair about 105 degrees, and most replaced knees reach about 110 to 125 degrees. See a doctor if the bend is under 90 degrees by three weeks, or if pain is increasing instead of settling. If bending is still under 90 degrees at six to eight weeks, a gentle manipulation under anaesthesia may be suggested. The earlier a stiff knee is treated, the better it usually responds."
+      "x": "Stiffness is the most common problem after knee replacement, and skipping exercises in the first six weeks is its most common cause. Dr. Anand sets a bend of about 110 degrees or more by six weeks as the target. Climbing stairs needs about 90 degrees of bend and rising from a chair about 105 degrees, and most replaced knees reach about 110 to 125 degrees. See a doctor if the bend is under 90 degrees by three weeks, or if pain is increasing instead of settling. If bending is still under 90 degrees at six to eight weeks, a gentle manipulation under anaesthesia may be suggested. The earlier a stiff knee is treated, the better it usually responds."
     },
     {
       "t": "h2",
@@ -246,7 +247,7 @@ export const post: Post = {
     },
     {
       "t": "p",
-      "x": "A raised toilet seat or a commode with arms makes sitting and standing easier, especially in the first weeks. Dr. Anand's practice advises avoiding the Indian-style squatting toilet after knee replacement, because deep squatting strains the new knee. If you only have that type at home, ask your team about adaptations before surgery."
+      "x": "A raised toilet seat or a commode with arms makes sitting and standing easier, especially in the first weeks. Dr. Anand advises avoiding the Indian-style squatting toilet after knee replacement, because deep squatting strains the new knee. If you only have that type at home, ask your team about adaptations before surgery."
     },
     {
       "t": "h3",
@@ -310,7 +311,7 @@ export const post: Post = {
     },
     {
       "t": "p",
-      "x": "Most people see their surgeon at planned intervals, and X-rays are used to check the implant over the years. Regular follow-up matters, because wear or loosening can develop quietly. Keep up with walking, light strengthening and a healthy weight, which protect both the joint and your overall health. High-impact activities such as running, jumping and contact sport are generally not advised after joint replacement, and Dr. Anand's practice explains which activities suit your joint."
+      "x": "Most people see their surgeon at planned intervals, and X-rays are used to check the implant over the years. Regular follow-up matters, because wear or loosening can develop quietly. Keep up with walking, light strengthening and a healthy weight, which protect both the joint and your overall health. High-impact activities such as running, jumping and contact sport are generally not advised after joint replacement, and Dr. Anand explains which activities suit your joint."
     },
     {
       "t": "h2",
@@ -387,7 +388,12 @@ export const post: Post = {
       "a": "Fever, wound leakage, spreading redness or heat, a hot swollen joint, calf pain or swelling, sudden breathlessness, a fall onto the joint or a joint that suddenly gives way need urgent assessment. In India, call 108 or 112 or go to the nearest hospital emergency department."
     }
   ],
-  "refs": [],
+  "refs": [
+    "American Academy of Orthopaedic Surgeons, OrthoInfo. [Total Knee Replacement Exercise Guide](https://orthoinfo.aaos.org/en/recovery/total-knee-replacement-exercise-guide/)",
+    "American Academy of Orthopaedic Surgeons, OrthoInfo. [Activities After Total Knee Replacement](https://orthoinfo.aaos.org/en/recovery/activities-after-knee-replacement/)",
+    "American Academy of Orthopaedic Surgeons, OrthoInfo. [Activities After Total Hip Replacement](https://orthoinfo.aaos.org/en/recovery/activities-after-hip-replacement/)",
+    "National Institute for Health and Care Excellence. [Joint replacement (primary): hip, knee and shoulder (NG157)](https://www.nice.org.uk/guidance/ng157). 2020."
+  ],
   "related": [
     {
       "t": "Swelling, Numbness, Warmth and Clicking After Knee Replacement",

@@ -16,6 +16,7 @@ export const post: Post = {
     "when can I drive after surgery"
   ],
   "date": "2026-12-12",
+  "updated": "2026-12-27",
   "author": "Dr. Sumit Anand",
   "reviewed": "2026-12-12",
   "art": "knee",
@@ -39,7 +40,7 @@ export const post: Post = {
     },
     {
       "t": "p",
-      "x": "In Dr. Anand's usual plan, most people can drive an automatic car from about six weeks, once the joint bends comfortably, strong painkillers have stopped and braking is firm. Stairs are usually managed one step at a time before discharge and become easier over weeks. Desk work often restarts at four to six weeks and physical work at about three months. Intimacy usually resumes when it is comfortable, with positions that respect any hip precautions. Always check with your surgeon."
+      "x": "In Dr. Anand's usual plan, most people can drive an automatic car from about six weeks, once the joint bends comfortably, strong painkillers have stopped and braking is firm. Stairs are usually started around day two, one step at a time, and become easier over weeks. Desk work often restarts at four to six weeks and physical work at about three months. Intimacy usually resumes when it is comfortable, with positions that respect any hip precautions. Always check with your surgeon."
     },
     {
       "t": "h2",
@@ -48,7 +49,7 @@ export const post: Post = {
     },
     {
       "t": "p",
-      "x": "Dr. Anand's practice lists driving an automatic car at around six weeks after knee replacement, provided you can bend the knee comfortably, you have stopped strong pain medicines and you can brake firmly. After hip replacement, driving usually resumes at about six weeks too, once firm braking is possible. The right leg matters most. Never drive while taking sedating medicines."
+      "x": "Driving an automatic car usually resumes at around six weeks after knee replacement, provided you can bend the knee comfortably, you have stopped strong pain medicines and you can brake firmly. After hip replacement, driving usually resumes at about six weeks too, once firm braking is possible. The right leg matters most. Never drive while taking sedating medicines."
     },
     {
       "t": "h2",
@@ -57,7 +58,7 @@ export const post: Post = {
     },
     {
       "t": "p",
-      "x": "The standard method is to go up with the stronger leg first and down with the operated leg first, one step at a time, holding the rail. Before leaving hospital you are usually asked to manage a few stairs under a physiotherapist's eye. Dr. Anand notes that climbing stairs needs the knee to bend to about 90 degrees, and rising from a chair needs about 105 degrees. Most replaced knees bend to about 110 to 125 degrees. Stairs usually become much easier over the first six weeks, and most are manageable by then."
+      "x": "The standard method is to go up with the stronger leg first and down with the operated leg first, one step at a time, holding the rail. From about the second day you are usually asked to manage a few stairs under a physiotherapist's eye. Dr. Anand notes that climbing stairs needs the knee to bend to about 90 degrees, and rising from a chair needs about 105 degrees. Most replaced knees bend to about 110 to 125 degrees. Stairs usually become much easier over the first six weeks, and most are manageable by then."
     },
     {
       "t": "h2",
@@ -122,7 +123,7 @@ export const post: Post = {
     },
     {
       "q": "How soon can I climb stairs after joint replacement?",
-      "a": "You are usually asked to manage a few stairs, one at a time with a rail, before leaving hospital. Dr. Anand notes that most stairs become manageable by about six weeks. Go up with the stronger leg first and down with the operated leg first."
+      "a": "Stair practice usually starts around the second day, one step at a time with a rail, before you go home at about three to four days. Dr. Anand notes that most stairs become manageable by about six weeks. Go up with the stronger leg first and down with the operated leg first."
     },
     {
       "q": "When can I return to work after knee or hip replacement?",
@@ -133,7 +134,10 @@ export const post: Post = {
       "a": "Most people resume when they are comfortable and pain-free. Avoid positions that breach your hip precautions, which usually apply for about six weeks, depending on the approach. A pillow between the knees and slow movements help. Ask your surgeon for advice on your own operation."
     }
   ],
-  "refs": [],
+  "refs": [
+    "American Academy of Orthopaedic Surgeons, OrthoInfo. [Activities After Total Knee Replacement](https://orthoinfo.aaos.org/en/recovery/activities-after-knee-replacement/)",
+    "American Academy of Orthopaedic Surgeons, OrthoInfo. [Activities After Total Hip Replacement](https://orthoinfo.aaos.org/en/recovery/activities-after-hip-replacement/)"
+  ],
   "related": [
     {
       "t": "Physiotherapy After Knee and Hip Replacement: Milestones and Daily Life",

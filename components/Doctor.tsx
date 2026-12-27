@@ -12,7 +12,7 @@ const stops: Stop[] = [
   { x: 548, y: 72, city: "Dresden, Germany", year: "Fellowship", title: "Carl Gustav Carus University Hospital", text: "Arthroplasty fellowship, with the daily X-ray conference that plans every case.", photo: "dresden-fellowship-certificate.webp", alt: "Receiving the fellowship certificate in Dresden", lx: "r" },
   { x: 519, y: 101, city: "Zurich, Switzerland", year: "2017", title: "Schulthess Klinik", text: "Revision arthroplasty fellowship at one of Europe's specialist orthopaedic hospitals.", photo: "schulthess-klinik-zurich.webp", alt: "Schulthess Klinik, Zurich", lx: "l" },
   { x: 896, y: 254, city: "Gurugram", year: "Today", title: "Miracle Apollo Spectra, Gurugram", text: "Knee and hip replacement, revision surgery and sports injuries. Before this, Paras Hospital, Gurugram, and Primus Hospital, New Delhi.", photo: "knee-replacement-surgery-team.webp", alt: "Dr. Anand operating with his surgical team", lx: "l" },
-  { x: 857, y: 150, city: "Tashkent, Uzbekistan", year: "Visiting", title: "Visiting orthopaedic OPD", text: "Regular OPDs at Almazmed Line, Tashkent, for knee, hip and sports injury consultations.", photo: "tashkent-opd-xray-consultation.webp", alt: "Explaining an X-ray to a patient in Tashkent", lx: "l" },
+  { x: 857, y: 150, city: "Tashkent, Uzbekistan", year: "Visiting", title: "Visiting orthopaedic OPD", text: "Regular OPDs in Tashkent for knee, hip and sports injury consultations.", photo: "tashkent-opd-xray-consultation.webp", alt: "Explaining an X-ray to a patient in Tashkent", lx: "l" },
 ];
 
 type Pin = { x: number; y: number; label: string; lx?: "l" | "r"; stopIndexes: number[] };

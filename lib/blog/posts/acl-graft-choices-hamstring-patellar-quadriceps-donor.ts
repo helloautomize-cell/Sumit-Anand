@@ -16,6 +16,7 @@ export const post: Post = {
     "best graft for ACL reconstruction"
   ],
   "date": "2026-12-23",
+  "updated": "2026-12-27",
   "author": "Dr. Sumit Anand",
   "reviewed": "2026-12-23",
   "art": "sport",
@@ -99,7 +100,7 @@ export const post: Post = {
     },
     {
       "t": "p",
-      "x": "Studies comparing grafts show that each can give good stability and return to sport when done well, with differences mostly in the donor site and in the risk of the graft failing in certain groups. The honest answer is that no graft is best for everyone. Dr. Anand's practice does not promote a single option and discusses the choice at the consultation."
+      "x": "Studies comparing grafts show that each can give good stability and return to sport when done well, with differences mostly in the donor site and in the risk of the graft failing in certain groups. The honest answer is that no graft is best for everyone. Dr. Anand does not promote a single option and discusses the choice at the consultation."
     },
     {
       "t": "h2",
@@ -166,7 +167,9 @@ export const post: Post = {
       "a": "Not always. A graft used in the first operation may be unavailable, so a different tendon or the other leg may be used. Revision surgery is more complex and the plan depends on why the first graft failed."
     }
   ],
-  "refs": [],
+  "refs": [
+    "American Academy of Orthopaedic Surgeons, OrthoInfo. [ACL Injury: Does It Require Surgery?](https://orthoinfo.aaos.org/en/treatment/acl-injury-does-it-require-surgery/)"
+  ],
   "related": [
     {
       "t": "Knee Ligament Injuries: ACL, PCL, MCL and LCL Explained",

@@ -16,6 +16,7 @@ export const post: Post = {
     "normal recovery knee replacement 6 months"
   ],
   "date": "2026-12-11",
+  "updated": "2026-12-27",
   "author": "Dr. Sumit Anand",
   "reviewed": "2026-12-11",
   "art": "knee",
@@ -110,7 +111,7 @@ export const post: Post = {
     },
     {
       "t": "p",
-      "x": "Dr. Anand's practice sets a bend of about 110 degrees by six weeks as a target and advises seeing a doctor if the bend is under 90 degrees by three weeks, or if pain is increasing instead of settling. Skipping exercises in the first six weeks is the most common cause of a stiff knee, so daily physiotherapy matters."
+      "x": "Dr. Anand sets a bend of about 110 degrees by six weeks as a target and advises seeing a doctor if the bend is under 90 degrees by three weeks, or if pain is increasing instead of settling. Skipping exercises in the first six weeks is the most common cause of a stiff knee, so daily physiotherapy matters."
     },
     {
       "t": "h2",
@@ -159,7 +160,11 @@ export const post: Post = {
       "a": "Worry if swelling is steadily increasing, the knee is hot and red, you have fever, the wound leaks, or one calf is swollen and painful. These need urgent assessment. In India, call 108 or 112 or go to the nearest emergency department."
     }
   ],
-  "refs": [],
+  "refs": [
+    "American Academy of Orthopaedic Surgeons, OrthoInfo. [Activities After Total Knee Replacement](https://orthoinfo.aaos.org/en/recovery/activities-after-knee-replacement/)",
+    "American Academy of Orthopaedic Surgeons, OrthoInfo. [Total Knee Replacement](https://orthoinfo.aaos.org/en/treatment/total-knee-replacement)",
+    "American Academy of Orthopaedic Surgeons, OrthoInfo. [Deep Vein Thrombosis](https://orthoinfo.aaos.org/en/diseases--conditions/deep-vein-thrombosis/)"
+  ],
   "related": [
     {
       "t": "Physiotherapy After Knee and Hip Replacement: Milestones and Daily Life",

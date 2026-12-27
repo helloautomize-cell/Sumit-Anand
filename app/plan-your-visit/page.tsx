@@ -60,7 +60,7 @@ const surgery = [
   { n: "02", t: "Physician review", d: "Diabetes, blood pressure, heart and lung conditions are reviewed and optimised before surgery, which lowers risks." },
   { n: "03", t: "Insurance approval", d: "For cashless insurance, the hospital's insurance desk sends a pre-authorisation request to your insurer or TPA." },
   { n: "04", t: "Admission day", d: "You are admitted on the day of surgery or the evening before, with clear fasting instructions." },
-  { n: "05", t: "Going home", d: "Most people go home within a few days after joint replacement, and the same day after many keyhole procedures." },
+  { n: "05", t: "Going home", d: "Most people go home in 3 to 4 days after a knee or hip replacement, and the same day after many keyhole procedures." },
 ];
 
 const money = [

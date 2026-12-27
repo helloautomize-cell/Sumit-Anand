@@ -16,6 +16,7 @@ export const post: Post = {
     "side of hip pain walking"
   ],
   "date": "2026-12-20",
+  "updated": "2026-12-27",
   "author": "Dr. Sumit Anand",
   "reviewed": "2026-12-20",
   "art": "hip",
@@ -93,7 +94,7 @@ export const post: Post = {
     },
     {
       "t": "p",
-      "x": "The diagnosis is mostly from the history and examination: pain on pressing the bony point, pain on standing on one leg for a short time and pain when resisting hip movement. A standing X-ray of the hips looks for arthritis, which may be the true source or may be present alongside. An MRI is requested only when it could change the plan, for example if a significant tendon tear is suspected or the diagnosis is unclear. Dr. Anand's practice requests tests when they could change the plan."
+      "x": "The diagnosis is mostly from the history and examination: pain on pressing the bony point, pain on standing on one leg for a short time and pain when resisting hip movement. A standing X-ray of the hips looks for arthritis, which may be the true source or may be present alongside. An MRI is requested only when it could change the plan, for example if a significant tendon tear is suspected or the diagnosis is unclear. Dr. Anand requests tests when they could change the plan."
     },
     {
       "t": "h2",
@@ -163,7 +164,10 @@ export const post: Post = {
       "a": "Rarely. Surgery is considered for a significant tendon tear that has not responded to months of proper treatment. Most people improve without it. Ask whether surgery of this kind is offered or whether referral to a specialist would suit you."
     }
   ],
-  "refs": [],
+  "refs": [
+    "American Academy of Orthopaedic Surgeons, OrthoInfo. [Hip Bursitis](https://orthoinfo.aaos.org/en/diseases--conditions/hip-bursitis/)",
+    "American Academy of Orthopaedic Surgeons, OrthoInfo. [Snapping Hip](https://orthoinfo.aaos.org/en/diseases--conditions/snapping-hip/)"
+  ],
   "related": [
     {
       "t": "Hip and Groin Pain in Adults: Causes Beyond Arthritis Explained",

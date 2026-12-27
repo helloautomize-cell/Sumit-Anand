@@ -16,6 +16,7 @@ export const post: Post = {
     "muscle-sparing hip replacement"
   ],
   "date": "2026-12-14",
+  "updated": "2026-12-27",
   "author": "Dr. Sumit Anand",
   "reviewed": "2026-12-14",
   "art": "hip",
@@ -76,6 +77,30 @@ export const post: Post = {
     {
       "t": "p",
       "x": "The anterior approach reaches the hip from the front, working between muscles, and often through a shorter incision. Some surgeons use a special table. Proponents describe less muscle disturbance and fewer early precautions, and some people notice faster early walking. Possible downsides include numbness or tingling over the outer thigh from a skin nerve, difficulty seeing the thigh bone and a learning curve for the surgeon. It is one of several sound routes rather than a universally better option, and long-term results are similar across approaches."
+    },
+    {
+      "t": "h3",
+      "x": "Why is the direct anterior approach in demand?"
+    },
+    {
+      "t": "p",
+      "x": "The attraction is that the surgeon works between muscles rather than through them. When randomised trials are pooled, the direct anterior approach shows faster early recovery and a slightly shorter hospital stay than the posterior approach, and some analyses also report less early pain. These gains are real but modest, and they narrow over the following weeks to months."
+    },
+    {
+      "t": "h3",
+      "x": "What are the trade-offs of the direct anterior approach?"
+    },
+    {
+      "t": "p",
+      "x": "The operation usually takes longer. Numbness over the outer thigh, from irritation of a small skin nerve (the lateral femoral cutaneous nerve), is clearly more common. Some pooled studies also report more fractures of the thigh bone during surgery, and there is a learning curve for the surgeon. Rates of dislocation were similar in a pooled analysis of randomised trials."
+    },
+    {
+      "t": "h3",
+      "x": "Who may suit it?"
+    },
+    {
+      "t": "p",
+      "x": "Many first-time hip replacements can be done from the front, but body shape, bone strength, earlier hip surgery or metalwork and unusual anatomy can make another route safer. The decision is made hip by hip at the consultation. Details of the operation are on the [total hip replacement page](/treatments/total-hip-replacement/#anterior-approach)."
     },
     {
       "t": "h2",
@@ -157,7 +182,12 @@ export const post: Post = {
       "a": "The approach is chosen after examining your hip and X-rays. Dr. Anand explains which route he recommends and why at consultation. The incision is usually about 10 to 15 cm on the side or back of the hip."
     }
   ],
-  "refs": [],
+  "refs": [
+    "Ang JJM, Onggo JR, Stokes CM, Ambikaipalan A. Comparing direct anterior approach versus posterior approach or lateral approach in total hip arthroplasty: a systematic review and meta-analysis. Eur J Orthop Surg Traumatol. 2023;33:2773-2792. [Link](https://doi.org/10.1007/s00590-023-03528-8)",
+    "Yang XT, et al. Direct anterior approach versus posterolateral approach in total hip arthroplasty: a meta-analysis of randomized controlled trials. Orthop Surg. 2020;12(4):1065-1073. [Full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC7454221/)",
+    "Meta-analysis of the direct anterior and posterior approaches for total hip arthroplasty. [Full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC11315513/)",
+    "American Academy of Orthopaedic Surgeons, OrthoInfo. [Total Hip Replacement](https://orthoinfo.aaos.org/en/treatment/total-hip-replacement/)"
+  ],
   "related": [
     {
       "t": "Total Hip Replacement: Approaches, Implants, Recovery and Results",

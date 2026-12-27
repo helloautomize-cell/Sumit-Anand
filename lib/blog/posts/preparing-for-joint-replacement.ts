@@ -10,6 +10,7 @@ export const post: Post = {
   category: "Before surgery",
   tags: ["Knee replacement", "Hip replacement", "Recovery", "Home safety"],
   date: "2026-12-04",
+  updated: "2026-12-27",
   author: "Dr. Sumit Anand",
   reviewed: "2026-12-04",
   hero: { label: "Older couple setting up a raised chair and walker at home before surgery" },
@@ -170,7 +171,7 @@ export const post: Post = {
     { t: "p", x: "Ask the hospital for a written estimate that lists the package inclusions: room, implant, theatre and anaesthesia, medicines, tests, physiotherapy in hospital and the number of nights. Keep a folder with your ID, insurance card, policy copy, previous reports, X-rays and MRI, the estimate and the list of medicines. Our answer on [what knee replacement costs in Gurugram](/answers/knee-replacement-cost-gurugram/) explains what makes up the bill." },
 
     { t: "h2", id: "bag", kicker: "Pack", x: "The hospital bag" },
-    { t: "p", x: "Most people stay three to five nights after a knee or hip replacement. Pack light, but pack the things that make a ward feel easier." },
+    { t: "p", x: "Most people walk within a few hours to a day, start stairs around day two and go home in three to four days after a knee or hip replacement. Pack light, but pack the things that make a ward feel easier." },
     { t: "ul", items: [
       "The folder of documents, reports and X-rays, plus the medicine list.",
       "All your regular medicines in their original strips, enough for the stay.",

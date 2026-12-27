@@ -16,12 +16,13 @@ export const post: Post = {
     "leg feels longer after hip surgery"
   ],
   "date": "2026-12-16",
+  "updated": "2026-12-27",
   "author": "Dr. Sumit Anand",
   "reviewed": "2026-12-16",
   "art": "hip",
   "icon": "postures",
   "summary": [
-    "Dr. Anand's practice aims for equal leg length and a stable hip, and small differences are usually unnoticed.",
+    "Dr. Anand aims for equal leg length and a stable hip, and small differences are usually unnoticed.",
     "A feeling of a longer leg is common early and often settles as muscles and the pelvis adjust.",
     "A limp is usually due to weak muscles and improves with physiotherapy.",
     "A shoe raise is used only occasionally and after assessment."
@@ -39,7 +40,7 @@ export const post: Post = {
     },
     {
       "t": "p",
-      "x": "Dr. Anand's practice aims for equal leg length and a stable hip, planned on the X-ray and checked during surgery. Small differences can occur and are usually unnoticed, and a feeling of a longer leg is common early on because the hip, pelvis and muscles are adjusting. A limp is often due to weak hip muscles and improves with physiotherapy. A shoe raise is occasionally used. If the difference is bothering you months later, or comes with pain, ask your surgeon for assessment."
+      "x": "Dr. Anand aims for equal leg length and a stable hip, planned on the X-ray and checked during surgery. Small differences can occur and are usually unnoticed, and a feeling of a longer leg is common early on because the hip, pelvis and muscles are adjusting. A limp is often due to weak hip muscles and improves with physiotherapy. A shoe raise is occasionally used. If the difference is bothering you months later, or comes with pain, ask your surgeon for assessment."
     },
     {
       "t": "h2",
@@ -153,7 +154,10 @@ export const post: Post = {
       "a": "Often a shoe raise is enough. Surgery to correct leg length is rarely needed and is considered only after a full assessment and a proper trial of rehabilitation. Your surgeon will explain the options if a significant difference causes problems."
     }
   ],
-  "refs": [],
+  "refs": [
+    "American Academy of Orthopaedic Surgeons, OrthoInfo. [Total Hip Replacement](https://orthoinfo.aaos.org/en/treatment/total-hip-replacement/)",
+    "American Academy of Orthopaedic Surgeons, OrthoInfo. [Activities After Total Hip Replacement](https://orthoinfo.aaos.org/en/recovery/activities-after-hip-replacement/)"
+  ],
   "related": [
     {
       "t": "Total Hip Replacement: Approaches, Implants, Recovery and Results",

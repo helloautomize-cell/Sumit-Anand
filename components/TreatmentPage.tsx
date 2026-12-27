@@ -124,6 +124,14 @@ const blocks: Record<Block, (d: Tx) => React.ReactNode> = {
       </div>
     </section>
   ),
+  front: (d) => d.front && (
+    <section className="sec pk-what" id="anterior-approach" key="front">
+      <div className="wrap pk-what-grid">
+        <div className="pk-what-l" data-reveal><p className="label">{d.front.label}</p><h2 className="h2">{acc(d.front.head)}</h2></div>
+        <div className="pk-what-r" data-reveal>{d.front.paras.map((p, i) => <p key={i} className={i ? "" : "pk-drop"}>{p}</p>)}</div>
+      </div>
+    </section>
+  ),
   explore: (d) => d.explore && (
     <section className="sec pk-parts" id="parts" key="explore">
       <div className="wrap">

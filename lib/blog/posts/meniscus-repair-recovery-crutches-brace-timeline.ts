@@ -16,6 +16,7 @@ export const post: Post = {
     "return to sport after meniscus repair"
   ],
   "date": "2026-12-24",
+  "updated": "2026-12-27",
   "author": "Dr. Sumit Anand",
   "reviewed": "2026-12-24",
   "art": "knee",
@@ -94,7 +95,7 @@ export const post: Post = {
     },
     {
       "t": "p",
-      "x": "Your physiotherapist gives the exercises, and this article does not provide a programme. In general terms:"
+      "x": "Your physiotherapist gives the exercises. In general terms:"
     },
     {
       "t": "ol",
@@ -169,7 +170,9 @@ export const post: Post = {
       "a": "Returning pain, swelling, catching, clicking or locking after an initial improvement may suggest the repair has not healed. Contact your surgeon, who will examine the knee and may arrange an MRI. Do not wait for your next review."
     }
   ],
-  "refs": [],
+  "refs": [
+    "American Academy of Orthopaedic Surgeons, OrthoInfo. [Meniscus Repair](https://orthoinfo.aaos.org/en/treatment/meniscus-repair/)"
+  ],
   "related": [
     {
       "t": "Meniscus and Cartilage Damage in the Knee: Repair, Trim or Treat Without Surgery",

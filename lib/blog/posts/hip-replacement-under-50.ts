@@ -16,6 +16,7 @@ export const post: Post = {
     "second opinion hip replacement"
   ],
   "date": "2026-12-17",
+  "updated": "2026-12-27",
   "author": "Dr. Sumit Anand",
   "reviewed": "2026-12-17",
   "art": "hip",
@@ -49,7 +50,7 @@ export const post: Post = {
     {
       "t": "ul",
       "items": [
-        "**Avascular necrosis (AVN):** the ball of the hip loses its blood supply and collapses. Dr. Anand's practice lists it as common in adults aged about 25 to 50, with high-dose steroid use (including steroid-containing \"desi\" medicines), heavy alcohol use and sickle cell disease as risk factors.",
+        "**Avascular necrosis (AVN):** the ball of the hip loses its blood supply and collapses. Dr. Anand lists it as common in adults aged about 25 to 50, with high-dose steroid use (including steroid-containing \"desi\" medicines), heavy alcohol use and sickle cell disease as risk factors.",
         "**Childhood hip problems:** such as a shallow socket, which strains the joint over decades.",
         "**Inflammatory arthritis:** rheumatoid arthritis or ankylosing spondylitis.",
         "**Past injury:** an old fracture or dislocation of the hip."
@@ -84,7 +85,7 @@ export const post: Post = {
     },
     {
       "t": "p",
-      "x": "Not if the hip is badly damaged and daily life is limited. The aim is to choose the right time, after non-surgical measures have been tried properly, and after a full discussion. Dr. Anand's practice suggests a second opinion before joint replacement for younger patients, and it is a reasonable step."
+      "x": "Not if the hip is badly damaged and daily life is limited. The aim is to choose the right time, after non-surgical measures have been tried properly, and after a full discussion. Dr. Anand suggests a second opinion before joint replacement for younger patients, and it is a reasonable step."
     },
     {
       "t": "h2",
@@ -139,7 +140,7 @@ export const post: Post = {
     },
     {
       "q": "Should I get a second opinion before hip replacement?",
-      "a": "Yes, it is reasonable, particularly for younger patients. Dr. Anand's practice suggests one before joint replacement for younger patients. Bring all X-rays and reports, ask about alternatives and take your time. You do not have to decide on the day of a consultation."
+      "a": "Yes, it is reasonable, particularly for younger patients. Dr. Anand suggests one before joint replacement for younger patients. Bring all X-rays and reports, ask about alternatives and take your time. You do not have to decide on the day of a consultation."
     }
   ],
   "refs": [

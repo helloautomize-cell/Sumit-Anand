@@ -18,6 +18,7 @@ export const post: Post = {
     "knee MRI meniscus"
   ],
   "date": "2026-12-24",
+  "updated": "2026-12-27",
   "author": "Dr. Sumit Anand",
   "reviewed": "2026-12-24",
   "art": "knee",
@@ -191,7 +192,7 @@ export const post: Post = {
     },
     {
       "t": "p",
-      "x": "No. Dr. Anand's practice states that not every meniscus tear needs surgery, and that some are repaired, some trimmed and some treated with exercise, depending on the tear type, location, symptoms and age. A reasonable approach:"
+      "x": "No. Not every meniscus tear needs surgery, and some are repaired, some trimmed and some treated with exercise, depending on the tear type, location, symptoms and age. A reasonable approach:"
     },
     {
       "t": "ul",
@@ -252,7 +253,7 @@ export const post: Post = {
     },
     {
       "t": "p",
-      "x": "It can help a repairable or mechanically troublesome meniscus tear, loose fragments, some cartilage flaps and certain ligament and kneecap problems. It does not help every painful knee, particularly one with advanced arthritis, where washing out or trimming brings little lasting benefit. This is why Dr. Anand's practice does not recommend keyhole surgery for every knee with pain."
+      "x": "It can help a repairable or mechanically troublesome meniscus tear, loose fragments, some cartilage flaps and certain ligament and kneecap problems. It does not help every painful knee, particularly one with advanced arthritis, where washing out or trimming brings little lasting benefit. This is why Dr. Anand does not recommend keyhole surgery for every knee with pain."
     },
     {
       "t": "h2",
@@ -263,7 +264,7 @@ export const post: Post = {
       "t": "ul",
       "items": [
         "**Education and reassurance:** many tears and cartilage changes are present in painless knees, and a scan finding is not always the cause of pain.",
-        "**Exercise-based physiotherapy:** strengthening the thigh and hip muscles and retraining control often reduces symptoms. Your physiotherapist provides the exercises, and this article does not give a programme.",
+        "**Exercise-based physiotherapy:** strengthening the thigh and hip muscles and retraining control often reduces symptoms. Your physiotherapist provides the exercises.",
         "**Activity modification:** reducing deep squatting, twisting and impact for a period.",
         "**Weight management:** reduces load across the knee.",
         "**Pain relief:** medicines and other measures chosen with a doctor.",
@@ -357,7 +358,7 @@ export const post: Post = {
     },
     {
       "t": "p",
-      "x": "Recovery depends on whether the meniscus was trimmed or repaired and on the associated procedures. After trimming, most people walk soon, and return to normal activity within weeks, depending on pain, swelling and work. After repair, the knee is protected for longer, with limits on weight-bearing, bending and twisting while the tear heals, and sometimes a brace, as your surgeon directs. Return to sport takes months and depends on rehabilitation, healing, strength testing and the sport. Dr. Anand's practice states that rehabilitation and exercise are essential partners to surgery."
+      "x": "Recovery depends on whether the meniscus was trimmed or repaired and on the associated procedures. After trimming, most people walk soon, and return to normal activity within weeks, depending on pain, swelling and work. After repair, the knee is protected for longer, with limits on weight-bearing, bending and twisting while the tear heals, and sometimes a brace, as your surgeon directs. Return to sport takes months and depends on rehabilitation, healing, strength testing and the sport. Rehabilitation and exercise are essential partners to surgery."
     },
     {
       "t": "h2",
@@ -450,7 +451,7 @@ export const post: Post = {
   "faqs": [
     {
       "q": "Does every meniscus tear need surgery?",
-      "a": "No. Dr. Anand's practice states that some tears are repaired, some trimmed and some treated with exercise, depending on the tear type, location, symptoms and age. Many degenerative tears improve with physiotherapy. A locked knee or a repairable acute tear is more likely to need surgery."
+      "a": "No. Some tears are repaired, some trimmed and some treated with exercise, depending on the tear type, location, symptoms and age. Many degenerative tears improve with physiotherapy. A locked knee or a repairable acute tear is more likely to need surgery."
     },
     {
       "q": "What is the difference between meniscus repair and meniscectomy?",
@@ -481,7 +482,11 @@ export const post: Post = {
       "a": "It raises the lifetime chance of arthritis, particularly when much meniscus has been lost or the knee is unstable. Repair, where suitable, helps protect the joint. Strong muscles and healthy weight also help, but no treatment can promise arthritis will not develop."
     }
   ],
-  "refs": [],
+  "refs": [
+    "American Academy of Orthopaedic Surgeons, OrthoInfo. [Meniscus Repair](https://orthoinfo.aaos.org/en/treatment/meniscus-repair/)",
+    "American Academy of Orthopaedic Surgeons, OrthoInfo. [Articular Cartilage Restoration](https://orthoinfo.aaos.org/en/treatment/articular-cartilage-restoration/)",
+    "American Academy of Orthopaedic Surgeons, OrthoInfo. [Knee Arthroscopy](https://orthoinfo.aaos.org/en/treatment/knee-arthroscopy/)"
+  ],
   "related": [
     {
       "t": "Meniscus Root and Ramp Tears: Hidden Injuries That Need Repair",

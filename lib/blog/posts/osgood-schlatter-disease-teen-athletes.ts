@@ -16,6 +16,7 @@ export const post: Post = {
     "Osgood Schlatter treatment"
   ],
   "date": "2026-12-25",
+  "updated": "2026-12-27",
   "author": "Dr. Sumit Anand",
   "reviewed": "2026-12-25",
   "art": "sport",
@@ -91,7 +92,7 @@ export const post: Post = {
       "items": [
         "**Adjust the activity.** Most teenagers can keep playing, with less jumping and sprinting while pain is high. Swimming or cycling can fill the gap.",
         "**Rest during flare-ups,** then return gradually.",
-        "**Strength and flexibility** work guided by a physiotherapist. This article gives no exercises.",
+        "**Strength and flexibility** work guided by a physiotherapist.",
         "**Ice, short-term pain relief and a strap** over the tendon, as your doctor advises.",
         "**A shared plan** with the coach, especially around exams and tournaments."
       ]
@@ -164,7 +165,9 @@ export const post: Post = {
       "a": "No. It is a common, benign growth-related condition that does not damage the knee joint. Night pain, fever, a hot swollen knee, a limp that does not settle or a growing lump are different and need prompt review by a doctor."
     }
   ],
-  "refs": [],
+  "refs": [
+    "American Academy of Orthopaedic Surgeons, OrthoInfo. [Overuse Injuries in Children](https://orthoinfo.aaos.org/en/diseases--conditions/overuse-injuries-in-children/)"
+  ],
   "related": [
     {
       "t": "Knee Pain in Active People: Runner's Knee, Jumper's Knee, ITB Syndrome and Kneecap Problems",

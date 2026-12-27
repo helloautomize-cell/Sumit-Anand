@@ -16,6 +16,7 @@ export const post: Post = {
     "knee replacement discharge checklist"
   ],
   "date": "2026-12-13",
+  "updated": "2026-12-27",
   "author": "Dr. Sumit Anand",
   "reviewed": "2026-12-13",
   "art": "knee",
@@ -48,7 +49,7 @@ export const post: Post = {
     },
     {
       "t": "p",
-      "x": "Dr. Anand's practice sends people home at about three to four days, once they walk safely with the walker, manage a few stairs and use the toilet. Before leaving, make sure you have written instructions on wound care, pain relief, any blood-thinning medicine, your exercises, the review date and a number to call."
+      "x": "Dr. Anand sends people home at about three to four days, once they walk safely with the walker, manage a few stairs and use the toilet. Before leaving, make sure you have written instructions on wound care, pain relief, your aspirin or other blood thinner, your exercises, the review date and a number to call."
     },
     {
       "t": "h2",
@@ -66,7 +67,7 @@ export const post: Post = {
     },
     {
       "t": "p",
-      "x": "Dr. Anand's practice names ankle pumps, thigh tightening, heel slides, straight-leg raises and supported walking as early exercises, done three to four times a day. The goals are to straighten the knee fully, bend it steadily and strengthen the thigh. Do not skip them, because skipping exercises in the first six weeks is the most common cause of a stiff knee. Check the wound daily for redness, swelling, heat or leakage. Keep it dry unless you are told otherwise."
+      "x": "Dr. Anand names ankle pumps, thigh tightening, heel slides, straight-leg raises and supported walking as early exercises, done three to four times a day. The goals are to straighten the knee fully, bend it steadily and strengthen the thigh. Do not skip them, because skipping exercises in the first six weeks is the most common cause of a stiff knee. Check the wound daily for redness, swelling, heat or leakage. Keep it dry unless you are told otherwise."
     },
     {
       "t": "h2",
@@ -75,7 +76,7 @@ export const post: Post = {
     },
     {
       "t": "p",
-      "x": "Dr. Anand's practice expects a bend of about 90 degrees by about two weeks. Stitches or clips are usually removed at about day 12 to 15, and the physiotherapist progresses the exercises at the review. Move from the walker towards a stick only when your physiotherapist agrees, usually at three to four weeks."
+      "x": "Dr. Anand expects a bend of about 90 degrees by about two weeks. Stitches or clips are usually removed at about day 12 to 15, and the physiotherapist progresses the exercises at the review. Move from the walker towards a stick only when your physiotherapist agrees, usually at three to four weeks."
     },
     {
       "t": "h2",
@@ -136,7 +137,7 @@ export const post: Post = {
     },
     {
       "q": "How often should I do my knee exercises at home?",
-      "a": "Dr. Anand's practice advises home exercises three to four times a day in the early weeks, as set by your physiotherapist. Skipping exercises in the first six weeks is the most common cause of a stiff knee. Do not push through sharp or worsening pain."
+      "a": "Dr. Anand advises home exercises three to four times a day in the early weeks, as set by your physiotherapist. Skipping exercises in the first six weeks is the most common cause of a stiff knee. Do not push through sharp or worsening pain."
     },
     {
       "q": "Can I get the wound wet in the first two weeks?",
@@ -151,7 +152,11 @@ export const post: Post = {
       "a": "Wound leakage, redness or heat around the knee, fever, a swollen or painful calf, breathlessness, a fall onto the knee, or increasing pain need a same-day call or urgent assessment. In India, call 108 or 112 for emergencies. Do not wait for the next review if you are worried."
     }
   ],
-  "refs": [],
+  "refs": [
+    "American Academy of Orthopaedic Surgeons, OrthoInfo. [Activities After Total Knee Replacement](https://orthoinfo.aaos.org/en/recovery/activities-after-knee-replacement/)",
+    "American Academy of Orthopaedic Surgeons, OrthoInfo. [Total Knee Replacement Exercise Guide](https://orthoinfo.aaos.org/en/recovery/total-knee-replacement-exercise-guide/)",
+    "American Academy of Orthopaedic Surgeons, OrthoInfo. [Deep Vein Thrombosis](https://orthoinfo.aaos.org/en/diseases--conditions/deep-vein-thrombosis/)"
+  ],
   "related": [
     {
       "t": "Physiotherapy After Knee and Hip Replacement: Milestones and Daily Life",

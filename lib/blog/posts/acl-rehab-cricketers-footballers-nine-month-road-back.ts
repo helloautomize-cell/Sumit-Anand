@@ -16,6 +16,7 @@ export const post: Post = {
     "ACL rehab stages"
   ],
   "date": "2026-12-23",
+  "updated": "2026-12-27",
   "author": "Dr. Sumit Anand",
   "reviewed": "2026-12-23",
   "art": "sport",
@@ -100,7 +101,7 @@ export const post: Post = {
     },
     {
       "t": "p",
-      "x": "This article does not give exercises, sets or repetitions. Your physiotherapist provides them."
+      "x": "Your physiotherapist will set your exercises and repetitions."
     },
     {
       "t": "h2",

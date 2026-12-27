@@ -16,6 +16,7 @@ export const post: Post = {
     "implant card airport"
   ],
   "date": "2026-12-26",
+  "updated": "2026-12-27",
   "author": "Dr. Sumit Anand",
   "reviewed": "2026-12-26",
   "art": "prep",
@@ -63,7 +64,7 @@ export const post: Post = {
     },
     {
       "t": "p",
-      "x": "Follow your discharge advice. In general terms: move regularly (walk the aisle when allowed, move your ankles while seated, stop often on road trips), drink water, choose an aisle seat, wear compression stockings only if your surgeon advises, and take prescribed medicines as directed. This article gives no doses, and you should not start or stop any medicine without advice."
+      "x": "Follow your discharge advice. In general terms: move regularly (walk the aisle when allowed, move your ankles while seated, stop often on road trips), drink water, choose an aisle seat, use any mechanical calf pump your team has advised, and take aspirin or your other prescribed medicine as directed. This article gives no doses, and you should not start or stop any medicine without advice."
     },
     {
       "t": "h2",
@@ -167,10 +168,14 @@ export const post: Post = {
     },
     {
       "q": "How can I reduce the risk of blood clots on a long trip?",
-      "a": "Move regularly, walk the aisle when allowed, flex the ankles while seated, drink water, choose an aisle seat and follow any advice about stockings or medicines from your surgeon. Seek urgent care for a painful swollen calf, breathlessness or chest pain."
+      "a": "Move regularly, walk the aisle when allowed, flex the ankles while seated, drink water, choose an aisle seat and take aspirin or any other clot medicine exactly as your surgeon prescribed. Seek urgent care for a painful swollen calf, breathlessness or chest pain."
     }
   ],
-  "refs": [],
+  "refs": [
+    "American Academy of Orthopaedic Surgeons, OrthoInfo. [Deep Vein Thrombosis](https://orthoinfo.aaos.org/en/diseases--conditions/deep-vein-thrombosis/)",
+    "American Academy of Orthopaedic Surgeons, OrthoInfo. [Total Hip Replacement](https://orthoinfo.aaos.org/en/treatment/total-hip-replacement/)",
+    "Gainer J, Baker JF. [Aspirin for venous thromboembolism prophylaxis after hip and knee arthroplasty is not one-size-fits-all](https://www.aaos.org/aaosnow/2026/apr/clinical/clinical02/). AAOS Now, April 2026."
+  ],
   "related": [
     {
       "t": "Joint Replacement in India: Cashless Insurance, What the Estimate Covers, Hospital Stay and Medical Travel",

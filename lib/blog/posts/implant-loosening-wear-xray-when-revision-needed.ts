@@ -16,6 +16,7 @@ export const post: Post = {
     "when is revision surgery needed"
   ],
   "date": "2026-12-21",
+  "updated": "2026-12-27",
   "author": "Dr. Sumit Anand",
   "reviewed": "2026-12-21",
   "art": "knee",
@@ -172,7 +173,12 @@ export const post: Post = {
       "a": "Your surgeon advises, because the interval varies with the implant, how long it has been in and your symptoms. Regular follow-up lets problems be seen before symptoms start. Attend follow-up even when you feel well. Bring earlier films for comparison."
     }
   ],
-  "refs": [],
+  "refs": [
+    "American Academy of Orthopaedic Surgeons, OrthoInfo. [Revision Total Hip Replacement](https://orthoinfo.aaos.org/en/treatment/revision-total-hip-replacement/)",
+    "American Academy of Orthopaedic Surgeons, OrthoInfo. [Total Knee Replacement](https://orthoinfo.aaos.org/en/treatment/total-knee-replacement)",
+    "Evans JT, et al. How long does a hip replacement last? A systematic review and meta-analysis. Lancet. 2019;393:647-654.",
+    "Evans JT, et al. How long does a knee replacement last? A systematic review and meta-analysis. Lancet. 2019;393:655-663."
+  ],
   "related": [
     {
       "t": "Revision Joint Replacement: Why Implants Fail and How Redo Surgery Works",

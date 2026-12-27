@@ -16,6 +16,7 @@ export const post: Post = {
     "how long hip precautions last"
   ],
   "date": "2026-12-15",
+  "updated": "2026-12-27",
   "author": "Dr. Sumit Anand",
   "reviewed": "2026-12-15",
   "art": "hip",
@@ -168,7 +169,10 @@ export const post: Post = {
       "a": "It is usually put back in place, called reduction, without surgery, under sedation or anaesthesia. The team then reviews why it happened and may advise a brace or a longer period of precautions. Further surgery is rarely needed. A suspected dislocation needs emergency care first."
     }
   ],
-  "refs": [],
+  "refs": [
+    "American Academy of Orthopaedic Surgeons, OrthoInfo. [Activities After Total Hip Replacement](https://orthoinfo.aaos.org/en/recovery/activities-after-hip-replacement/)",
+    "American Academy of Orthopaedic Surgeons, OrthoInfo. [Total Hip Replacement](https://orthoinfo.aaos.org/en/treatment/total-hip-replacement/)"
+  ],
   "related": [
     {
       "t": "Total Hip Replacement: Approaches, Implants, Recovery and Results",

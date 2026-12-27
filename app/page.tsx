@@ -26,7 +26,7 @@ const training: Slide[] = [
   { src: "schulthess-klinik-zurich.webp", place: "Schulthess Klinik, Zurich, Switzerland", caption: "Revision arthroplasty fellowship", w: 1200, h: 900 },
   { src: "dresden-morning-conference.webp", place: "Carl Gustav Carus, Dresden, Germany", caption: "Daily X-ray conference with the arthroplasty team", w: 1200, h: 900 },
   { src: "englewood-fellowship-colleague.webp", place: "Englewood Hospital, New Jersey, USA", caption: "Between cases with a fellow surgeon", w: 1200, h: 900 },
-  { src: "tashkent-opd-xray-consultation.webp", place: "Almazmed Line, Tashkent", caption: "Explaining an X-ray at a visiting OPD in Uzbekistan", w: 1400, h: 1173 },
+  { src: "tashkent-opd-xray-consultation.webp", place: "Tashkent, Uzbekistan", caption: "Explaining an X-ray at a visiting OPD in Uzbekistan", w: 1400, h: 1173 },
 ];
 
 

@@ -16,6 +16,7 @@ export const post: Post = {
     "lateral knee pain runners"
   ],
   "date": "2026-12-25",
+  "updated": "2026-12-27",
   "author": "Dr. Sumit Anand",
   "reviewed": "2026-12-25",
   "art": "sport",
@@ -83,7 +84,7 @@ export const post: Post = {
       "t": "ol",
       "items": [
         "**Reduce the trigger.** Cut mileage and hills for a time, or swap some sessions for swimming or flat cycling. Stop when pain starts.",
-        "**Build strength.** Rehabilitation targets the hip, buttock and thigh muscles and control when stepping and squatting. A physiotherapist prescribes the exercises, and this article gives none.",
+        "**Build strength.** Rehabilitation targets the hip, buttock and thigh muscles and control when stepping and squatting. A physiotherapist prescribes the exercises.",
         "**Review technique and equipment:** cadence, foot strike, shoes, saddle height and cleat alignment.",
         "**Return in stages,** starting with short, flat sessions."
       ]
@@ -160,7 +161,9 @@ export const post: Post = {
       "a": "Most people improve over a few weeks to a few months, depending on how long symptoms have been present and how well training is managed. Returning to full mileage too early is the commonest reason for pain returning. Your physiotherapist will set a staged plan."
     }
   ],
-  "refs": [],
+  "refs": [
+    "American Academy of Orthopaedic Surgeons, OrthoInfo. [Iliotibial Band Syndrome](https://orthoinfo.aaos.org/en/diseases--conditions/iliotibial-band-it-band-syndrome)"
+  ],
   "related": [
     {
       "t": "Knee Pain in Active People: Runner's Knee, Jumper's Knee, ITB Syndrome and Kneecap Problems",

@@ -16,6 +16,7 @@ export const post: Post = {
     "groin pain hip clicking"
   ],
   "date": "2026-12-19",
+  "updated": "2026-12-27",
   "author": "Dr. Sumit Anand",
   "reviewed": "2026-12-19",
   "art": "hip",
@@ -93,7 +94,7 @@ export const post: Post = {
     },
     {
       "t": "p",
-      "x": "A caution is important here. Studies of people without hip pain often find labral tears on MRI, so the scan must match the symptoms and the examination. Dr. Anand's practice requests tests when they could change the plan, and it never asks a reader to interpret a scan by themselves."
+      "x": "A caution is important here. Studies of people without hip pain often find labral tears on MRI, so the scan must match the symptoms and the examination. Dr. Anand requests tests when they could change the plan. Do not try to interpret a scan by yourself."
     },
     {
       "t": "h2",
@@ -156,7 +157,7 @@ export const post: Post = {
     },
     {
       "q": "Do I need an MRI to diagnose a labral tear?",
-      "a": "An MRI helps when a tear is suspected and the result could change the plan. It must be read alongside the examination, because tears are often seen on scans of people with no pain. Dr. Anand's practice requests tests when they could change the plan."
+      "a": "An MRI helps when a tear is suspected and the result could change the plan. It must be read alongside the examination, because tears are often seen on scans of people with no pain. Dr. Anand requests tests when they could change the plan."
     },
     {
       "q": "Is surgery always needed for a labral tear?",
@@ -167,7 +168,11 @@ export const post: Post = {
       "a": "A tear can change how the hip loads, and the underlying cause, such as impingement or a shallow socket, can damage cartilage over time. Not everyone with a tear develops arthritis. Assessment helps identify the cause and the best plan."
     }
   ],
-  "refs": [],
+  "refs": [
+    "American Academy of Orthopaedic Surgeons, OrthoInfo. [Hip Arthroscopy](https://orthoinfo.aaos.org/en/treatment/hip-arthroscopy/)",
+    "American Academy of Orthopaedic Surgeons, OrthoInfo. [Femoroacetabular Impingement](https://orthoinfo.aaos.org/en/diseases--conditions/femoroacetabular-impingement)",
+    "American Academy of Orthopaedic Surgeons, OrthoInfo. [Snapping Hip](https://orthoinfo.aaos.org/en/diseases--conditions/snapping-hip/)"
+  ],
   "related": [
     {
       "t": "Hip and Groin Pain in Adults: Causes Beyond Arthritis Explained",

@@ -15,6 +15,7 @@ export const post: Post = {
     "Knee pain treatment options"
   ],
   "date": "2026-12-01",
+  "updated": "2026-12-27",
   "author": "Dr. Sumit Anand",
   "reviewed": "2026-12-01",
   "art": "knee",
@@ -184,7 +185,7 @@ export const post: Post = {
     },
     {
       "t": "p",
-      "x": "Strong thigh and hip muscles take load off the joint. Walking on level ground, cycling and swimming are commonly suggested, and a physiotherapist can tailor strengthening to your knee. NICE advises explaining that joint pain may rise a little when exercise begins and that long-term regular exercise benefits the joint. A mild ache that settles within a day is generally acceptable, but pain that stays high the next day is a reason to adjust the plan, not to give up. Exercises should be given to you by your treating team; this article does not replace that advice."
+      "x": "Strong thigh and hip muscles take load off the joint. Walking on level ground, cycling and swimming are commonly suggested, and a physiotherapist can tailor strengthening to your knee. NICE advises explaining that joint pain may rise a little when exercise begins and that long-term regular exercise benefits the joint. A mild ache that settles within a day is generally acceptable, but pain that stays high the next day is a reason to adjust the plan, not to give up. Exercises should be given to you by your treating team."
     },
     {
       "t": "h3",
@@ -216,7 +217,7 @@ export const post: Post = {
     },
     {
       "t": "p",
-      "x": "Injections into the knee are sometimes used. A steroid injection can calm a flare for weeks to months in some people. Hyaluronic acid and platelet-rich plasma (PRP) have mixed evidence, may not suit everyone, and results differ. NICE does not recommend hyaluronan injections for osteoarthritis. None of these treatments regrows cartilage or reverses arthritis, and Dr. Anand's practice does not promote any particular injection, drug or brand. We compare the options in a separate article, [knee injections compared](/blog/knee-injections-steroid-hyaluronic-acid-prp/)."
+      "x": "Injections into the knee are sometimes used. A steroid injection can calm a flare for weeks to months in some people. Hyaluronic acid and platelet-rich plasma (PRP) have mixed evidence, may not suit everyone, and results differ. NICE does not recommend hyaluronan injections for osteoarthritis. None of these treatments regrows cartilage or reverses arthritis, and Dr. Anand does not promote any particular injection, drug or brand. We compare the options in a separate article, [knee injections compared](/blog/knee-injections-steroid-hyaluronic-acid-prp/)."
     },
     {
       "t": "h2",

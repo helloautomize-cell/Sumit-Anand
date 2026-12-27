@@ -16,6 +16,7 @@ export const post: Post = {
     "torn ACL middle age"
   ],
   "date": "2026-12-23",
+  "updated": "2026-12-27",
   "author": "Dr. Sumit Anand",
   "reviewed": "2026-12-23",
   "art": "sport",
@@ -39,7 +40,7 @@ export const post: Post = {
     },
     {
       "t": "p",
-      "x": "Age alone does not decide whether an ACL tear needs surgery. The decision depends on whether the knee gives way, what you want to do with it, whether the meniscus or cartilage is also damaged, how much arthritis is present and your general health. Many people over 40 do well with rehabilitation, and others benefit from reconstruction, particularly if the knee is unstable in daily life or they want to continue pivoting sport. Dr. Anand's practice states that not every ACL tear needs surgery."
+      "x": "Age alone does not decide whether an ACL tear needs surgery. The decision depends on whether the knee gives way, what you want to do with it, whether the meniscus or cartilage is also damaged, how much arthritis is present and your general health. Many people over 40 do well with rehabilitation, and others benefit from reconstruction, particularly if the knee is unstable in daily life or they want to continue pivoting sport. Not every ACL tear needs surgery."
     },
     {
       "t": "h2",
@@ -143,7 +144,7 @@ export const post: Post = {
   "faqs": [
     {
       "q": "Can you have ACL reconstruction after 40?",
-      "a": "Yes. Dr. Anand's practice states that the decision depends on instability, activity level, age, other injuries and goals, and not on age alone. A fit person whose knee gives way or who wants to continue pivoting sport may benefit from reconstruction."
+      "a": "Yes. The decision depends on instability, activity level, age, other injuries and goals, and not on age alone. A fit person whose knee gives way or who wants to continue pivoting sport may benefit from reconstruction."
     },
     {
       "q": "Can I avoid surgery for an ACL tear in my forties?",
@@ -162,7 +163,9 @@ export const post: Post = {
       "a": "No surgeon can promise that. An ACL injury raises the lifetime chance of arthritis whether or not it is operated on. Surgery aims to restore stability and protect the meniscus, and strong muscles and healthy weight also help."
     }
   ],
-  "refs": [],
+  "refs": [
+    "American Academy of Orthopaedic Surgeons, OrthoInfo. [ACL Injury: Does It Require Surgery?](https://orthoinfo.aaos.org/en/treatment/acl-injury-does-it-require-surgery/)"
+  ],
   "related": [
     {
       "t": "Knee Ligament Injuries: ACL, PCL, MCL and LCL Explained",

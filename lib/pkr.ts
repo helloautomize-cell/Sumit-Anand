@@ -66,7 +66,7 @@ export const recovery = [
 
 export const risks = [
   { t: "Infection", how: "Uncommon", d: "Under 1 in 100 in most series. Antibiotics are given at surgery, and the theatre follows strict sterile steps. A deep infection may need further surgery." },
-  { t: "Blood clots", how: "Uncommon", d: "Clots in the leg veins are reduced by walking early, ankle exercises, stockings and blood-thinning medicine for a few weeks." },
+  { t: "Blood clots", how: "Uncommon", d: "Clots in the leg veins are reduced by walking early, ankle exercises, mechanical calf pumps and aspirin for a few weeks, or a different blood thinner if your own risk calls for it." },
   { t: "Stiffness or ongoing pain", how: "Occasional", d: "A few people have a knee that stays stiff or aches. Physiotherapy helps most. Pain without a clear cause is one reason some partial knees are later converted." },
   { t: "Arthritis in another part", how: "The main long-term reason for a redo", d: "Wear can slowly appear in a compartment that was healthy. If it becomes painful, the partial knee is usually converted to a total knee." },
   { t: "Loosening or bearing movement", how: "Uncommon", d: "Over years, an implant can loosen. In designs with a mobile plastic bearing, the bearing can rarely slip out of place and needs a short operation." },

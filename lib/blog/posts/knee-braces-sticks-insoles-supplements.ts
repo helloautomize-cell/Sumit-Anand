@@ -15,6 +15,7 @@ export const post: Post = {
     "Unloader knee brace"
   ],
   "date": "2026-12-06",
+  "updated": "2026-12-27",
   "author": "Dr. Sumit Anand",
   "reviewed": "2026-12-06",
   "art": "knee",
@@ -62,7 +63,7 @@ export const post: Post = {
       "t": "ul",
       "items": [
         "**A simple sleeve** gives warmth and a sense of security. It does not correct alignment, but some people find it reassuring.",
-        "**An unloader brace** is built to shift load away from the more worn side of the knee. Dr. Anand's practice notes it may help when wear is mainly on one side. Results vary, and a brace can be bulky and uncomfortable in warm weather.",
+        "**An unloader brace** is built to shift load away from the more worn side of the knee. Dr. Anand notes it may help when wear is mainly on one side. Results vary, and a brace can be bulky and uncomfortable in warm weather.",
         "**A hinged brace after injury** protects a ligament or repair and is a different matter, advised by the treating team."
       ]
     },

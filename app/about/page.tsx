@@ -257,7 +257,7 @@ export default function About() {
               <div className="abroad-copy">
                 <p className="label accent"><Icon name="plane" size={16} /> Visiting OPD, Uzbekistan</p>
                 <h3 className="h3">Seeing patients in <em>Tashkent</em>, too.</h3>
-                <p>Dr. Anand regularly holds an orthopaedic OPD at Almazmed Line, Tashkent, and has held OPDs at Lizavita Klinika in Xorazm. Patients there can meet him for knee, hip and sports injury consultations, and plan surgery in Gurugram if they need it.</p>
+                <p>Dr. Anand regularly holds an orthopaedic OPD in Tashkent, and has held OPDs at Lizavita Klinika in Xorazm. Patients there can meet him for knee, hip and sports injury consultations, and plan surgery in Gurugram if they need it.</p>
                 <a className="tlink" href={askWa("the next Uzbekistan OPD dates")} target="_blank" rel="noopener">Ask for the next dates <Arrow /></a>
               </div>
             </article>

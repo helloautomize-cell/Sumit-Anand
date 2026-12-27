@@ -14,7 +14,7 @@ export const services: Service[] = [
     title: "Total knee resurfacing",
     line: "Dr. Anand's minimally invasive knee replacement. Only thin layers of worn surface are replaced, the posterior cruciate ligament is kept and a high-flex implant lets the knee bend deeply.",
     often: ["Knee arthritis", "Bow legs", "Pain on stairs", "Night pain"],
-    path: ["Standing X-rays, fitness check", "1.5 to 2 hours, spinal anaesthesia", "Walking with support from day 1"],
+    path: ["Standing X-rays, fitness check", "1.5 to 2 hours, spinal anaesthesia", "Walking within a few hours to a day"],
   },
   {
     slug: "partial-knee-replacement",
@@ -38,7 +38,7 @@ export const services: Service[] = [
     title: "Total hip replacement",
     line: "The worn ball and socket are replaced with a new ball, liner and cup, sized and angled to your own anatomy and leg length.",
     often: ["Hip arthritis", "Avascular necrosis", "Groin pain on walking"],
-    path: ["X-rays and leg length check", "About 1 to 1.5 hours", "Walking with support from day 1"],
+    path: ["X-rays and leg length check", "About 1 to 1.5 hours", "Walking within a few hours to a day"],
   },
   {
     slug: "partial-hip-replacement",
@@ -288,7 +288,7 @@ export const journey = [
   { when: "Before", big: "01", title: "Counselling and fitness check", text: "Your X-rays are explained, every question answered. Blood tests, ECG and a physician check confirm you are fit. You learn the exercises early." },
   { when: "Day 0", big: "0", title: "Admission and anaesthesia", text: "Usually the morning of surgery. Most replacements are done under spinal anaesthesia, with a nerve block that keeps pain low for the first day." },
   { when: "Day 0", big: "2h", title: "Surgery", text: "About 1.5 to 2 hours for a knee and 1 to 1.5 for a hip. Medicine to reduce bleeding means a transfusion is rarely needed." },
-  { when: "Day 1", big: "1", title: "Standing and walking", text: "Within about 24 hours the physiotherapist helps you stand and walk with a walker. Walking early prevents clots and builds confidence." },
+  { when: "Day 0 to 1", big: "1", title: "Standing and walking", text: "Within a few hours to a day of surgery the physiotherapist helps you stand and walk with a walker. Stair practice starts around day 2. Walking early prevents clots and builds confidence." },
   { when: "Day 3 to 4", big: "3", title: "Going home", text: "Once you walk safely with a walker, manage a few stairs and the wound is dry. You leave with an exercise sheet and a review date." },
   { when: "Day 15", big: "15", title: "Review visit", text: "Stitches come out and exercises move on. Many patients change from a walker to a stick around this time." },
   { when: "6 weeks to 3 months", big: "12w", title: "Back to daily life", text: "Most people walk without support by about 6 weeks. Light work, travel and daily routines follow by about 3 months." },

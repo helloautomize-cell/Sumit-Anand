@@ -16,6 +16,7 @@ export const post: Post = {
     "cyst behind knee causes"
   ],
   "date": "2026-12-24",
+  "updated": "2026-12-27",
   "author": "Dr. Sumit Anand",
   "reviewed": "2026-12-24",
   "art": "knee",
@@ -172,7 +173,11 @@ export const post: Post = {
       "a": "Some do, particularly when the underlying problem settles, and cysts in children often resolve. In adults, a cyst linked to a meniscus tear or arthritis may persist or recur until the cause is treated. An examination guides the plan."
     }
   ],
-  "refs": [],
+  "refs": [
+    "American Academy of Orthopaedic Surgeons, OrthoInfo. [Baker's Cyst (Popliteal Cyst)](https://orthoinfo.aaos.org/en/diseases--conditions/bakers-cyst-popliteal-cyst/)",
+    "American Academy of Orthopaedic Surgeons, OrthoInfo. [Arthritis of the Knee](https://orthoinfo.aaos.org/en/diseases--conditions/arthritis-of-the-knee)",
+    "American Academy of Orthopaedic Surgeons, OrthoInfo. [Meniscus Repair](https://orthoinfo.aaos.org/en/treatment/meniscus-repair/)"
+  ],
   "related": [
     {
       "t": "Meniscus and Cartilage Damage in the Knee: Repair, Trim or Treat Without Surgery",
