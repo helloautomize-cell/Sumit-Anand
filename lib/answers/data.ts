@@ -701,7 +701,7 @@ export const answers: Answer[] = [
     "blocks": [
      {
       "t": "p",
-      "x": "The knee replacement cost in Gurugram for one knee usually falls between approximately ₹1.5 lakh and ₹4 lakh in private hospitals. That range covers the operation, implant, anaesthesia, a three to five day stay, medicines and inpatient physiotherapy. Simple cases with a standard implant and a shared room sit at the lower end."
+      "x": "The knee replacement cost in Gurugram for one knee usually falls between approximately ₹1.5 lakh and ₹4 lakh in private hospitals. That range covers the operation, implant, anaesthesia, a three to four day stay, medicines and inpatient physiotherapy. Simple cases with a standard implant and a shared room sit at the lower end."
      },
      {
       "t": "p",
@@ -1252,7 +1252,7 @@ export const answers: Answer[] = [
        [
         "Hospital stays",
         "One, 5 to 7 days",
-        "Two, 3 to 5 days each"
+        "Two, 3 to 4 days each"
        ],
        [
         "Medical risk",
@@ -2422,7 +2422,7 @@ export const answers: Answer[] = [
     "blocks": [
      {
       "t": "p",
-      "x": "The hip replacement cost in Gurugram for a primary total hip replacement usually falls between approximately ₹2.5 lakh and ₹4.5 lakh in private hospitals. This covers the operation, implant, anaesthesia, a three to five day stay, medicines and inpatient physiotherapy. Revision surgery, complex deformity or both hips cost more. Simple cases with a standard implant and a shared room sit at the lower end of the range."
+      "x": "The hip replacement cost in Gurugram for a primary total hip replacement usually falls between approximately ₹2.5 lakh and ₹4.5 lakh in private hospitals. This covers the operation, implant, anaesthesia, a three to four day stay, medicines and inpatient physiotherapy. Revision surgery, complex deformity or both hips cost more. Simple cases with a standard implant and a shared room sit at the lower end of the range."
      },
      {
       "t": "p",
@@ -2615,7 +2615,7 @@ export const answers: Answer[] = [
        [
         "Hospital stay",
         "1 to 3 days",
-        "3 to 5 days"
+        "3 to 4 days"
        ],
        [
         "Return to walking without aid",
@@ -3307,7 +3307,7 @@ export const answers: Answer[] = [
        [
         "Hospital stay",
         "Often 2 to 4 days",
-        "3 to 5 days"
+        "3 to 4 days"
        ],
        [
         "Visibility for surgeon",
