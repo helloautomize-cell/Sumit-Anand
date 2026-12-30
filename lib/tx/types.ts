@@ -14,7 +14,7 @@ export type Tx = {
   front?: { label: string; head: string; paras: string[]; points: { t: string; icon: string; items: string[] }[] }; // direct anterior approach section, with the route picture
   explore?: { label: string; head: string; lede: string; art?: "knee"; caption?: string;
     items: { id: string; t: string; tech: string; share: string; d: string; img: string }[] };
-  vs?: { label: string; head: string; lede: string; a: string; b: string; art?: "knee"; pics?: [string, string];
+  vs?: { label: string; head: string; lede: string; a: string; b: string; art?: "knee"; pics?: [string, string]; at?: [string, string]; // object-position of each picture
     rows: { k: string; a: string; b: string; av: number; bv: number }[] };
   case?: { label: string; head: string; lede: string; before: string; after: string; beforeAlt: string; afterAlt: string;
     points: { icon: string; t: string; d: string }[]; note: string };

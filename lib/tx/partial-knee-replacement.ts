@@ -29,7 +29,7 @@ const d: Tx = {
     ],
   },
   explore: { label: "Three parts of the knee", head: "Where is *your* wear?", lede: "The knee has three compartments. A partial knee replaces one of them. Tap each part to see what wear there feels like.", art: "knee", caption: "Right knee, seen from the front", items: p.compartments },
-  vs: { label: "Partial or total", head: "Flip the switch, see the *difference*.", lede: "The same knee, resurfaced two ways. Figures are typical for a healthy adult, not promises.", a: "Partial knee", b: "Total knee", art: "knee", rows: p.vsRows.map((r) => ({ k: r.k, a: r.p, b: r.t, av: r.pv, bv: r.tv })) },
+  vs: { label: "Partial or total", head: "One knee, two ways to *resurface* it.", lede: "Partial and total knee replacement side by side. Figures are typical for a healthy adult, not promises.", a: "Partial knee", b: "Total knee", art: "knee", rows: p.vsRows.map((r) => ({ k: r.k, a: r.p, b: r.t, av: r.pv, bv: r.tv })) },
   fit: {
     label: "Is it right for me?", head: "Six things that make a knee *suited*.",
     lede: "Most people who do well tick all six. Older limits on age and weight have relaxed, because newer studies show many younger and heavier people do well when the knee itself is suitable.",

@@ -28,7 +28,7 @@ const d: Tx = {
   },
   vs: {
     label: "Standard or robot/navigation", head: "Two ways to line up the *same* knee.", lede: "Both use the same implant and the same operation. The difference is how the alignment is measured.",
-    a: "Standard guides", b: "Robot/navigation", pics: ["Rod placed inside the thigh bone to set the cut", "Surgeon checking the robot/navigation screen before a cut"],
+    a: "Standard guides", b: "Robot/navigation", pics: ["Rod placed inside the thigh bone to set the cut", "Surgeon checking the robot/navigation screen before a cut"], at: ["50% 50%", "42% 50%"],
     rows: [
       { k: "How alignment is set", a: "Rods and jigs, checked by eye", b: "Measured live on screen", av: 60, bv: 95 },
       { k: "Typical precision", a: "Most knees within 3 degrees", b: "More knees within 3 degrees", av: 70, bv: 90 },

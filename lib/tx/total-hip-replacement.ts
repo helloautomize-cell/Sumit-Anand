@@ -69,7 +69,7 @@ const d: Tx = {
   },
   vs: {
     label: "How the parts are fixed", head: "Cemented or *uncemented*?", lede: "Both are proven. The choice depends mainly on your bone quality and age.",
-    a: "Uncemented", b: "Cemented", pics: ["Uncemented stem with a coated surface that bone grows onto", "Cemented stem held with bone cement inside the thigh bone"],
+    a: "Uncemented", b: "Cemented", pics: ["Uncemented stem with a coated surface that bone grows onto", "Cemented stem held with bone cement inside the thigh bone"], at: ["52% 50%", "100% 50%"],
     rows: [
       { k: "How it holds", a: "Bone grows onto the coating", b: "Bone cement grips at once", av: 70, bv: 85 },
       { k: "Usually chosen for", a: "Good, strong bone", b: "Softer bone, older adults", av: 70, bv: 70 },

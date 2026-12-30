@@ -7,10 +7,11 @@ import StatusChip from "@/components/StatusChip";
 import SourceList from "@/components/SourceList";
 import { pageSources, sourceUrl } from "@/lib/sources";
 import ApproachMap from "@/components/ApproachMap";
+import Versus from "@/components/Versus";
 import VideoRow from "@/components/VideoRow";
 import BeforeAfter from "@/components/BeforeAfter";
 import { acc } from "@/components/Acc";
-import { Count, Explore, FaqFilter, FitCards, Motion, OpTrack, Switch } from "@/components/Tx";
+import { Count, Explore, FaqFilter, FitCards, Motion, OpTrack } from "@/components/Tx";
 import type { Block, Pic, Tx } from "@/lib/tx/types";
 import { breadcrumbNode, faqNode, graph, jsonLd, webpageNode } from "@/lib/schema";
 import { abs } from "@/lib/seo";
@@ -175,7 +176,7 @@ const blocks: Record<Block, (d: Tx) => React.ReactNode> = {
     <section className="sec pk-vs paper-2 rounded-top" id="compare" key="vs">
       <div className="wrap">
         <div className="sec-head" data-reveal><p className="label">{d.vs.label}</p><h2 className="h2">{acc(d.vs.head)}</h2><p className="lede">{d.vs.lede}</p></div>
-        <div data-reveal><Switch d={d.vs} /></div>
+        <Versus d={d.vs} />
       </div>
     </section>
   ),

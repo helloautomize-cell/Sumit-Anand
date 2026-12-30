@@ -37,7 +37,7 @@ const d: Tx = {
   },
   vs: {
     label: "Partial or total", head: "Two ways to replace a *broken* hip.", lede: "For a displaced neck fracture, both partial and total hip replacement are used. Guidelines suggest a total hip for people who were walking well and are fit and mentally sharp.",
-    a: "Partial hip", b: "Total hip", pics: ["X-ray of a partial hip replacement: new ball, own socket", "X-ray of a total hip replacement: new ball and new socket"],
+    a: "Partial hip", b: "Total hip", pics: ["X-ray of a partial hip replacement: new ball, own socket", "X-ray of a total hip replacement: new ball and new socket"], at: ["100% 50%", "0% 50%"],
     rows: [
       { k: "What is replaced", a: "The ball only", b: "Ball and socket", av: 45, bv: 90 },
       { k: "Operation time", a: "Shorter", b: "Slightly longer", av: 45, bv: 65 },

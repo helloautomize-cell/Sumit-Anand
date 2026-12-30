@@ -37,8 +37,8 @@ const d: Tx = {
     ],
   },
   vs: {
-    label: "Before and after", head: "From a failed hip to a *rebuilt* one.", lede: "Switch between the two to see what a revision changes. Every revision is planned around the bone that is left.",
-    a: "Failed hip", b: "Revised hip", pics: ["X-ray: loose cup with bone loss in the pelvis", "X-ray: revision cup with augment and screws, long stem"],
+    label: "Before and after", head: "From a failed hip to a *rebuilt* one.", lede: "What a revision changes, side by side. Every revision is planned around the bone that is left.",
+    a: "Failed hip", b: "Revised hip", pics: ["X-ray: loose cup with bone loss in the pelvis", "X-ray: revision cup with augment and screws, long stem"], at: ["4% 50%", "4% 50%"],
     rows: [
       { k: "Cup hold", a: "Loose, bone lost", b: "Fixed with screws and augments", av: 25, bv: 88 },
       { k: "Stem hold", a: "Loosening in the upper bone", b: "Long stem gripping lower bone", av: 30, bv: 88 },

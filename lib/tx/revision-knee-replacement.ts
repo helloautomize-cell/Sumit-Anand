@@ -54,7 +54,7 @@ const d: Tx = {
   },
   vs: {
     label: "If there is infection", head: "One stage or *two*?", lede: "An infected knee replacement can be revised in one operation or two. The choice depends on the germ, the soft tissues and your health.",
-    a: "One-stage", b: "Two-stage", pics: ["Old implant removed and new implant fitted in one operation", "Temporary antibiotic cement spacer in the knee between stages"],
+    a: "One-stage", b: "Two-stage", pics: ["Old implant removed and new implant fitted in one operation", "Temporary antibiotic cement spacer in the knee between stages"], at: ["11% 50%", "50% 50%"],
     rows: [
       { k: "Operations", a: "One", b: "Two, about 6 to 12 weeks apart", av: 35, bv: 80 },
       { k: "Between stages", a: "Not applicable", b: "Antibiotic spacer and antibiotics", av: 20, bv: 75 },

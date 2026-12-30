@@ -107,61 +107,6 @@ export function Explore({ d }: { d: NonNullable<Tx["explore"]> }) {
   );
 }
 
-/* Partial vs total switch with a morphing implant drawing */
-export function Switch({ d }: { d: NonNullable<Tx["vs"]> }) {
-  const [t, setT] = useState(false);
-  const vsRows = d.rows;
-  return (
-    <div className={`vs ${t ? "is-total" : "is-partial"}`}>
-      <div className="vs-switch" role="radiogroup" aria-label="Compare">
-        <button role="radio" aria-checked={!t} onClick={() => setT(false)}>{d.a}</button>
-        <button role="radio" aria-checked={t} onClick={() => setT(true)}>{d.b}</button>
-        <span className="vs-thumb" aria-hidden="true" />
-      </div>
-      <div className="vs-grid">
-        {d.art !== "knee" && d.pics ? (
-          <div className="vs-pics">
-            <div className={`vs-pic ${t ? "" : "on"}`}><Ph label={d.pics[0]} tone="dark" /></div>
-            <div className={`vs-pic ${t ? "on" : ""}`}><Ph label={d.pics[1]} tone="dark" /></div>
-            <span className="vs-pic-tag">{t ? d.b : d.a}</span>
-          </div>
-        ) : (
-        <div className="vs-art">
-          <svg viewBox="0 0 400 400" aria-hidden="true">
-            <path className="vs-bone" d="M150 0 V110 C150 140 104 152 98 186 C94 212 116 226 150 224 C172 223 186 216 200 212 C214 216 228 223 250 224 C284 226 306 212 302 186 C296 152 250 140 250 110 V0" />
-            <path className="vs-bone" d="M92 262 C92 250 308 250 308 262 L302 290 C296 312 268 324 260 344 V400 M140 400 V344 C132 324 104 312 98 290 Z" />
-            <path className="vs-acl" d="M188 212 L214 262" />
-            {/* inner side implant (both) */}
-            <path className="vs-metal" d="M214 214 C232 224 286 232 300 196" />
-            <rect className="vs-metal" x="212" y="250" width="92" height="10" rx="3" />
-            <rect className="vs-poly" x="214" y="232" width="86" height="16" rx="6" />
-            {/* outer side + kneecap parts (total only) */}
-            <g className="vs-extra">
-              <path className="vs-metal" d="M186 214 C168 224 114 232 100 196" />
-              <rect className="vs-metal" x="96" y="250" width="116" height="10" rx="3" />
-              <rect className="vs-poly" x="100" y="232" width="200" height="16" rx="6" />
-              <path className="vs-metal" d="M170 120 C190 112 210 112 230 120" />
-              <path className="vs-metal" d="M200 260 V300" />
-            </g>
-            <text x="200" y="392" textAnchor="middle" className="vs-cap">{t ? "Whole joint resurfaced" : "One side resurfaced, the rest kept"}</text>
-          </svg>
-        </div>
-        )}
-        <div className="sr"><table><caption>{d.a} compared with {d.b}</caption><tbody>{vsRows.map((r) => <tr key={r.k}><th scope="row">{r.k}</th><td>{d.a}: {r.a}</td><td>{d.b}: {r.b}</td></tr>)}</tbody></table></div>
-        <ul className="vs-rows" aria-hidden="true">
-          {vsRows.map((r) => (
-            <li key={r.k}>
-              <span className="vs-k">{r.k}</span>
-              <span className="vs-v" key={String(t)}>{t ? r.b : r.a}</span>
-              <span className="vs-bar"><i style={{ width: `${t ? r.bv : r.av}%` }} /></span>
-            </li>
-          ))}
-        </ul>
-      </div>
-    </div>
-  );
-}
-
 /* Flip cards for the suitability checklist */
 export function FitCards({ items: fit }: { items: Tx["fit"]["items"] }) {
   const [open, setOpen] = useState<number[]>([]);
