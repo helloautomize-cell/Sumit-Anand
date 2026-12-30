@@ -163,10 +163,10 @@ export const answers: Answer[] = [
    }
   ],
   "refs": [
-   "National Institute for Health and Care Excellence (NICE). Joint replacement (primary): hip, knee and shoulder. NICE guideline NG157. 2020.",
-   "National Institute for Health and Care Excellence (NICE). Shared decision making. NICE guideline NG197. 2021.",
-   "Evans JT, Walker RW, Evans JP, et al. How long does a knee replacement last? A systematic review and meta-analysis of case series and national registry reports with more than 15 years of follow-up. Lancet. 2019;393:655-663.",
-   "Bourne RB, Chesworth BM, Davis AM, et al. Patient satisfaction after total knee arthroplasty: who is satisfied and who is not? Clin Orthop Relat Res. 2010;468:57-63."
+    "ng157",
+    "National Institute for Health and Care Excellence. [Shared decision making (NG197)](https://www.nice.org.uk/guidance/ng197). 2021.",
+    "evansknee",
+    "bourne"
   ]
  },
  {
@@ -330,10 +330,10 @@ export const answers: Answer[] = [
    }
   ],
   "refs": [
-   "National Institute for Health and Care Excellence (NICE). Osteoarthritis in over 16s: diagnosis and management. NICE guideline NG226. 2022.",
-   "American Academy of Orthopaedic Surgeons (AAOS). Management of Osteoarthritis of the Knee (Non-Arthroplasty): Evidence-Based Clinical Practice Guideline. 3rd ed. 2021.",
-   "Kolasinski SL, Neogi T, Hochberg MC, et al. 2019 American College of Rheumatology/Arthritis Foundation Guideline for the Management of Osteoarthritis of the Hand, Hip, and Knee. Arthritis Care Res. 2020;72:149-162.",
-   "National Institute for Health and Care Excellence (NICE). Joint replacement (primary): hip, knee and shoulder. NICE guideline NG157. 2020."
+    "ng226",
+    "American Academy of Orthopaedic Surgeons. [Management of Osteoarthritis of the Knee (Non-Arthroplasty): Clinical Practice Guideline, 3rd edition](https://www.aaos.org/quality/quality-programs/clinical-practice-guidelines/). 2021.",
+    "acr",
+    "ng157"
   ]
  },
  {
@@ -504,10 +504,10 @@ export const answers: Answer[] = [
    }
   ],
   "refs": [
-   "National Institute for Health and Care Excellence (NICE). Shared decision making. NICE guideline NG197. 2021.",
-   "National Institute for Health and Care Excellence (NICE). Joint replacement (primary): hip, knee and shoulder. NICE guideline NG157. 2020.",
-   "Skou ST, Roos EM, Laursen MB, et al. A randomized, controlled trial of total knee replacement. N Engl J Med. 2015;373:1597-1606.",
-   "Beard DJ, Davies LJ, Cook JA, et al. The clinical and cost-effectiveness of total versus partial knee replacement in patients with medial compartment osteoarthritis (TOPKAT). Lancet. 2019;394:746-756."
+    "National Institute for Health and Care Excellence. [Shared decision making (NG197)](https://www.nice.org.uk/guidance/ng197). 2021.",
+    "ng157",
+    "skou",
+    "topkat"
   ]
  },
  {
@@ -679,10 +679,10 @@ export const answers: Answer[] = [
    }
   ],
   "refs": [
-   "National Institute for Health and Care Excellence (NICE). Joint replacement (primary): hip, knee and shoulder. NICE guideline NG157. 2020.",
-   "Skou ST, Roos EM, Laursen MB, et al. A randomized, controlled trial of total knee replacement. N Engl J Med. 2015;373:1597-1606.",
-   "Evans JT, Walker RW, Evans JP, et al. How long does a knee replacement last? A systematic review and meta-analysis of case series and national registry reports with more than 15 years of follow-up. Lancet. 2019;393:655-663.",
-   "American Academy of Orthopaedic Surgeons (AAOS). Management of Osteoarthritis of the Knee (Non-Arthroplasty): Evidence-Based Clinical Practice Guideline. 3rd ed. 2021."
+    "ng157",
+    "skou",
+    "evansknee",
+    "American Academy of Orthopaedic Surgeons. [Management of Osteoarthritis of the Knee (Non-Arthroplasty): Clinical Practice Guideline, 3rd edition](https://www.aaos.org/quality/quality-programs/clinical-practice-guidelines/). 2021."
   ]
  },
  {
@@ -766,7 +766,7 @@ export const answers: Answer[] = [
      },
      {
       "t": "p",
-      "x": "Technique also matters. Robot/navigation or minimally invasive approaches can add to the theatre cost. Partial knee replacement often costs less than a total because the stay is shorter. See our comparison of [partial versus total knee replacement](/answers/partial-vs-total-knee-replacement/). When both knees are done in one sitting, the total is lower than two separate operations. Our page on [whether both knees can be replaced together](/answers/both-knees-replaced-same-time/) explains who qualifies."
+      "x": "Technique also matters. Robot/navigation or minimally invasive approaches can add to the theatre cost. Partial knee replacement often costs less than a total because the implant is smaller. See our comparison of [partial versus total knee replacement](/answers/partial-vs-total-knee-replacement/). When both knees are done in one sitting, the total is lower than two separate operations. Our page on [whether both knees can be replaced together](/answers/both-knees-replaced-same-time/) explains who qualifies."
      }
     ]
    },
@@ -851,10 +851,10 @@ export const answers: Answer[] = [
    }
   ],
   "refs": [
-   "National Pharmaceutical Pricing Authority (NPPA). Ceiling prices of orthopaedic knee implants for knee replacement system (notified August 2017. Validity extended by Order S.O. 6222(E), 13 November 2026).",
-   "National Health Authority. Ayushman Bharat Pradhan Mantri Jan Arogya Yojana (PM-JAY): Health Benefit Packages.",
-   "National Institute for Health and Care Excellence (NICE). Joint replacement (primary): hip, knee and shoulder. NICE guideline NG157. 2020.",
-   "Beard DJ, Davies LJ, Cook JA, et al. The clinical and cost-effectiveness of total versus partial knee replacement in patients with medial compartment osteoarthritis (TOPKAT). Lancet. 2019;394:746-756."
+    "National Pharmaceutical Pricing Authority. Ceiling prices of orthopaedic knee implants for knee replacement system, notified August 2017, validity extended by Order S.O. 6222(E), 13 November 2026. Reported in [Medical Dialogues](https://medicaldialogues.in/news/industry/pharma/nppa-extends-knee-implant-price-caps-until-january-2027-183347).",
+    "National Health Authority. Ayushman Bharat Pradhan Mantri Jan Arogya Yojana (PM-JAY): Health Benefit Packages.",
+    "ng157",
+    "topkat"
   ]
  },
  {
@@ -1029,10 +1029,10 @@ export const answers: Answer[] = [
    }
   ],
   "refs": [
-   "National Institute for Health and Care Excellence (NICE). Osteoarthritis in over 16s: diagnosis and management. NICE guideline NG226. 2022.",
-   "Bannuru RR, Osani MC, Vaysbrot EE, et al. OARSI guidelines for the non-surgical management of knee, hip, and polyarticular osteoarthritis. Osteoarthritis Cartilage. 2019;27:1578-1589.",
-   "Kolasinski SL, Neogi T, Hochberg MC, et al. 2019 American College of Rheumatology/Arthritis Foundation Guideline for the Management of Osteoarthritis of the Hand, Hip, and Knee. Arthritis Care Res. 2020;72:149-162.",
-   "Siemieniuk RAC, Harris IA, Agoritsas T, et al. Arthroscopic surgery for degenerative knee arthritis and meniscal tears: a clinical practice guideline. BMJ. 2017;357:j1982."
+    "ng226",
+    "oarsi",
+    "acr",
+    "siemieniuk"
   ]
  },
  {
@@ -1199,10 +1199,10 @@ export const answers: Answer[] = [
    }
   ],
   "refs": [
-   "Hunt LP, Ben-Shlomo Y, Clark EM, et al. 45-day mortality after 467,779 knee replacements for osteoarthritis from the National Joint Registry for England and Wales: an observational study. Lancet. 2014;384:1429-1436.",
-   "National Institute for Health and Care Excellence (NICE). Joint replacement (primary): hip, knee and shoulder. NICE guideline NG157. 2020.",
-   "National Institute for Health and Care Excellence (NICE). Venous thromboembolism in over 16s: reducing the risk of hospital-acquired deep vein thrombosis or pulmonary embolism. NICE guideline NG89. 2018.",
-   "Evans JT, Walker RW, Evans JP, et al. How long does a knee replacement last? Lancet. 2019;393:655-663."
+    "hunt",
+    "ng157",
+    "ng89",
+    "evansknee"
   ]
  },
  {
@@ -1251,7 +1251,7 @@ export const answers: Answer[] = [
        ],
        [
         "Hospital stays",
-        "One, 5 to 7 days",
+        "One, 3 to 4 days",
         "Two, 3 to 4 days each"
        ],
        [
@@ -1292,7 +1292,7 @@ export const answers: Answer[] = [
     "blocks": [
      {
       "t": "p",
-      "x": "Recovery after both knees is slower in the first two weeks, because there is no \"good leg\" to lean on. Most patients walk with a walker on day one or two, but need more help with the toilet, bed and stairs. Inpatient stay is usually five to seven days."
+      "x": "Recovery after both knees is slower in the first two weeks, because there is no \"good leg\" to lean on. Most patients walk with a walker within a few hours to a day, but need more help with the toilet, bed and stairs. Stair practice starts around day two, and most people go home in three to four days."
      },
      {
       "t": "p",
@@ -1354,7 +1354,7 @@ export const answers: Answer[] = [
    },
    {
     "q": "Is recovery longer if both knees are done together?",
-    "a": "The first two to three weeks are harder, and the hospital stay is longer. Overall, though, total recovery is usually shorter than two staged operations, because you go through one rehabilitation period instead of two. Most patients feel settled by about three months."
+    "a": "The first two to three weeks are harder, because both knees are healing. The hospital stay is usually three to four days. Overall, though, total recovery is usually shorter than two staged operations, because you go through one rehabilitation period instead of two. Most patients feel settled by about three months."
    }
   ],
   "consult": "If both knees are troubling you, an assessment can tell whether simultaneous or staged surgery suits you. You can [discuss bilateral knee replacement with Dr. Sumit Anand](/contact/) at Miracle Apollo Spectra, Gurugram, or call or WhatsApp +91 93303 93301.",
@@ -1377,9 +1377,9 @@ export const answers: Answer[] = [
    }
   ],
   "refs": [
-   "Restrepo C, Parvizi J, Dietrich T, Einhorn TA. Safety of simultaneous bilateral total knee arthroplasty: a meta-analysis. J Bone Joint Surg Am. 2007;89:1220-1226.",
-   "National Institute for Health and Care Excellence (NICE). Joint replacement (primary): hip, knee and shoulder. NICE guideline NG157. 2020.",
-   "National Institute for Health and Care Excellence (NICE). Venous thromboembolism in over 16s. NICE guideline NG89. 2018."
+    "restrepo",
+    "ng157",
+    "ng89"
   ]
  },
  {
@@ -1546,10 +1546,10 @@ export const answers: Answer[] = [
    }
   ],
   "refs": [
-   "National Institute for Health and Care Excellence (NICE). Joint replacement (primary): hip, knee and shoulder. NICE guideline NG157. 2020.",
-   "American Academy of Orthopaedic Surgeons (AAOS). OrthoInfo: Total Knee Replacement.",
-   "National Institute for Health and Care Excellence (NICE). Venous thromboembolism in over 16s. NICE guideline NG89. 2018.",
-   "Bourne RB, Chesworth BM, Davis AM, et al. Patient satisfaction after total knee arthroplasty: who is satisfied and who is not? Clin Orthop Relat Res. 2010;468:57-63."
+    "ng157",
+    "American Academy of Orthopaedic Surgeons, OrthoInfo. [Total Knee Replacement](https://orthoinfo.aaos.org/en/treatment/total-knee-replacement).",
+    "ng89",
+    "bourne"
   ]
  },
  {
@@ -1715,9 +1715,9 @@ export const answers: Answer[] = [
    }
   ],
   "refs": [
-   "National Institute for Health and Care Excellence (NICE). Osteoarthritis in over 16s: diagnosis and management. NICE guideline NG226. 2022.",
-   "Kolasinski SL, Neogi T, Hochberg MC, et al. 2019 American College of Rheumatology/Arthritis Foundation Guideline for the Management of Osteoarthritis of the Hand, Hip, and Knee. Arthritis Care Res. 2020;72:149-162.",
-   "Bannuru RR, Osani MC, Vaysbrot EE, et al. OARSI guidelines for the non-surgical management of knee, hip, and polyarticular osteoarthritis. Osteoarthritis Cartilage. 2019;27:1578-1589."
+    "ng226",
+    "acr",
+    "oarsi"
   ]
  },
  {
@@ -1888,9 +1888,9 @@ export const answers: Answer[] = [
    }
   ],
   "refs": [
-   "Hassaballa MA, Porteous AJ, Newman JH. Can knees kneel? Kneeling ability after total, unicompartmental and patellofemoral knee arthroplasty. Knee. 2003;10:155-158.",
-   "American Academy of Orthopaedic Surgeons (AAOS). OrthoInfo: Activities After Knee Replacement.",
-   "National Institute for Health and Care Excellence (NICE). Joint replacement (primary): hip, knee and shoulder. NICE guideline NG157. 2020."
+    "hassaballa",
+    "American Academy of Orthopaedic Surgeons, OrthoInfo. [Activities After Total Knee Replacement](https://orthoinfo.aaos.org/en/recovery/activities-after-knee-replacement/).",
+    "ng157"
   ]
  },
  {
@@ -2061,10 +2061,10 @@ export const answers: Answer[] = [
    }
   ],
   "refs": [
-   "Learmonth ID, Young C, Rorabeck C. The operation of the century: total hip replacement. Lancet. 2007;370:1508-1519.",
-   "Evans JT, Evans JP, Walker RW, et al. How long does a hip replacement last? A systematic review and meta-analysis of case series and national registry reports with more than 15 years of follow-up. Lancet. 2019;393:647-654.",
-   "National Institute for Health and Care Excellence (NICE). Joint replacement (primary): hip, knee and shoulder. NICE guideline NG157. 2020.",
-   "Mont MA, Zywiel MG, Marker DR, McGrath MS, Delanois RE. The natural history of untreated asymptomatic osteonecrosis of the femoral head: a systematic literature review. J Bone Joint Surg Am. 2010;92:2165-2170."
+    "learmonth",
+    "evanship",
+    "ng157",
+    "mont"
   ]
  },
  {
@@ -2228,9 +2228,9 @@ export const answers: Answer[] = [
    }
   ],
   "refs": [
-   "National Institute for Health and Care Excellence (NICE). Osteoarthritis in over 16s: diagnosis and management. NICE guideline NG226. 2022.",
-   "American Academy of Orthopaedic Surgeons (AAOS). Management of Osteoarthritis of the Hip: Evidence-Based Clinical Practice Guideline. 2023.",
-   "Mont MA, Zywiel MG, Marker DR, McGrath MS, Delanois RE. The natural history of untreated asymptomatic osteonecrosis of the femoral head: a systematic literature review. J Bone Joint Surg Am. 2010;92:2165-2170."
+    "ng226",
+    "American Academy of Orthopaedic Surgeons. [Management of Osteoarthritis of the Hip: Clinical Practice Guideline](https://www.aaos.org/quality/quality-programs/clinical-practice-guidelines/). 2023.",
+    "mont"
   ]
  },
  {
@@ -2400,10 +2400,10 @@ export const answers: Answer[] = [
    }
   ],
   "refs": [
-   "National Institute for Health and Care Excellence (NICE). Osteoarthritis in over 16s: diagnosis and management. NICE guideline NG226. 2022.",
-   "Bannuru RR, Osani MC, Vaysbrot EE, et al. OARSI guidelines for the non-surgical management of knee, hip, and polyarticular osteoarthritis. Osteoarthritis Cartilage. 2019;27:1578-1589.",
-   "American Academy of Orthopaedic Surgeons (AAOS). Management of Osteoarthritis of the Hip: Evidence-Based Clinical Practice Guideline. 2023.",
-   "Mont MA, Zywiel MG, Marker DR, McGrath MS, Delanois RE. The natural history of untreated asymptomatic osteonecrosis of the femoral head: a systematic literature review. J Bone Joint Surg Am. 2010;92:2165-2170."
+    "ng226",
+    "oarsi",
+    "American Academy of Orthopaedic Surgeons. [Management of Osteoarthritis of the Hip: Clinical Practice Guideline](https://www.aaos.org/quality/quality-programs/clinical-practice-guidelines/). 2023.",
+    "mont"
   ]
  },
  {
@@ -2566,10 +2566,10 @@ export const answers: Answer[] = [
    }
   ],
   "refs": [
-   "National Institute for Health and Care Excellence (NICE). Joint replacement (primary): hip, knee and shoulder. NICE guideline NG157. 2020.",
-   "Evans JT, Evans JP, Walker RW, et al. How long does a hip replacement last? Lancet. 2019;393:647-654.",
-   "National Health Authority. Ayushman Bharat Pradhan Mantri Jan Arogya Yojana (PM-JAY): Health Benefit Packages.",
-   "National Pharmaceutical Pricing Authority (NPPA). Ceiling prices of orthopaedic knee implants for knee replacement system (notified August 2017. Extended November 2026)."
+    "ng157",
+    "evanship",
+    "National Health Authority. Ayushman Bharat Pradhan Mantri Jan Arogya Yojana (PM-JAY): Health Benefit Packages.",
+    "National Pharmaceutical Pricing Authority. Ceiling prices of orthopaedic knee implants for knee replacement system, notified August 2017, validity extended by Order S.O. 6222(E), 13 November 2026. Reported in [Medical Dialogues](https://medicaldialogues.in/news/industry/pharma/nppa-extends-knee-implant-price-caps-until-january-2027-183347)."
   ]
  },
  {
@@ -2614,7 +2614,7 @@ export const answers: Answer[] = [
        ],
        [
         "Hospital stay",
-        "1 to 3 days",
+        "3 to 4 days",
         "3 to 4 days"
        ],
        [
@@ -2717,7 +2717,7 @@ export const answers: Answer[] = [
    },
    {
     "q": "Is recovery faster after partial knee replacement?",
-    "a": "Usually yes. Many patients go home in one to three days, walk without support by two to four weeks and return to desk work earlier than after a total knee. Physiotherapy is still essential for a good result, and the first six weeks of exercises matter as much as after a total knee."
+    "a": "Usually yes. Most patients go home in three to four days, walk without support by two to four weeks and return to desk work earlier than after a total knee. Physiotherapy is still essential for a good result, and the first six weeks of exercises matter as much as after a total knee."
    },
    {
     "q": "Which doctor can tell me whether I am eligible for partial knee replacement surgery?",
@@ -2744,10 +2744,10 @@ export const answers: Answer[] = [
    }
   ],
   "refs": [
-   "Beard DJ, Davies LJ, Cook JA, et al. The clinical and cost-effectiveness of total versus partial knee replacement in patients with medial compartment osteoarthritis (TOPKAT): 5-year outcomes of a randomised controlled trial. Lancet. 2019;394:746-756.",
-   "National Institute for Health and Care Excellence (NICE). Joint replacement (primary): hip, knee and shoulder. NICE guideline NG157. 2020.",
-   "American Academy of Orthopaedic Surgeons (AAOS). OrthoInfo: Unicompartmental Knee Replacement.",
-   "Hassaballa MA, Porteous AJ, Newman JH. Can knees kneel? Kneeling ability after total, unicompartmental and patellofemoral knee arthroplasty. Knee. 2003;10:155-158."
+    "topkat",
+    "ng157",
+    "American Academy of Orthopaedic Surgeons, OrthoInfo. [Unicompartmental Knee Replacement](https://orthoinfo.aaos.org/en/treatment/unicompartmental-knee-replacement/).",
+    "hassaballa"
   ]
  },
  {
@@ -2791,7 +2791,7 @@ export const answers: Answer[] = [
     "blocks": [
      {
       "t": "p",
-      "x": "Yes. Older patients often benefit most, because partial knee replacement involves less blood loss, a shorter stay and faster walking. Many patients in their seventies meet the criteria. What matters is the pattern of arthritis and general fitness. Because the operation is smaller, it can be a good choice for a parent with mild heart disease or diabetes who is fit for spinal anaesthesia. For broader safety checks in older adults, read about [knee surgery safety checks for older adults](/answers/knee-replacement-over-65/)."
+      "x": "Yes. Older patients often benefit most, because partial knee replacement involves less blood loss and faster walking. Many patients in their seventies meet the criteria. What matters is the pattern of arthritis and general fitness. Because the operation is smaller, it can be a good choice for a parent with mild heart disease or diabetes who is fit for spinal anaesthesia. For broader safety checks in older adults, read about [knee surgery safety checks for older adults](/answers/knee-replacement-over-65/)."
      }
     ]
    },
@@ -2910,9 +2910,9 @@ export const answers: Answer[] = [
    }
   ],
   "refs": [
-   "Beard DJ, Davies LJ, Cook JA, et al. The clinical and cost-effectiveness of total versus partial knee replacement in patients with medial compartment osteoarthritis (TOPKAT). Lancet. 2019;394:746-756.",
-   "American Academy of Orthopaedic Surgeons (AAOS). OrthoInfo: Unicompartmental Knee Replacement.",
-   "National Institute for Health and Care Excellence (NICE). Joint replacement (primary): hip, knee and shoulder. NICE guideline NG157. 2020."
+    "topkat",
+    "American Academy of Orthopaedic Surgeons, OrthoInfo. [Unicompartmental Knee Replacement](https://orthoinfo.aaos.org/en/treatment/unicompartmental-knee-replacement/).",
+    "ng157"
   ]
  },
  {
@@ -2997,7 +2997,7 @@ export const answers: Answer[] = [
     "blocks": [
      {
       "t": "p",
-      "x": "Most patients stand with a walker within a day of surgery. Early standing reduces chest infection, clots, pressure sores and confusion, which are serious risks for older patients lying in bed. Hospital stay is usually four to seven days, depending on general health."
+      "x": "Most patients stand with a walker within a day of surgery. Early standing reduces chest infection, clots, pressure sores and confusion, which are serious risks for older patients lying in bed. Hospital stay is usually three to four days, and a little longer if another illness needs treatment."
      },
      {
       "t": "p",
@@ -3082,9 +3082,9 @@ export const answers: Answer[] = [
    }
   ],
   "refs": [
-   "National Institute for Health and Care Excellence (NICE). Hip fracture: management. Clinical guideline CG124. 2011, updated 2023.",
-   "Learmonth ID, Young C, Rorabeck C. The operation of the century: total hip replacement. Lancet. 2007;370:1508-1519.",
-   "National Institute for Health and Care Excellence (NICE). Joint replacement (primary): hip, knee and shoulder. NICE guideline NG157. 2020."
+    "cg124",
+    "learmonth",
+    "ng157"
   ]
  },
  {
@@ -3245,9 +3245,9 @@ export const answers: Answer[] = [
    }
   ],
   "refs": [
-   "Bauwens K, Matthes G, Wich M, et al. Robot/navigation total knee replacement: a meta-analysis. J Bone Joint Surg Am. 2007;89:261-269.",
-   "de Steiger RN, Liu YL, Graves SE. Robot/navigation for total knee arthroplasty reduces revision rate for patients less than sixty-five years of age. J Bone Joint Surg Am. 2015;97:635-642.",
-   "National Institute for Health and Care Excellence (NICE). Joint replacement (primary): hip, knee and shoulder. NICE guideline NG157. 2020."
+    "bauwens",
+    "steiger",
+    "ng157"
   ]
  },
  {
@@ -3306,7 +3306,7 @@ export const answers: Answer[] = [
        ],
        [
         "Hospital stay",
-        "Often 2 to 4 days",
+        "3 to 4 days",
         "3 to 4 days"
        ],
        [
@@ -3391,7 +3391,7 @@ export const answers: Answer[] = [
    },
    {
     "q": "Is minimally invasive knee replacement more expensive?",
-    "a": "Usually not by much, because the implant is the same. Costs rise if special instruments or robot/navigation are added. A shorter hospital stay can offset some extra cost. Ask the hospital for a written estimate for your specific procedure and what it includes."
+    "a": "Usually not by much, because the implant is the same. Costs rise if special instruments or robot/navigation are added. Ask the hospital for a written estimate for your specific procedure and what it includes."
    },
    {
     "q": "What is cruciate-retaining knee replacement?",
@@ -3418,9 +3418,9 @@ export const answers: Answer[] = [
    }
   ],
   "refs": [
-   "Gandhi R, Smith H, Lefaivre KA, Davey JR, Mahomed NN. Complications after minimally invasive total knee arthroplasty as compared with traditional incision techniques: a meta-analysis. J Arthroplasty. 2011;26:29-35.",
-   "National Institute for Health and Care Excellence (NICE). Joint replacement (primary): hip, knee and shoulder. NICE guideline NG157. 2020.",
-   "Bauwens K, Matthes G, Wich M, et al. Robot/navigation total knee replacement: a meta-analysis. J Bone Joint Surg Am. 2007;89:261-269."
+    "gandhi",
+    "ng157",
+    "bauwens"
   ]
  },
  {
@@ -3575,9 +3575,9 @@ export const answers: Answer[] = [
    }
   ],
   "refs": [
-   "Frobell RB, Roos EM, Roos HP, Ranstam J, Lohmander LS. A randomized trial of treatment for acute anterior cruciate ligament tears. N Engl J Med. 2010;363:331-342.",
-   "American Academy of Orthopaedic Surgeons (AAOS). Management of Anterior Cruciate Ligament Injuries: Evidence-Based Clinical Practice Guideline. 2022.",
-   "Ardern CL, Glasgow P, Schneiders A, et al. 2016 Consensus statement on return to sport from the First World Congress in Sports Physical Therapy, Bern. Br J Sports Med. 2016;50:853-864."
+    "frobell",
+    "American Academy of Orthopaedic Surgeons. [Management of Anterior Cruciate Ligament Injuries: Clinical Practice Guideline](https://www.aaos.org/quality/quality-programs/clinical-practice-guidelines/). 2022.",
+    "bern"
   ]
  },
  {
@@ -3736,9 +3736,9 @@ export const answers: Answer[] = [
    }
   ],
   "refs": [
-   "Noyes FR, Bassett RW, Grood ES, Butler DL. Arthroscopy in acute traumatic hemarthrosis of the knee: incidence of anterior cruciate tears and other injuries. J Bone Joint Surg Am. 1980;62:687-695.",
-   "Stiell IG, Wells GA, Hoag RH, et al. Implementation of the Ottawa Knee Rule for the use of radiography in acute knee injuries. JAMA. 1997;278:2075-2079.",
-   "American Academy of Orthopaedic Surgeons (AAOS). Management of Anterior Cruciate Ligament Injuries: Evidence-Based Clinical Practice Guideline. 2022."
+    "noyes",
+    "ottawa",
+    "American Academy of Orthopaedic Surgeons. [Management of Anterior Cruciate Ligament Injuries: Clinical Practice Guideline](https://www.aaos.org/quality/quality-programs/clinical-practice-guidelines/). 2022."
   ]
  },
  {
@@ -3903,10 +3903,10 @@ export const answers: Answer[] = [
    }
   ],
   "refs": [
-   "Grindem H, Snyder-Mackler L, Moksnes H, Engebretsen L, Risberg MA. Simple decision rules can reduce reinjury risk by 84% after ACL reconstruction: the Delaware-Oslo ACL cohort study. Br J Sports Med. 2016;50:804-808.",
-   "Ardern CL, Taylor NF, Feller JA, Webster KE. Fifty-five per cent return to competitive sport following anterior cruciate ligament reconstruction surgery: an updated systematic review and meta-analysis including aspects of physical functioning and contextual factors. Br J Sports Med. 2014;48:1543-1552.",
-   "Ardern CL, Glasgow P, Schneiders A, et al. 2016 Consensus statement on return to sport from the First World Congress in Sports Physical Therapy, Bern. Br J Sports Med. 2016;50:853-864.",
-   "American Academy of Orthopaedic Surgeons (AAOS). Management of Anterior Cruciate Ligament Injuries: Evidence-Based Clinical Practice Guideline. 2022."
+    "grindem",
+    "ardern",
+    "bern",
+    "American Academy of Orthopaedic Surgeons. [Management of Anterior Cruciate Ligament Injuries: Clinical Practice Guideline](https://www.aaos.org/quality/quality-programs/clinical-practice-guidelines/). 2022."
   ]
  },
  {
@@ -4066,9 +4066,9 @@ export const answers: Answer[] = [
    }
   ],
   "refs": [
-   "American Academy of Orthopaedic Surgeons (AAOS). OrthoInfo: Meniscus Tears.",
-   "Paxton ES, Stock MV, Brophy RH. Meniscal repair versus partial meniscectomy: a systematic review comparing reoperation rates and clinical outcomes. Arthroscopy. 2011;27:1275-1288.",
-   "Siemieniuk RAC, Harris IA, Agoritsas T, et al. Arthroscopic surgery for degenerative knee arthritis and meniscal tears: a clinical practice guideline. BMJ. 2017;357:j1982."
+    "American Academy of Orthopaedic Surgeons, OrthoInfo. [Meniscus Tears](https://orthoinfo.aaos.org/en/diseases--conditions/meniscus-tears/).",
+    "paxton",
+    "siemieniuk"
   ]
  },
  {
@@ -4231,11 +4231,11 @@ export const answers: Answer[] = [
    }
   ],
   "refs": [
-   "Sihvonen R, Paavola M, Malmivaara A, et al. Arthroscopic partial meniscectomy versus sham surgery for a degenerative meniscal tear. N Engl J Med. 2013;369:2515-2524.",
-   "Katz JN, Brophy RH, Chaisson CE, et al. Surgery versus physical therapy for a meniscal tear and osteoarthritis. N Engl J Med. 2013;368:1675-1684.",
-   "Siemieniuk RAC, Harris IA, Agoritsas T, et al. Arthroscopic surgery for degenerative knee arthritis and meniscal tears: a clinical practice guideline. BMJ. 2017;357:j1982.",
-   "Paxton ES, Stock MV, Brophy RH. Meniscal repair versus partial meniscectomy: a systematic review comparing reoperation rates and clinical outcomes. Arthroscopy. 2011;27:1275-1288.",
-   "Kise NJ, Risberg MA, Stensrud S, et al. Exercise therapy versus arthroscopic partial meniscectomy for degenerative meniscal tear in middle aged patients: randomised controlled trial with two year follow-up. BMJ. 2016;354:i3740."
+    "sihvonen",
+    "katz",
+    "siemieniuk",
+    "paxton",
+    "kise"
   ]
  },
  {
@@ -4402,9 +4402,9 @@ export const answers: Answer[] = [
    }
   ],
   "refs": [
-   "American Academy of Orthopaedic Surgeons (AAOS). Management of Anterior Cruciate Ligament Injuries: Evidence-Based Clinical Practice Guideline. 2022.",
-   "Frobell RB, Roos EM, Roos HP, Ranstam J, Lohmander LS. A randomized trial of treatment for acute anterior cruciate ligament tears. N Engl J Med. 2010;363:331-342.",
-   "Paxton ES, Stock MV, Brophy RH. Meniscal repair versus partial meniscectomy: a systematic review comparing reoperation rates and clinical outcomes. Arthroscopy. 2011;27:1275-1288."
+    "American Academy of Orthopaedic Surgeons. [Management of Anterior Cruciate Ligament Injuries: Clinical Practice Guideline](https://www.aaos.org/quality/quality-programs/clinical-practice-guidelines/). 2022.",
+    "frobell",
+    "paxton"
   ]
  },
  {
@@ -4567,10 +4567,10 @@ export const answers: Answer[] = [
    }
   ],
   "refs": [
-   "Siemieniuk RAC, Harris IA, Agoritsas T, et al. Arthroscopic surgery for degenerative knee arthritis and meniscal tears: a clinical practice guideline. BMJ. 2017;357:j1982.",
-   "American Academy of Orthopaedic Surgeons (AAOS). OrthoInfo: Knee Arthroscopy.",
-   "Sihvonen R, Paavola M, Malmivaara A, et al. Arthroscopic partial meniscectomy versus sham surgery for a degenerative meniscal tear. N Engl J Med. 2013;369:2515-2524.",
-   "American Academy of Orthopaedic Surgeons (AAOS). Management of Anterior Cruciate Ligament Injuries: Evidence-Based Clinical Practice Guideline. 2022."
+    "siemieniuk",
+    "American Academy of Orthopaedic Surgeons, OrthoInfo. [Knee Arthroscopy](https://orthoinfo.aaos.org/en/treatment/knee-arthroscopy/).",
+    "sihvonen",
+    "American Academy of Orthopaedic Surgeons. [Management of Anterior Cruciate Ligament Injuries: Clinical Practice Guideline](https://www.aaos.org/quality/quality-programs/clinical-practice-guidelines/). 2022."
   ]
  },
  {
@@ -4612,7 +4612,7 @@ export const answers: Answer[] = [
        [
         "Hospital stay",
         "Day care to 1 night",
-        "1 to 5 days, depending on surgery"
+        "About 3 to 4 days, depending on surgery"
        ],
        [
         "Early pain",
@@ -4744,9 +4744,9 @@ export const answers: Answer[] = [
    }
   ],
   "refs": [
-   "American Academy of Orthopaedic Surgeons (AAOS). OrthoInfo: Knee Arthroscopy.",
-   "Siemieniuk RAC, Harris IA, Agoritsas T, et al. Arthroscopic surgery for degenerative knee arthritis and meniscal tears: a clinical practice guideline. BMJ. 2017;357:j1982.",
-   "National Institute for Health and Care Excellence (NICE). Joint replacement (primary): hip, knee and shoulder. NICE guideline NG157. 2020."
+    "American Academy of Orthopaedic Surgeons, OrthoInfo. [Knee Arthroscopy](https://orthoinfo.aaos.org/en/treatment/knee-arthroscopy/).",
+    "siemieniuk",
+    "ng157"
   ]
  },
  {
@@ -4902,9 +4902,9 @@ export const answers: Answer[] = [
    }
   ],
   "refs": [
-   "Dubois B, Esculier JF. Soft-tissue injuries simply need PEACE and LOVE. Br J Sports Med. 2020;54:72-73.",
-   "Noyes FR, Bassett RW, Grood ES, Butler DL. Arthroscopy in acute traumatic hemarthrosis of the knee: incidence of anterior cruciate tears and other injuries. J Bone Joint Surg Am. 1980;62:687-695.",
-   "American Academy of Orthopaedic Surgeons (AAOS). OrthoInfo: Meniscus Tears."
+    "peace",
+    "noyes",
+    "American Academy of Orthopaedic Surgeons, OrthoInfo. [Meniscus Tears](https://orthoinfo.aaos.org/en/diseases--conditions/meniscus-tears/)."
   ]
  },
  {
@@ -5073,9 +5073,9 @@ export const answers: Answer[] = [
    }
   ],
   "refs": [
-   "Crossley KM, van Middelkoop M, Callaghan MJ, et al. 2016 Patellofemoral pain consensus statement from the 4th International Patellofemoral Pain Research Retreat, Manchester. Part 2: recommended physical interventions. Br J Sports Med. 2016;50:844-852.",
-   "Dubois B, Esculier JF. Soft-tissue injuries simply need PEACE and LOVE. Br J Sports Med. 2020;54:72-73.",
-   "Ardern CL, Glasgow P, Schneiders A, et al. 2016 Consensus statement on return to sport from the First World Congress in Sports Physical Therapy, Bern. Br J Sports Med. 2016;50:853-864."
+    "pfp16",
+    "peace",
+    "bern"
   ]
  }
 ];

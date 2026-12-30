@@ -15,7 +15,7 @@ export const post: Post = {
     "Blood thinners after knee replacement"
   ],
   "date": "2026-12-10",
-  "updated": "2026-12-27",
+  "updated": "2026-12-30",
   "author": "Dr. Sumit Anand",
   "reviewed": "2026-12-10",
   "art": "knee",
@@ -153,7 +153,7 @@ export const post: Post = {
   ],
   "refs": [
     "American Academy of Orthopaedic Surgeons, OrthoInfo. [Deep Vein Thrombosis](https://orthoinfo.aaos.org/en/diseases--conditions/deep-vein-thrombosis/)",
-    "National Institute for Health and Care Excellence. [Venous thromboembolism in over 16s (NG89)](https://www.nice.org.uk/guidance/NG89). 2018, updated 2019.",
+    "ng89",
     "American Academy of Orthopaedic Surgeons. [Guideline on preventing venous thromboembolic disease after elective hip and knee arthroplasty, summary](https://pmc.ncbi.nlm.nih.gov/articles/PMC3326685).",
     "Gainer J, Baker JF. [Aspirin for venous thromboembolism prophylaxis after hip and knee arthroplasty is not one-size-fits-all](https://www.aaos.org/aaosnow/2026/apr/clinical/clinical02/). AAOS Now, April 2026."
   ],

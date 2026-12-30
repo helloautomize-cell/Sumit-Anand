@@ -34,7 +34,7 @@ export const parts = [
 export const options = [
   { k: "Exercises and weight care", when: "Early to moderate arthritis", d: "Strengthening the thigh and hip muscles takes load off the knee. Losing even a few kilograms, where needed, reduces pain on stairs.", time: "Weeks to months" },
   { k: "Medicines and injections", when: "Flares and moderate pain", d: "Pain relievers for short periods, and injections into the knee to settle a flare. They ease symptoms but do not regrow cartilage.", time: "Days to weeks" },
-  { k: "Partial knee replacement", when: "Wear in one part of the knee", d: "If only the inner or outer side is worn and the ligaments are healthy, only that side is resurfaced. Recovery is often quicker.", time: "2 to 3 days in hospital" },
+  { k: "Partial knee replacement", when: "Wear in one part of the knee", d: "If only the inner or outer side is worn and the ligaments are healthy, only that side is resurfaced. Recovery is often quicker.", time: "3 to 4 days in hospital" },
   { k: "Total knee replacement", when: "Wear across the knee, daily life limited", d: "The whole joint surface is resurfaced. It is considered when the steps above no longer keep you walking, sleeping and working.", time: "3 to 4 days in hospital" },
 ];
 

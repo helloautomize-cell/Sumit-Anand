@@ -16,7 +16,7 @@ export const post: Post = {
     "persistent pain after knee replacement"
   ],
   "date": "2026-12-21",
-  "updated": "2026-12-27",
+  "updated": "2026-12-30",
   "author": "Dr. Sumit Anand",
   "reviewed": "2026-12-21",
   "art": "knee",

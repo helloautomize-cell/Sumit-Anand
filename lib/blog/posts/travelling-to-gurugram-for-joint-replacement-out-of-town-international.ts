@@ -16,7 +16,7 @@ export const post: Post = {
     "hip replacement from abroad"
   ],
   "date": "2026-12-26",
-  "updated": "2026-12-27",
+  "updated": "2026-12-30",
   "author": "Dr. Sumit Anand",
   "reviewed": "2026-12-26",
   "art": "prep",
@@ -164,7 +164,7 @@ export const post: Post = {
   ],
   "refs": [
     "American Academy of Orthopaedic Surgeons, OrthoInfo. [Preparing for Joint Replacement Surgery](https://orthoinfo.aaos.org/en/treatment/preparing-for-joint-replacement-surgery)",
-    "National Institute for Health and Care Excellence. [Joint replacement (primary): hip, knee and shoulder (NG157)](https://www.nice.org.uk/guidance/ng157). 2020.",
+    "ng157",
     "American Academy of Orthopaedic Surgeons, OrthoInfo. [Deep Vein Thrombosis](https://orthoinfo.aaos.org/en/diseases--conditions/deep-vein-thrombosis/)"
   ],
   "related": [

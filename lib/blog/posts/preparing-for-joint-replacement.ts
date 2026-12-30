@@ -10,7 +10,7 @@ export const post: Post = {
   category: "Before surgery",
   tags: ["Knee replacement", "Hip replacement", "Recovery", "Home safety"],
   date: "2026-12-04",
-  updated: "2026-12-27",
+  updated: "2026-12-30",
   author: "Dr. Sumit Anand",
   reviewed: "2026-12-04",
   hero: { label: "Older couple setting up a raised chair and walker at home before surgery" },
@@ -211,11 +211,11 @@ export const post: Post = {
     { q: "Will my operation be postponed if I have a small cut on my leg?", a: "It may be. Any break in the skin near the operation site can let bacteria in. Tell the team about cuts, boils, rashes or insect bites as soon as you notice them. Often a short course of treatment is enough and the date moves by only a few days." },
   ],
   refs: [
-    "National Institute for Health and Care Excellence (NICE). Joint replacement (primary): hip, knee and shoulder. NICE guideline NG157. 2020.",
-    "Wainwright TW, Gill M, McDonald DA, et al. Consensus statement for perioperative care in total hip replacement and total knee replacement surgery: Enhanced Recovery After Surgery (ERAS) Society recommendations. Acta Orthop. 2020;91:3-19.",
+    "ng157",
+    "eras",
     "Parvizi J, Gehrke T, et al. Proceedings of the International Consensus Meeting on Orthopedic Infections. 2018. Sections on glycaemic control and smoking before arthroplasty.",
-    "Moyer R, Ikert K, Long K, Marsh J. The value of preoperative exercise and education for patients undergoing total hip and knee arthroplasty: a systematic review and meta-analysis. JBJS Rev. 2017;5(12):e2.",
-    "American Academy of Orthopaedic Surgeons. OrthoInfo: Preparing for joint replacement surgery. Accessed December 2026.",
+    "moyer",
+    "American Academy of Orthopaedic Surgeons, OrthoInfo. [Preparing for Joint Replacement Surgery](https://orthoinfo.aaos.org/en/treatment/preparing-for-joint-replacement-surgery)"
   ],
   related: [
     { t: "How long does it take to recover from knee replacement?", href: "/answers/knee-replacement-recovery-time/", kind: "Answer" },

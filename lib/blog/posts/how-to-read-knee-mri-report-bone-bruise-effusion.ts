@@ -16,7 +16,7 @@ export const post: Post = {
     "degenerative changes knee MRI"
   ],
   "date": "2026-12-24",
-  "updated": "2026-12-27",
+  "updated": "2026-12-30",
   "author": "Dr. Sumit Anand",
   "reviewed": "2026-12-24",
   "art": "knee",
@@ -135,7 +135,7 @@ export const post: Post = {
     },
     {
       "t": "p",
-      "x": "Studies of people without knee pain find meniscus changes and cartilage thinning on MRI, more so with age, so a scan finding may be an innocent bystander. Treatment based on the picture alone can lead to unnecessary surgery."
+      "x": "Studies of people without knee pain find meniscus changes and cartilage thinning on MRI, more so with age, so a scan finding may be an innocent bystander.[^englund,culvenor] Treatment based on the picture alone can lead to unnecessary surgery."
     },
     {
       "t": "h2",

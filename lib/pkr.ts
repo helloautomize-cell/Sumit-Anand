@@ -31,7 +31,7 @@ export const compartments = [
 
 export const vsRows = [
   { k: "Cut on the skin", p: "About 8 to 10 cm", t: "About 12 to 18 cm", pv: 45, tv: 85 },
-  { k: "Hospital stay", p: "1 to 3 days", t: "3 to 4 days", pv: 40, tv: 75 },
+  { k: "Hospital stay", p: "3 to 4 days", t: "3 to 4 days", pv: 75, tv: 75 },
   { k: "Back to light daily life", p: "About 3 to 6 weeks", t: "About 6 to 12 weeks", pv: 40, tv: 80 },
   { k: "Typical bend afterwards", p: "Often 120 degrees or more", t: "Often 110 to 120 degrees", pv: 92, tv: 80 },
   { k: "Ligaments kept", p: "All four, including the ACL", t: "Usually the ACL is removed", pv: 100, tv: 60 },
@@ -57,7 +57,7 @@ export const steps = [
 
 export const recovery = [
   { when: "Day 0 to 1", t: "On your feet", d: "Most people stand and walk with a walker the same evening or the next morning. Pain is controlled with the nerve block, tablets and ice. Ankle pumps start straight away to keep blood moving.", img: "Patient walking with a walker beside the physiotherapist" },
-  { when: "Day 1 to 3", t: "Home", d: "You go home once you can walk safely, manage a few stairs and get in and out of bed. For many people that is day one or two. A physiotherapy plan goes home with you.", img: "Patient climbing hospital stairs with a stick" },
+  { when: "Day 2 to 4", t: "Stairs, then home", d: "Stair practice starts from about day 2. You go home on day 3 or 4, once you can walk safely, manage a few stairs and get in and out of bed. A physiotherapy plan goes home with you.", img: "Patient climbing hospital stairs with a stick" },
   { when: "Day 12 to 15", t: "First review", d: "Dr. Anand checks the wound, removes stitches or clips if needed and looks at how far the knee bends. Most people are moving from a walker to a stick by now.", img: "Wound check and bend measurement in clinic" },
   { when: "Weeks 3 to 6", t: "Walking freely", d: "Many people walk without a stick at around three to four weeks. Desk work often restarts at two to four weeks, and driving at around three to six weeks once you can brake firmly and are off strong pain medicines.", img: "Patient walking outdoors without support" },
   { when: "Month 3", t: "Back to normal days", d: "Long walks, cycling and swimming are usually comfortable. Swelling settles a little more each week. Most people forget about the knee for much of the day.", img: "Patient cycling on a stationary bike" },

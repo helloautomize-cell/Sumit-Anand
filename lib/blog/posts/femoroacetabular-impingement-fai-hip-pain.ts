@@ -16,7 +16,7 @@ export const post: Post = {
     "hip impingement treatment"
   ],
   "date": "2026-12-19",
-  "updated": "2026-12-27",
+  "updated": "2026-12-30",
   "author": "Dr. Sumit Anand",
   "reviewed": "2026-12-19",
   "art": "hip",

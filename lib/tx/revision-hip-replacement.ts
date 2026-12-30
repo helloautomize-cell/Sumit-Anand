@@ -16,7 +16,7 @@ const d: Tx = {
     kept: { t: "What revision aims for", items: ["A clear cause, found before surgery", "A secure cup and stem", "Lost bone rebuilt", "A hip that stays in joint"] },
     stat: { n: 85, suffix: "%", t: "or more of hip replacements are still working 15 years on, in registry data" },
   },
-  ribbon: ["Infection ruled out first", "Revision cups and long stems", "Bone graft and metal augments", "Hospital stay of about 5 to 7 days", "Dual mobility for unstable hips", "Trained at Schulthess Klinik, Zurich"],
+  ribbon: ["Infection ruled out first", "Revision cups and long stems", "Bone graft and metal augments", "Hospital stay of about 3 to 4 days", "Dual mobility for unstable hips", "Trained at Schulthess Klinik, Zurich"],
   order: ["what", "explore", "vs", "fit", "op", "evidence", "recovery", "risks", "doctor"],
   what: {
     head: "Redoing a hip, *part* by part.",
@@ -74,7 +74,7 @@ const d: Tx = {
       { t: "Fixing the new stem", d: "A longer stem is fitted to grip strong bone lower in the thigh. Trials check leg length and stability.", img: "Long revision stem being fitted" },
       { t: "Stability and closing", d: "A larger head or dual mobility bearing is chosen if needed. Muscles are repaired carefully, as they protect against dislocation.", img: "Dual mobility bearing before final reduction" },
     ],
-    end: "A revision hip usually takes **2 to 4 hours**. You stay in hospital for about **5 to 7 days**.",
+    end: "A revision hip usually takes **2 to 4 hours**. You stay in hospital for about **3 to 4 days**, or longer if an infection is being treated.",
   },
   evidence: {
     head: "What the *data* tell us.", lede: "Registries and long-term studies guide how revisions are planned and what to expect.",
@@ -88,7 +88,7 @@ const d: Tx = {
     head: "Patient, steady *progress*.", lede: "Recovery after a revision is longer than after a first hip. Weight-bearing advice depends on how much bone was rebuilt.",
     items: [
       { when: "Day 1 to 2", t: "First steps", d: "Most people stand with a walker within a day or two. Some need to keep weight off the leg partly for a few weeks while bone graft takes.", img: "Patient standing with a walker" },
-      { when: "Day 5 to 7", t: "Home", d: "You go home once you can walk safely and manage stairs. Antibiotics continue if infection was treated.", img: "Patient practising stairs" },
+      { when: "Day 3 to 4", t: "Home", d: "You go home once you can walk safely and manage stairs. Antibiotics continue if infection was treated.", img: "Patient practising stairs" },
       { when: "Week 2", t: "Results review", d: "The wound is checked and laboratory results from the samples are reviewed to confirm or rule out infection.", img: "Clinic review of results" },
       { when: "Weeks 6 to 12", t: "More weight, less support", d: "Weight on the leg increases as X-rays show the bone healing. Most move to a stick in this period.", img: "Follow-up X-ray review" },
       { when: "Month 3 to 6", t: "Strength", d: "Hip muscle strengthening is the key to stability and a good walk. Physiotherapy continues.", img: "Patient doing hip strengthening exercises" },
@@ -120,7 +120,7 @@ const d: Tx = {
     { q: "How long does a revision hip last?", a: "Many revision hips last well for years, though on average not as long as a first hip. Results depend on the reason for revision, the bone available and whether infection was present." },
     { q: "Will I need a walker for long?", a: "If bone graft was used, you may need to limit weight on the leg for six weeks or more. Most people use a walker, then a stick, for a few months." },
     { q: "Is it safe to wait?", a: "It depends on the cause. Loosening with growing bone loss is better treated sooner, while the bone is still strong. A stable hip with mild symptoms can sometimes be watched with regular X-rays." },
-    { q: "What does a revision cost?", a: "Revision costs more than a first hip replacement because of special implants, longer surgery and a longer stay. Most insurance policies cover medically needed revision. The hospital gives a written estimate once the plan is made." },
+    { q: "What does a revision cost?", a: "Revision costs more than a first hip replacement because of special implants, longer surgery and more detailed planning. Most insurance policies cover medically needed revision. The hospital gives a written estimate once the plan is made." },
   ],
   related: [
     { href: "/treatments/revision-knee-replacement/", t: "Revision knee replacement", d: "Redoing a failed knee replacement.", icon: "revision" },

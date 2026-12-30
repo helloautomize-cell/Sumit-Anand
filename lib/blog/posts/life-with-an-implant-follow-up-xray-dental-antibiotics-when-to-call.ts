@@ -16,6 +16,7 @@ export const post: Post = {
     "implant check-up schedule"
   ],
   "date": "2026-12-26",
+  "updated": "2026-12-30",
   "author": "Dr. Sumit Anand",
   "reviewed": "2026-12-26",
   "art": "prep",
@@ -159,7 +160,7 @@ export const post: Post = {
     }
   ],
   "refs": [
-    "American Dental Association. Antibiotic Prophylaxis Prior to Dental Procedures (ada.org), citing the January 2015 ADA clinical practice guideline: in general, prophylactic antibiotics are not recommended before dental procedures for patients with prosthetic joint implants. Later ADA guidance emphasises shared decision-making."
+    "American Dental Association. [Antibiotic Prophylaxis Prior to Dental Procedures](https://www.ada.org/resources/ada-library/oral-health-topics/antibiotic-prophylaxis/)."
   ],
   "related": [
     {

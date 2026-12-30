@@ -4,7 +4,7 @@ const d: Tx = {
   slug: "total-hip-replacement", title: "Total hip replacement", body: "Hip",
   alt: ["Total hip arthroplasty", "Hip joint replacement"],
   metaTitle: "Total Hip Replacement in Gurugram | Dr. Sumit Anand",
-  metaDesc: "Total hip replacement explained: who it is for, the parts of a new hip, cemented or uncemented, the operation, recovery and risks. Dr. Sumit Anand, Miracle Apollo Spectra, Gurugram.",
+  metaDesc: "Total hip replacement in Gurugram, including the direct anterior approach: who it is for, the parts of a new hip, recovery and risks. Dr. Sumit Anand.",
   parent: { href: "/hip/", t: "Hip care" }, reviewed: "2026-12-03",
   hero: {
     variant: "mosaic", lines: ["A new ball,", "a new socket,", "a new *stride*."], eyebrow: "Total hip replacement",
@@ -17,8 +17,8 @@ const d: Tx = {
     kept: { t: "What a new hip gives back", items: ["Relief from groin and thigh pain", "Sleep without hip pain", "Putting on socks and shoes", "Walking without a limp"] },
     stat: { n: 58, suffix: "%", t: "of hip replacements still in place after 25 years, in pooled registry data" },
   },
-  ribbon: ["Walking within a day", "Home in 3 to 4 days", "About 1 to 1.5 hours in theatre", "Ball, liner, cup and stem", "Cemented or uncemented", "Called the operation of the century"],
-  order: ["what", "explore", "fit", "vs", "recovery", "op", "front", "evidence", "risks", "doctor"],
+  ribbon: ["Walking within a day", "Home in 3 to 4 days", "About 1 to 1.5 hours in theatre", "Direct anterior approach available", "Ball, liner, cup and stem", "Cemented or uncemented", "Called the operation of the century"],
+  order: ["what", "front", "explore", "fit", "vs", "recovery", "op", "evidence", "risks", "doctor"],
   what: {
     head: "Replacing a worn ball and *socket*.",
     paras: [
@@ -28,14 +28,17 @@ const d: Tx = {
     ],
   },
   front: {
-    "label": "Direct anterior approach",
-    "head": "Hip replacement from the *front*.",
-    "paras": [
-      "In the direct anterior approach (DAA) the surgeon reaches the hip through a cut at the front, working through a natural gap between muscles instead of cutting through them. You usually lie on your back. It is now very much in demand, and many patients ask for it by name.",
-      "What it can offer: pooled results of randomised trials show faster early recovery and a slightly shorter hospital stay than the approach from the back, and some show less pain in the first days. Fewer early movement precautions are often advised.",
-      "What to weigh: the operation usually takes longer, numbness over the outer thigh from a small skin nerve is clearly more common, some pooled studies report more cracks in the thigh bone during surgery, and there is a learning curve for the surgeon. The early advantage narrows over the following weeks to months, and long-term results are similar between approaches.",
-      "It does not suit every hip. Body shape, bone strength, earlier surgery or metalwork and unusual anatomy all matter. Ask at your consultation whether the front route is right for your hip."
-    ]
+    label: "Direct anterior approach",
+    head: "Hip replacement from the *front*.",
+    paras: [
+      "Dr. Sumit Anand performs direct anterior hip replacement himself. In this approach, the surgeon reaches the hip through a cut at the front of the thigh and works through a natural gap between the muscles, moving them aside instead of cutting across them. You lie on your back.",
+      "Many patients now ask for it by name. It suits many hips, though not all of them, so he decides with you after examining the hip and studying the X-rays.",
+    ],
+    points: [
+      { t: "What it can offer", icon: "spark", items: ["Easier walking in the first weeks, in pooled trials", "Less pain in the first days, in some studies", "Fewer movement limits early on, for many patients", "Leg length that can be checked directly, with you lying flat"] },
+      { t: "What to weigh", icon: "scan", items: ["The operation usually takes longer", "A numb patch on the outer thigh is more common", "The early lead narrows over weeks to months", "Long-term results are similar to other approaches"] },
+      { t: "When another route may be safer", icon: "route", items: ["Very soft or fragile bone", "Metalwork or scars from earlier hip surgery", "Unusual hip shape since childhood", "A deep skin fold over the front of the hip"] },
+    ],
   },
   explore: {
     label: "Parts of a new hip", head: "Four parts, one *smooth* joint.", lede: "A total hip replacement is made of four parts that work together. Tap each to see what it does.",
@@ -90,7 +93,7 @@ const d: Tx = {
     head: "A new hip in about *an hour*.",
     steps: [
       { t: "Anaesthesia", d: "Usually a spinal anaesthetic with sedation if you wish. Antibiotics are given and a medicine to reduce bleeding.", img: "Anaesthetist preparing the spinal injection" },
-      { t: "The approach", d: "Usually you lie on your side, and a cut of about 10 to 15 cm on the side or back of the hip gives access to the joint. In the direct anterior approach you lie on your back and the cut is at the front.", img: "Patient positioned on the side for hip surgery" },
+      { t: "The approach", d: "The route is chosen for your hip. In the direct anterior approach you lie on your back and the cut is at the front of the thigh. In the other approaches you lie on your side, with a cut of about 10 to 15 cm on the side or back of the hip.", img: "Patient positioned on the side for hip surgery" },
       { t: "Removing the worn ball", d: "The hip is gently moved out of its socket and the worn ball is removed at a planned level on the thigh bone.", img: "Removed femoral head showing worn cartilage" },
       { t: "Preparing the socket", d: "The socket is shaped with round reamers until healthy bone is reached, and the new cup and liner are fitted.", img: "Reamer shaping the hip socket" },
       { t: "Preparing the thigh bone", d: "The thigh bone is shaped with rasps to take the stem. A trial head is fitted and leg length and stability are checked.", img: "Trial stem and head in place" },
@@ -102,8 +105,8 @@ const d: Tx = {
     head: "One of the most *reliable* operations.", lede: "Total hip replacement has decades of data behind it. These are the headline findings.",
     items: [
       { big: "Century", unit: "operation of the century", t: "A landmark review", d: "A widely cited review in The Lancet called total hip replacement the operation of the century, because of how reliably it relieves pain and restores function across age groups.", src: "Learmonth ID et al. The Lancet, 2007" },
-      { big: "58%", count: 58, unit: "in place at 25 years", t: "How long hips last", d: "Pooling national registry data, about 58 in 100 hip replacements were still in place 25 years after surgery, and many more at 15 years. Most people over 70 will never need a redo.", src: "Evans JT et al. The Lancet, 2019" },
-      { big: "Wear", unit: "much lower today", t: "Modern bearings", d: "Highly cross-linked polyethylene and ceramic heads wear far more slowly than older plastics, and registry data show lower revision for wear with these bearings.", src: "National joint registry reports" },
+      { big: "58%", count: 58, unit: "in place at 25 years", t: "How long hips last", d: "Pooling national registry data, about 58 in 100 hip replacements were still in place 25 years after surgery. Many were older designs: a 2026 analysis of modern hips found 93.6 in 100 in place at 20 years.", src: "Evans JT et al. The Lancet, 2019" },
+      { big: "Wear", unit: "much lower today", t: "Modern bearings", d: "Highly cross-linked polyethylene and ceramic heads wear far more slowly than older plastics, and registry data show lower revision for wear with these bearings.", src: "Pentland V et al. The Lancet, 2026" },
     ],
   },
   risks: {
@@ -121,7 +124,7 @@ const d: Tx = {
   },
   doctor: {
     head: "Hips, from first visit to *follow-up*.", src: "dresden-morning-conference.webp", alt: "Dr. Sumit Anand at the morning conference during his fellowship in Dresden, Germany",
-    text: "Dr. Sumit Anand trained in hip and knee replacement for three years at AIIMS, New Delhi, then in fellowships at Englewood in the USA, Carl Gustav Carus in Dresden and Schulthess Klinik in Zurich. He plans each hip on your X-rays, does the operation himself and sees you through recovery.",
+    text: "Dr. Sumit Anand trained in hip and knee replacement for three years at AIIMS, New Delhi, then in fellowships at Englewood in the USA, Carl Gustav Carus in Dresden and Schulthess Klinik in Zurich. He offers the direct anterior approach where it suits the hip, plans each operation on your X-rays, operates himself and sees you through recovery.",
   },
   faqs: [
     { q: "Am I too young for a hip replacement?", a: "There is no fixed age. Younger people do have a higher chance of needing a redo in their lifetime because they live longer and are more active, but modern bearings last well. If the hip is badly damaged and limiting your life, age alone is not a reason to wait." },
@@ -130,7 +133,7 @@ const d: Tx = {
     { q: "What are hip precautions?", a: "For the first six weeks or so you avoid bending the hip past 90 degrees, crossing your legs and very low seats, depending on the approach used. A raised toilet seat and a long-handled shoe horn make this easier." },
     { q: "Will my legs be the same length?", a: "The aim is equal leg lengths and good stability, planned on the X-ray before surgery. Small differences can happen and usually are not noticed. Occasionally a shoe raise is used." },
     { q: "Can both hips be replaced?", a: "Yes. Both hips can be replaced at the same operation or a few weeks to months apart. The choice depends on your health and how much help you have at home." },
-    { q: "What is the anterior approach?", a: "The direct anterior approach reaches the hip from the front, between muscles. Early recovery is often a little faster, with a higher chance of numbness over the outer thigh. Long-term results are similar between approaches, so careful surgery and correct implant placement matter most. He explains which approach he advises for your hip and why." },
+    { q: "Does Dr. Anand do the direct anterior approach?", a: "Yes, he performs it himself. The direct anterior approach reaches the hip from the front, between muscles. Early recovery is often a little faster, with a higher chance of numbness over the outer thigh. Long-term results are similar between approaches, so he explains which one he advises for your hip and why." },
     { q: "What does it cost, and does insurance cover it?", a: "The cost depends on the implant type, the room category and your insurance. Most health insurance policies cover medically needed hip replacement. The hospital gives a written estimate after your consultation." },
   ],
   related: [

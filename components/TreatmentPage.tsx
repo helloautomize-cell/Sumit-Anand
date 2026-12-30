@@ -4,6 +4,10 @@ import Reveal from "@/components/Reveal";
 import Icon from "@/components/Icon";
 import Ph from "@/components/Ph";
 import StatusChip from "@/components/StatusChip";
+import SourceList from "@/components/SourceList";
+import { pageSources, sourceUrl } from "@/lib/sources";
+import ApproachMap from "@/components/ApproachMap";
+import VideoRow from "@/components/VideoRow";
 import BeforeAfter from "@/components/BeforeAfter";
 import { acc } from "@/components/Acc";
 import { Count, Explore, FaqFilter, FitCards, Motion, OpTrack, Switch } from "@/components/Tx";
@@ -13,6 +17,12 @@ import { abs } from "@/lib/seo";
 import { askWa, bookWa, img, site } from "@/lib/site";
 
 const Arrow = () => <span aria-hidden="true">→</span>;
+
+/** Study credit, linked to the paper when it is in the page's source list */
+export function Credit({ src, slug }: { src: string; slug: string }) {
+  const href = sourceUrl(src, pageSources[slug]);
+  return <cite>{href ? <a href={href} target="_blank" rel="noopener">{src}</a> : src}</cite>;
+}
 
 // A photo if we have one, a labelled placeholder if not
 export function Shot({ p, par, tone }: { p: Pic; par?: string; tone?: "light" | "dark" }) {
@@ -125,10 +135,28 @@ const blocks: Record<Block, (d: Tx) => React.ReactNode> = {
     </section>
   ),
   front: (d) => d.front && (
-    <section className="sec pk-what" id="anterior-approach" key="front">
-      <div className="wrap pk-what-grid">
-        <div className="pk-what-l" data-reveal><p className="label">{d.front.label}</p><h2 className="h2">{acc(d.front.head)}</h2></div>
-        <div className="pk-what-r" data-reveal>{d.front.paras.map((p, i) => <p key={i} className={i ? "" : "pk-drop"}>{p}</p>)}</div>
+    <section className="sec daa paper-2 rounded-top" id="anterior-approach" key="front">
+      <div className="wrap">
+        <div className="daa-grid">
+          <div>
+            <div data-reveal><p className="label">{d.front.label}</p><h2 className="h2">{acc(d.front.head)}</h2></div>
+            <div className="daa-txt" data-reveal>{d.front.paras.map((p) => <p key={p}>{p}</p>)}</div>
+            <div className="cta-row" data-reveal>
+              <a className="btn btn-primary" href={askWa("the direct anterior approach for hip replacement")} target="_blank" rel="noopener">Ask if it suits your hip</a>
+              <a className="btn btn-ghost" href="/blog/hip-replacement-approaches-anterior-posterior-lateral/">Compare the approaches</a>
+            </div>
+          </div>
+          <ApproachMap />
+        </div>
+        <ul className="daa-pts">
+          {d.front.points.map((x, i) => (
+            <li key={x.t} data-reveal style={{ transitionDelay: `${i * 90}ms` }}>
+              <Icon name={x.icon} size={28} />
+              <h3>{x.t}</h3>
+              <ul>{x.items.map((t) => <li key={t}>{t}</li>)}</ul>
+            </li>
+          ))}
+        </ul>
       </div>
     </section>
   ),
@@ -225,7 +253,7 @@ const blocks: Record<Block, (d: Tx) => React.ReactNode> = {
           {d.evidence.items.map((e, i) => (
             <li key={e.t} className={`ev-i ${e.big.length > 6 ? "ev-long" : ""}`} data-reveal style={{ transitionDelay: `${i * 110}ms` }}>
               <b className="ev-big">{e.count ? <Count to={e.count} suffix={e.big.replace(/[\d,]/g, "")} /> : e.big}</b>
-              <span className="ev-unit">{e.unit}</span><h3>{e.t}</h3><p>{e.d}</p><cite>{e.src}</cite>
+              <span className="ev-unit">{e.unit}</span><h3>{e.t}</h3><p>{e.d}</p><Credit src={e.src} slug={d.slug} />
             </li>
           ))}
           {d.evidence.ring && (
@@ -234,7 +262,7 @@ const blocks: Record<Block, (d: Tx) => React.ReactNode> = {
                 <svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="50" className="rg-bg" /><circle cx="60" cy="60" r="50" className="rg rg-p" pathLength={100} /></svg>
                 <svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="50" className="rg-bg" /><circle cx="60" cy="60" r="50" className="rg rg-t" pathLength={100} /></svg>
               </div>
-              <h3>{d.evidence.ring.t}</h3><p>{d.evidence.ring.d}</p><cite>{d.evidence.ring.src}</cite>
+              <h3>{d.evidence.ring.t}</h3><p>{d.evidence.ring.d}</p><Credit src={d.evidence.ring.src} slug={d.slug} />
             </li>
           )}
         </ul>
@@ -313,7 +341,7 @@ export function txJsonLd(d: Tx) {
 
 type TailData = { reviewed: string; faqs: { q: string; a: string }[]; related: { href: string; t: string; d: string; icon: string }[]; cta: { head: string; lede: string; topic: string } };
 // FAQ + related + CTA, shared by treatment and condition pages
-export function PageTail({ d, relHead = "Other *options* to know." }: { d: TailData; relHead?: string }) {
+export function PageTail({ d, relHead = "Other *options* to know.", sources = [] }: { d: TailData; relHead?: string; sources?: string[] }) {
   const reviewed = new Date(d.reviewed).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });
   return (
     <>
@@ -336,6 +364,7 @@ export function PageTail({ d, relHead = "Other *options* to know." }: { d: TailD
                 <img src={img("dr-sumit-anand.webp")} alt="" width={64} height={64} loading="lazy" />
                 <p>Medically reviewed by <a href="/about/">Dr. Sumit Anand</a>, {site.degrees}, joint replacement and sports injury surgeon · {site.registration} · Last reviewed {reviewed}</p>
               </div>
+              <SourceList list={sources} />
             </div>
           </div>
         </section>
@@ -382,8 +411,9 @@ export default function TreatmentPage({ d }: { d: Tx }) {
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd(txJsonLd(d)) }} />
         <Hero d={d} />
         {d.order.map((b) => blocks[b](d))}
+        <VideoRow slug={d.slug} />
 
-        <PageTail d={d} />
+        <PageTail d={d} sources={pageSources[d.slug]} />
       </main>
       <Footer />
       <Reveal />

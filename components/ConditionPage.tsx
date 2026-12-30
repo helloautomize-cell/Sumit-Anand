@@ -5,7 +5,9 @@ import Icon from "@/components/Icon";
 import { acc, bold } from "@/components/Acc";
 import { Count, Motion } from "@/components/Tx";
 import { HeroArt, StoryScroll, Todo } from "@/components/Cx";
-import { PageTail, Shot } from "@/components/TreatmentPage";
+import VideoRow from "@/components/VideoRow";
+import { pageSources } from "@/lib/sources";
+import { Credit, PageTail, Shot } from "@/components/TreatmentPage";
 import type { Cx, CxBlock } from "@/lib/cx/types";
 import { breadcrumbNode, faqNode, graph, jsonLd, webpageNode } from "@/lib/schema";
 import { abs } from "@/lib/seo";
@@ -183,7 +185,7 @@ const blocks: Record<CxBlock, (d: Cx) => React.ReactNode> = {
             <li key={n.t} data-reveal>
               <b>{n.pre}<Count to={n.n} suffix={n.suffix} /></b>
               <p>{n.t}</p>
-              <cite>{n.src}</cite>
+              <Credit src={n.src} slug={d.slug} />
             </li>
           ))}
         </ul>
@@ -260,6 +262,7 @@ export default function ConditionPage({ d }: { d: Cx }) {
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd(cxJsonLd(d)) }} />
         <Hero d={d} />
         {d.order.map((b) => blocks[b](d))}
+        <VideoRow slug={d.slug} />
         <section className="sec cx-doc">
           <div className="wrap cx-doc-grid">
             <figure data-reveal="clip">
@@ -274,7 +277,7 @@ export default function ConditionPage({ d }: { d: Cx }) {
             </div>
           </div>
         </section>
-        <PageTail d={d} relHead="Read *next*." />
+        <PageTail d={d} relHead="Read *next*." sources={pageSources[d.slug]} />
       </main>
       <Footer />
       <Reveal />

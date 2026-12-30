@@ -16,6 +16,7 @@ export const post: Post = {
     "hip replacement wear"
   ],
   "date": "2026-12-15",
+  "updated": "2026-12-30",
   "author": "Dr. Sumit Anand",
   "reviewed": "2026-12-15",
   "art": "hip",
@@ -113,7 +114,7 @@ export const post: Post = {
     },
     {
       "t": "p",
-      "x": "A 2019 pooled analysis in The Lancet (Evans and colleagues) of national joint registries found that about 58 in 100 total hip replacements were still in place at 25 years. This describes groups of people, many of whom had older implants, so today's results may differ. Wear and loosening are the main reasons for revision, and both are usually treatable."
+      "x": "A 2019 pooled analysis in The Lancet (Evans and colleagues) of national joint registries found that about 58 in 100 total hip replacements were still in place at 25 years.[^evanship] This describes groups of people, many of whom had older implants, so today's results may differ. Wear and loosening are the main reasons for revision, and both are usually treatable."
     },
     {
       "t": "h2",
@@ -176,7 +177,7 @@ export const post: Post = {
     }
   ],
   "refs": [
-    "Evans JT, et al. How long does a hip replacement last? The Lancet. 2019;393:647-654."
+    "evanship"
   ],
   "related": [
     {

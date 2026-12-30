@@ -30,6 +30,12 @@ export const site = {
   mapEmbed:
     "https://maps.google.com/maps?q=Apollo%20Spectra%20Hospital%2C%20Sector%2082%2C%20Gurugram%2C%20Haryana%20122004&output=embed",
   mapLink: "https://www.google.com/maps/search/?api=1&query=Apollo+Spectra+Hospital+Sector+82+Gurugram",
+  // Instagram and YouTube confirmed 30 Dec 2026
+  social: [
+    { id: "instagram", name: "Instagram", handle: "@dr.sumit.anand", href: "https://www.instagram.com/dr.sumit.anand/" },
+    { id: "youtube", name: "YouTube", handle: "Dr Sumit Anand", href: "https://www.youtube.com/@drsumitanand7936" },
+    { id: "facebook", name: "Facebook", handle: "Dr Sumit Anand", href: "https://www.facebook.com/people/Dr-Sumit-Anand-Knee-Hip-Joint-Replacement/100086720546468/" },
+  ] as const,
   credit: { label: "Automize Media Labs", href: "https://www.automizemedialabs.com/" },
 };
 

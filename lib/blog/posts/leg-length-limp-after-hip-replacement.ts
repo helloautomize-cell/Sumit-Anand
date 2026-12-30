@@ -16,7 +16,7 @@ export const post: Post = {
     "leg feels longer after hip surgery"
   ],
   "date": "2026-12-16",
-  "updated": "2026-12-27",
+  "updated": "2026-12-30",
   "author": "Dr. Sumit Anand",
   "reviewed": "2026-12-16",
   "art": "hip",

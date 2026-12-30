@@ -17,7 +17,7 @@ export const post: Post = {
     "hip replacement planning"
   ],
   "date": "2026-12-26",
-  "updated": "2026-12-27",
+  "updated": "2026-12-30",
   "author": "Dr. Sumit Anand",
   "reviewed": "2026-12-26",
   "art": "prep",
@@ -427,7 +427,7 @@ export const post: Post = {
     }
   ],
   "refs": [
-    "Insurance Regulatory and Development Authority of India. Master Circular on Health Insurance Business (IRDAI/HLT/CIR/PRO/84/5/2024), 29 May 2024. Cashless decision within one hour and final authorisation within three hours of the discharge request, a three-year maximum waiting period for pre-existing conditions and for specific listed procedures, and a five-year moratorium, as reported by Business Today (29 May 2024), Outlook Money and PolicyBazaar."
+    "Insurance Regulatory and Development Authority of India, [Health Department](https://irdai.gov.in/health-dept). Master Circular on Health Insurance Business (IRDAI/HLT/CIR/PRO/84/5/2024), 29 May 2024. Reported in [Business Today](https://www.businesstoday.in/personal-finance/insurance/story/health-insurance-irdai-sets-3-hour-time-limit-for-insurers-to-clear-cashless-claims-details-here-431354-2024-05-29)."
   ],
   "related": [
     {

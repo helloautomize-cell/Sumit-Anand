@@ -16,7 +16,7 @@ export const post: Post = {
     "two-stage revision infection"
   ],
   "date": "2026-12-20",
-  "updated": "2026-12-27",
+  "updated": "2026-12-30",
   "author": "Dr. Sumit Anand",
   "reviewed": "2026-12-20",
   "art": "knee",

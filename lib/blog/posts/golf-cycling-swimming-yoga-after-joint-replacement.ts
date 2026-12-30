@@ -16,7 +16,7 @@ export const post: Post = {
     "sports after hip replacement"
   ],
   "date": "2026-12-13",
-  "updated": "2026-12-27",
+  "updated": "2026-12-30",
   "author": "Dr. Sumit Anand",
   "reviewed": "2026-12-13",
   "art": "sport",

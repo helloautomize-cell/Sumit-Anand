@@ -16,7 +16,7 @@ const d: Tx = {
     kept: { t: "What revision aims for", items: ["A clear diagnosis before any surgery", "A stable, well-fixed new knee", "Lost bone rebuilt and supported", "Infection cleared, if present"] },
     stat: { n: 90, suffix: "%", t: "or more of knee replacements are still working 15 years on, in registry data" },
   },
-  ribbon: ["Diagnosis comes first", "Infection is always ruled out", "Specialised revision implants", "One-stage or two-stage", "Hospital stay of about 4 to 7 days", "Trained at Schulthess Klinik, Zurich"],
+  ribbon: ["Diagnosis comes first", "Infection is always ruled out", "Specialised revision implants", "One-stage or two-stage", "Hospital stay of about 3 to 4 days", "Trained at Schulthess Klinik, Zurich"],
   order: ["what", "explore", "fit", "vs", "op", "recovery", "evidence", "risks", "doctor"],
   what: {
     head: "Redoing a knee replacement, *carefully*.",
@@ -73,13 +73,13 @@ const d: Tx = {
       { t: "Trial and balance", d: "Trial parts go in and the knee is tested for stability and movement. A more constrained bearing is chosen if the ligaments are weak.", img: "Trial revision components with long stems" },
       { t: "Final implants", d: "The final revision implant is fixed and the knee is closed in layers. A drain may be used for a day.", img: "Final revision knee implant before closure" },
     ],
-    end: "A revision usually takes **2 to 4 hours**, depending on what needs replacing. You stay in hospital for about **4 to 7 days**.",
+    end: "A revision usually takes **2 to 4 hours**, depending on what needs replacing. You stay in hospital for about **3 to 4 days**, or longer if an infection is being treated.",
   },
   recovery: {
     head: "A slower *climb*, but a steady one.", lede: "Recovery after a revision takes longer than after the first knee replacement. A typical timeline:",
     items: [
       { when: "Day 1 to 2", t: "First steps", d: "Most people stand with a walker within a day or two. If bone was rebuilt, weight on the leg may be limited for a few weeks.", img: "Patient standing with a walker and physiotherapist" },
-      { when: "Day 4 to 7", t: "Home", d: "You go home when walking safely and pain is controlled. If infection was treated, a course of antibiotics continues, sometimes through a drip line.", img: "Patient practising stairs with support" },
+      { when: "Day 3 to 4", t: "Home", d: "You go home when walking safely and pain is controlled. If infection was treated, a course of antibiotics continues, sometimes through a drip line.", img: "Patient practising stairs with support" },
       { when: "Week 2", t: "Wound and results", d: "The wound is checked and the laboratory results from the operation are reviewed, which confirm whether any infection was present.", img: "Clinic review of laboratory results" },
       { when: "Weeks 6 to 12", t: "Walking with less support", d: "Most people move from a walker to a stick, and walk without support by around three months.", img: "Patient walking with a stick outdoors" },
       { when: "Month 3 to 6", t: "Strength returns", d: "Strength, balance and confidence build with physiotherapy. Swelling settles slowly.", img: "Patient doing strengthening exercises" },
@@ -119,7 +119,7 @@ const d: Tx = {
     { q: "Will the knee feel like it did after my first replacement?", a: "Many people get back to comfortable walking and daily activity. The knee may be a little stiffer or less strong than a successful first knee replacement, and recovery takes longer." },
     { q: "Can only the plastic part be changed?", a: "Sometimes. If the metal parts are well fixed and well placed and only the plastic insert is worn, changing the insert can be enough. This is decided from the X-rays and confirmed during surgery." },
     { q: "My knee replacement was done elsewhere. Can he revise it?", a: "Yes. Bring all previous operation notes, implant stickers if you have them, and old and new X-rays. Knowing the implant type helps plan the parts needed." },
-    { q: "What does revision surgery cost?", a: "Revision costs more than a first knee replacement because of special implants, longer surgery and a longer stay. Most insurance policies cover medically needed revision. The hospital gives a written estimate after the plan is made." },
+    { q: "What does revision surgery cost?", a: "Revision costs more than a first knee replacement because of special implants, longer surgery and more detailed planning. Most insurance policies cover medically needed revision. The hospital gives a written estimate after the plan is made." },
   ],
   related: [
     { href: "/treatments/revision-hip-replacement/", t: "Revision hip replacement", d: "Redoing a failed hip replacement.", icon: "revision" },

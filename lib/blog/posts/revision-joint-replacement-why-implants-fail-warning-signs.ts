@@ -18,7 +18,7 @@ export const post: Post = {
     "redo joint replacement surgery"
   ],
   "date": "2026-12-22",
-  "updated": "2026-12-27",
+  "updated": "2026-12-30",
   "author": "Dr. Sumit Anand",
   "reviewed": "2026-12-22",
   "art": "knee",
@@ -86,7 +86,7 @@ export const post: Post = {
     },
     {
       "t": "p",
-      "x": "No implant lasts forever. A 2019 pooled analysis of national joint registries in The Lancet (Evans and colleagues) estimated that about 82 in 100 total knee replacements and about 58 in 100 total hip replacements were still in place at 25 years. Those figures describe groups of patients, many with older implant designs, and they cannot predict one person's result. They also mean that a minority of joints need further surgery within a lifetime, particularly when someone has the first replacement young and lives long."
+      "x": "No implant lasts forever. A 2019 pooled analysis of national joint registries in The Lancet (Evans and colleagues) estimated that about 82 in 100 total knee replacements and about 58 in 100 total hip replacements were still in place at 25 years.[^evansknee] Those figures describe groups of patients, many with older implant designs, and they cannot predict one person's result.[^evanship] They also mean that a minority of joints need further surgery within a lifetime, particularly when someone has the first replacement young and lives long."
     },
     {
       "t": "p",
@@ -408,7 +408,7 @@ export const post: Post = {
     },
     {
       "t": "p",
-      "x": "Revision surgery often costs more than a primary replacement because of the special implants, longer operating time and longer stay, and the amount depends on the implants and room type. The practice provides a written estimate, and hospital insurance desks can explain cover, including whether revision is covered under your policy."
+      "x": "Revision surgery often costs more than a primary replacement because of the special implants, longer operating time and extra planning, and the amount depends on the implants and room type. The practice provides a written estimate, and hospital insurance desks can explain cover, including whether revision is covered under your policy."
     },
     {
       "t": "h2",
@@ -481,8 +481,8 @@ export const post: Post = {
     }
   ],
   "refs": [
-    "Evans JT, Walker RW, Evans JP, Blom AW, Sayers A, Whitehouse MR. How long does a knee replacement last? A systematic review and meta-analysis of case series and national registry reports with more than 15 years of follow-up. The Lancet. 2019;393:655-663.",
-    "Evans JT, Evans JP, Walker RW, Blom AW, Whitehouse MR, Sayers A. How long does a hip replacement last? A systematic review and meta-analysis of case series and national registry reports with more than 15 years of follow-up. The Lancet. 2019;393:647-654."
+    "evansknee",
+    "evanship"
   ],
   "related": [
     {

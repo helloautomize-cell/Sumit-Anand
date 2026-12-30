@@ -138,6 +138,7 @@ export function physicianNode(): JsonNode {
     url: abs("/about/"),
     image: abs("/images/dr-sumit-anand.webp"),
     telephone: site.phoneTel,
+    sameAs: site.social.map((s) => s.href),
     email: `${site.emailUser}@${site.emailDomain}`,
     identifier: { "@type": "PropertyValue", propertyID: "Delhi Medical Council registration", value: "55866" },
     medicalSpecialty: ["Musculoskeletal", "Surgical"],

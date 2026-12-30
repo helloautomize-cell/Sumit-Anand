@@ -16,7 +16,7 @@ export const post: Post = {
     "walking after joint replacement"
   ],
   "date": "2026-12-11",
-  "updated": "2026-12-27",
+  "updated": "2026-12-30",
   "author": "Dr. Sumit Anand",
   "reviewed": "2026-12-11",
   "art": "knee",
@@ -392,7 +392,7 @@ export const post: Post = {
     "American Academy of Orthopaedic Surgeons, OrthoInfo. [Total Knee Replacement Exercise Guide](https://orthoinfo.aaos.org/en/recovery/total-knee-replacement-exercise-guide/)",
     "American Academy of Orthopaedic Surgeons, OrthoInfo. [Activities After Total Knee Replacement](https://orthoinfo.aaos.org/en/recovery/activities-after-knee-replacement/)",
     "American Academy of Orthopaedic Surgeons, OrthoInfo. [Activities After Total Hip Replacement](https://orthoinfo.aaos.org/en/recovery/activities-after-hip-replacement/)",
-    "National Institute for Health and Care Excellence. [Joint replacement (primary): hip, knee and shoulder (NG157)](https://www.nice.org.uk/guidance/ng157). 2020."
+    "ng157"
   ],
   "related": [
     {

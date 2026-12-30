@@ -4,7 +4,10 @@ import Reveal from "@/components/Reveal";
 import Ph from "@/components/Ph";
 import HIcon from "@/components/AnswerIcons";
 import BlogArt from "@/components/BlogArt";
-import { Md, plainMd } from "@/components/BlogMd";
+import { CiteMark, Md, plainMd, type Cite } from "@/components/BlogMd";
+import { VideoInline } from "@/components/VideoRow";
+import SourceList from "@/components/SourceList";
+import { findings, postFindings, postSources } from "@/lib/blog/evidence";
 import { ChapterBar, RoomPlanner, Share, WeekPlan } from "@/components/BlogParts";
 import { categories, postMins, postWords, type BBlock, type Post } from "@/lib/blog";
 import { fmtDate } from "@/lib/answers";
@@ -14,20 +17,20 @@ import { img, site, wa } from "@/lib/site";
 const toneIcon = { why: "spark", ask: "ask", warn: "bell" } as const;
 const toneLabel = { why: "Good to know", ask: "Ask this", warn: "Important" } as const;
 
-function Block({ b, slug }: { b: BBlock; slug: string }) {
+function Block({ b, slug, cite }: { b: BBlock; slug: string; cite: Cite }) {
   switch (b.t) {
-    case "p": return <p className={b.lead ? "bp-lead" : undefined}><Md s={b.x} /></p>;
+    case "p": return <p className={b.lead ? "bp-lead" : undefined}><Md s={b.x} cite={cite} /></p>;
     case "h2": return <h2 id={b.id} className="bp-h2">{b.kicker && <span className="bp-kick">{b.kicker}</span>}{b.x}</h2>;
     case "h3": return <h3 className="bp-h3">{b.x}</h3>;
-    case "ul": return <ul className="an-ul">{b.items.map((x, i) => <li key={i}><Md s={x} /></li>)}</ul>;
-    case "ol": return <ol className="bp-steps">{b.items.map((x, i) => <li key={i}><span aria-hidden="true">{i + 1}</span><p><Md s={x} /></p></li>)}</ol>;
+    case "ul": return <ul className="an-ul">{b.items.map((x, i) => <li key={i}><Md s={x} cite={cite} /></li>)}</ul>;
+    case "ol": return <ol className="bp-steps">{b.items.map((x, i) => <li key={i}><span aria-hidden="true">{i + 1}</span><p><Md s={x} cite={cite} /></p></li>)}</ol>;
     case "table":
       return (
         <figure className="bp-wide-s">
           <div className="an-table" role="region" aria-label={b.cap ?? "Table"} tabIndex={0}>
             <table>
               <thead><tr>{b.head.map((h, i) => <th key={i} scope="col">{h}</th>)}</tr></thead>
-              <tbody>{b.rows.map((r, i) => <tr key={i}>{r.map((c, j) => (j === 0 ? <th key={j} scope="row"><Md s={c} /></th> : <td key={j}><Md s={c} /></td>))}</tr>)}</tbody>
+              <tbody>{b.rows.map((r, i) => <tr key={i}>{r.map((c, j) => (j === 0 ? <th key={j} scope="row"><Md s={c} cite={cite} /></th> : <td key={j}><Md s={c} cite={cite} /></td>))}</tr>)}</tbody>
             </table>
           </div>
           {b.cap && <figcaption>{b.cap}</figcaption>}
@@ -45,7 +48,7 @@ function Block({ b, slug }: { b: BBlock; slug: string }) {
       return (
         <aside className={`bp-call ${b.tone}`} data-reveal>
           <HIcon name={toneIcon[b.tone]} size={48} />
-          <div><p className="label">{toneLabel[b.tone]}</p><h3>{b.title}</h3><p><Md s={b.x} /></p></div>
+          <div><p className="label">{toneLabel[b.tone]}</p><h3>{b.title}</h3><p><Md s={b.x} cite={cite} /></p></div>
         </aside>
       );
     case "img":
@@ -133,11 +136,17 @@ export function postJsonLd(p: Post) {
 export default function BlogPost({ p }: { p: Post }) {
   const chapters = p.body.filter((b): b is Extract<BBlock, { t: "h2" }> => b.t === "h2").map((b) => ({ id: b.id, t: b.x }));
   const ask = wa(`Hello Dr. Sumit Anand, I read "${p.title}" and would like to plan my own surgery.\n\nSent from ${site.domain}`);
+  const found = (postFindings[p.slug] ?? []).map((k) => findings[k]);
+  const list = postSources(p);
+  const cite: Cite = Object.fromEntries(list.map((k, i) => [k, i + 1]));
+  // the video sits after the first chapter
+  const heads = p.body.flatMap((b, i) => (b.t === "h2" ? [i] : []));
+  const cut = heads[1] ?? p.body.length;
   const cat = categories.find((c) => c.name === p.category);
   return (
     <>
       <Header />
-      <ChapterBar items={[...chapters, { id: "faq", t: "Questions people ask" }]} />
+      <ChapterBar items={[...chapters, ...(found.length ? [{ id: "research", t: "What the research shows" }] : []), { id: "faq", t: "Questions people ask" }]} />
       <main id="main" className="bp">
         <header className="bp-hero">
           <div className="wrap">
@@ -184,7 +193,26 @@ export default function BlogPost({ p }: { p: Post }) {
               </nav>
             </section>
 
-            {p.body.map((b, i) => <Block key={i} b={b} slug={p.slug} />)}
+            {p.body.slice(0, cut).map((b, i) => <Block key={i} b={b} slug={p.slug} cite={cite} />)}
+            <VideoInline slug={p.slug} />
+            {p.body.slice(cut).map((b, i) => <Block key={i} b={b} slug={p.slug} cite={cite} />)}
+
+            {found.length > 0 && (
+              <section id="research" className="bp-res bp-wide" aria-labelledby="res-h">
+                <div className="bp-res-head">
+                  <h2 id="res-h" className="bp-h2">What the research shows</h2>
+                  <p>Results describe groups of people. Your own result depends on your joint, your health and your goals.</p>
+                </div>
+                <ol className="bp-res-list">
+                  {found.map((f) => (
+                    <li key={f.t} data-reveal>
+                      <h3>{f.t}</h3>
+                      <p>{f.x}<CiteMark keys={f.r} cite={cite} /></p>
+                    </li>
+                  ))}
+                </ol>
+              </section>
+            )}
 
             <section id="faq" className="an-faq bp-faq" data-reveal>
               <div className="an-faq-head"><HIcon name="ask" size={52} /><h2 className="bp-h2 sm">Questions people ask</h2></div>
@@ -225,13 +253,8 @@ export default function BlogPost({ p }: { p: Post }) {
               </div>
             </section>
 
-            <section className="an-refs" aria-labelledby={p.refs.length > 0 ? "refs-h" : undefined} aria-label={p.refs.length === 0 ? "Medical disclaimer" : undefined}>
-              {p.refs.length > 0 && (
-                <details>
-                  <summary><HIcon name="book" size={28} blob={false} /><span id="refs-h">Sources ({p.refs.length})</span></summary>
-                  <ol>{p.refs.map((r, i) => <li key={i}><Md s={r} /></li>)}</ol>
-                </details>
-              )}
+            <section className="an-refs" aria-label="Sources and medical disclaimer">
+              <SourceList list={list} />
               <p className="an-disc">This article is general information and does not replace a personal consultation. {p.reviewed ? `Medically reviewed by Dr. Sumit Anand on ${fmtDate(p.reviewed)}.` : "It is awaiting medical review by Dr. Sumit Anand."} {site.registration}.</p>
             </section>
           </article>

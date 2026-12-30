@@ -11,7 +11,7 @@ export type Tx = {
   ribbon: string[];
   order: Block[];
   what: { head: string; paras: string[] };
-  front?: { label: string; head: string; paras: string[] }; // second text section, same layout as "what"
+  front?: { label: string; head: string; paras: string[]; points: { t: string; icon: string; items: string[] }[] }; // direct anterior approach section, with the route picture
   explore?: { label: string; head: string; lede: string; art?: "knee"; caption?: string;
     items: { id: string; t: string; tech: string; share: string; d: string; img: string }[] };
   vs?: { label: string; head: string; lede: string; a: string; b: string; art?: "knee"; pics?: [string, string];

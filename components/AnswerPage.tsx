@@ -1,6 +1,8 @@
-import type { ReactNode } from "react";
+import { Fragment, type ReactNode } from "react";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import { VideoInline } from "@/components/VideoRow";
+import SourceList from "@/components/SourceList";
 import Reveal from "@/components/Reveal";
 import HIcon from "@/components/AnswerIcons";
 import { AnRail, CopyAnswer } from "@/components/AnswerParts";
@@ -140,10 +142,13 @@ export default function AnswerPage({ a }: { a: Answer }) {
           <aside className="an-side"><AnRail items={toc} /></aside>
           <article className="an-body">
             {a.sections.map((s, j) => (
-              <section key={j} id={`q${j + 1}`} className="an-sec" data-reveal>
+              <Fragment key={j}>
+              {j === 1 && <VideoInline slug={a.slug} />}
+              <section id={`q${j + 1}`} className="an-sec" data-reveal>
                 <h2 className="an-h2">{s.h}</h2>
                 <Blocks bl={s.blocks} />
               </section>
+              </Fragment>
             ))}
 
             <section id="clinic" className="an-case" data-reveal>
@@ -219,11 +224,8 @@ export default function AnswerPage({ a }: { a: Answer }) {
               </div>
             </section>
 
-            <section className="an-refs" aria-labelledby="refs-h">
-              <details>
-                <summary><HIcon name="book" size={28} blob={false} /><span id="refs-h">Sources ({a.refs.length})</span></summary>
-                <ol>{a.refs.map((r, j) => <li key={j}><Md s={r} /></li>)}</ol>
-              </details>
+            <section className="an-refs" aria-label="Sources and medical disclaimer">
+              <SourceList list={a.refs} />
               <p className="an-disc">This page is general information and does not replace a personal consultation with a qualified doctor. Written and medically reviewed by Dr. Sumit Anand ({site.registration}). Last reviewed {fmtDate(a.date)}.</p>
             </section>
 

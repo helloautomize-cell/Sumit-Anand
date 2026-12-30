@@ -18,7 +18,7 @@ export const post: Post = {
     "do I need ACL surgery"
   ],
   "date": "2026-12-24",
-  "updated": "2026-12-27",
+  "updated": "2026-12-30",
   "author": "Dr. Sumit Anand",
   "reviewed": "2026-12-24",
   "art": "sport",
@@ -235,7 +235,7 @@ export const post: Post = {
     },
     {
       "t": "p",
-      "x": "Readiness is judged by strength and function tests, not by the calendar alone. After ACL reconstruction the return to pivoting sport typically takes many months and depends on rehabilitation, graft healing, strength testing and the sport. A 2016 study in the British Journal of Sports Medicine (Grindem and colleagues) followed athletes after ACL reconstruction and found that the reinjury rate fell by about half for each month that return to sport was delayed up to nine months, after which no further reduction was seen. It also found that better quadriceps strength before return was linked with fewer reinjuries. This describes groups, and your surgeon sets your own plan. Our article on [ACL rehab for cricketers and footballers](/blog/acl-rehab-cricketers-footballers-nine-month-road-back/) describes the stages."
+      "x": "Readiness is judged by strength and function tests, not by the calendar alone. After ACL reconstruction the return to pivoting sport typically takes many months and depends on rehabilitation, graft healing, strength testing and the sport. A 2016 study in the British Journal of Sports Medicine (Grindem and colleagues) followed athletes after ACL reconstruction and found that the reinjury rate fell by about half for each month that return to sport was delayed up to nine months, after which no further reduction was seen.[^grindem] It also found that better quadriceps strength before return was linked with fewer reinjuries. This describes groups, and your surgeon sets your own plan. Our article on [ACL rehab for cricketers and footballers](/blog/acl-rehab-cricketers-footballers-nine-month-road-back/) describes the stages."
     },
     {
       "t": "h2",
@@ -452,7 +452,7 @@ export const post: Post = {
     }
   ],
   "refs": [
-    "Grindem H, Snyder-Mackler L, Moksnes H, Engebretsen L, Risberg MA. Simple decision rules can reduce reinjury risk by 84% after ACL reconstruction: the Delaware-Oslo ACL cohort study. British Journal of Sports Medicine. 2016;50(13):804-808."
+    "grindem"
   ],
   "related": [
     {

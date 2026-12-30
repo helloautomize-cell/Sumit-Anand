@@ -18,7 +18,7 @@ export const post: Post = {
     "knee MRI meniscus"
   ],
   "date": "2026-12-24",
-  "updated": "2026-12-27",
+  "updated": "2026-12-30",
   "author": "Dr. Sumit Anand",
   "reviewed": "2026-12-24",
   "art": "knee",
@@ -235,7 +235,7 @@ export const post: Post = {
     },
     {
       "t": "p",
-      "x": "Meniscus removal changes how load passes across the knee, and studies have linked meniscus loss with earlier arthritis. This is why surgeons prefer repair when it is likely to work and trimming as little as possible when it is not."
+      "x": "Meniscus removal changes how load passes across the knee, and studies have linked meniscus loss with earlier arthritis.[^paxton] This is why surgeons prefer repair when it is likely to work and trimming as little as possible when it is not."
     },
     {
       "t": "h2",

@@ -15,7 +15,7 @@ export const post: Post = {
     "Knee replacement implants"
   ],
   "date": "2026-12-07",
-  "updated": "2026-12-27",
+  "updated": "2026-12-30",
   "author": "Dr. Sumit Anand",
   "reviewed": "2026-12-07",
   "art": "knee",
@@ -232,7 +232,7 @@ export const post: Post = {
     },
     {
       "t": "p",
-      "x": "Registry data give a general guide to how long implants last. A 2019 pooled analysis in The Lancet (Evans and colleagues) of national joint registries found that about 82 in 100 total knee replacements were still in place at 25 years. Such figures describe groups of people and cannot predict what will happen to you, and implants and techniques have changed over the years since those patients were operated on."
+      "x": "Registry data give a general guide to how long implants last. A 2019 pooled analysis in The Lancet (Evans and colleagues) of national joint registries found that about 82 in 100 total knee replacements were still in place at 25 years.[^evansknee] Such figures describe groups of people and cannot predict what will happen to you, and implants and techniques have changed over the years since those patients were operated on."
     },
     {
       "t": "h2",
@@ -342,7 +342,7 @@ export const post: Post = {
     }
   ],
   "refs": [
-    "Evans JT, et al. How long does a knee replacement last? The Lancet. 2019;393:655-663."
+    "evansknee"
   ],
   "related": [
     {

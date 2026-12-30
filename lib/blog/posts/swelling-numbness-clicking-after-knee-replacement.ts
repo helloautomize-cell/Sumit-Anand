@@ -16,7 +16,7 @@ export const post: Post = {
     "normal recovery knee replacement 6 months"
   ],
   "date": "2026-12-11",
-  "updated": "2026-12-27",
+  "updated": "2026-12-30",
   "author": "Dr. Sumit Anand",
   "reviewed": "2026-12-11",
   "art": "knee",

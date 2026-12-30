@@ -16,6 +16,7 @@ export const post: Post = {
     "ACL tear in 15 year old"
   ],
   "date": "2026-12-23",
+  "updated": "2026-12-30",
   "author": "Dr. Sumit Anand",
   "reviewed": "2026-12-23",
   "art": "sport",
@@ -121,7 +122,7 @@ export const post: Post = {
     },
     {
       "t": "p",
-      "x": "Return depends on rehabilitation, graft healing, strength testing and the sport, and readiness is judged by strength and function tests, not by the calendar alone. A 2016 study in the British Journal of Sports Medicine (Grindem and colleagues) linked later return, up to nine months, and stronger quadriceps with fewer reinjuries. Our article on [ACL rehab for cricketers and footballers](/blog/acl-rehab-cricketers-footballers-nine-month-road-back/) describes the stages."
+      "x": "Return depends on rehabilitation, graft healing, strength testing and the sport, and readiness is judged by strength and function tests, not by the calendar alone. A 2016 study in the British Journal of Sports Medicine (Grindem and colleagues) linked later return, up to nine months, and stronger quadriceps with fewer reinjuries.[^grindem] Our article on [ACL rehab for cricketers and footballers](/blog/acl-rehab-cricketers-footballers-nine-month-road-back/) describes the stages."
     },
     {
       "t": "h2",
@@ -197,7 +198,7 @@ export const post: Post = {
     }
   ],
   "refs": [
-    "Grindem H, Snyder-Mackler L, Moksnes H, Engebretsen L, Risberg MA. Simple decision rules can reduce reinjury risk by 84% after ACL reconstruction: the Delaware-Oslo ACL cohort study. British Journal of Sports Medicine. 2016;50(13):804-808."
+    "grindem"
   ],
   "related": [
     {

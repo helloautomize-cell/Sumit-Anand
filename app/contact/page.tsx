@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import SocialLinks from "@/components/SocialLinks";
 import Reveal from "@/components/Reveal";
 import Icon from "@/components/Icon";
 import StatusChip from "@/components/StatusChip";
@@ -147,6 +148,7 @@ export default function Page() {
                 <a className="btn btn-primary" href={site.mapLink} target="_blank" rel="noopener">Open in Google Maps</a>
                 <a className="btn btn-ghost" href="/plan-your-visit/">Plan your visit</a>
               </div>
+              <div className="ct-soc"><p>Follow Dr. Anand</p><SocialLinks /></div>
             </div>
             <div className="ct-map" data-reveal="clip"><LazyMap /></div>
           </div>

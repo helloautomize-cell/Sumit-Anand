@@ -15,7 +15,7 @@ export const post: Post = {
     "Pre-operative tests knee replacement"
   ],
   "date": "2026-12-12",
-  "updated": "2026-12-27",
+  "updated": "2026-12-30",
   "author": "Dr. Sumit Anand",
   "reviewed": "2026-12-12",
   "art": "knee",
@@ -148,7 +148,7 @@ export const post: Post = {
   "refs": [
     "American Academy of Orthopaedic Surgeons, OrthoInfo. [Total Knee Replacement](https://orthoinfo.aaos.org/en/treatment/total-knee-replacement)",
     "American Academy of Orthopaedic Surgeons, OrthoInfo. [Preparing for Joint Replacement Surgery](https://orthoinfo.aaos.org/en/treatment/preparing-for-joint-replacement-surgery)",
-    "National Institute for Health and Care Excellence. [Joint replacement (primary): hip, knee and shoulder (NG157)](https://www.nice.org.uk/guidance/ng157). 2020."
+    "ng157"
   ],
   "related": [
     {

@@ -15,7 +15,7 @@ export const post: Post = {
     "BMI knee replacement"
   ],
   "date": "2026-12-04",
-  "updated": "2026-12-27",
+  "updated": "2026-12-30",
   "author": "Dr. Sumit Anand",
   "reviewed": "2026-12-04",
   "art": "knee",
@@ -57,7 +57,7 @@ export const post: Post = {
     },
     {
       "t": "p",
-      "x": "Research suggests it may. The NICE guideline on osteoarthritis (NG226) lists weight management, where appropriate, along with exercise, information and support, as a core treatment. Studies of people with knee osteoarthritis who lost weight through changes in eating combined with exercise have generally found less pain and better function than exercise alone. Even a modest loss may help, and larger loss tends to help more. Weight loss will not regrow cartilage, but it can make the same knee more comfortable."
+      "x": "Research suggests it may. The NICE guideline on osteoarthritis (NG226) lists weight management, where appropriate, along with exercise, information and support, as a core treatment.[^ng226] Studies of people with knee osteoarthritis who lost weight through changes in eating combined with exercise have generally found less pain and better function than exercise alone. Even a modest loss may help, and larger loss tends to help more. Weight loss will not regrow cartilage, but it can make the same knee more comfortable."
     },
     {
       "t": "h2",
@@ -141,7 +141,7 @@ export const post: Post = {
     }
   ],
   "refs": [
-    "NICE. Osteoarthritis in over 16s: diagnosis and management (NG226). 2022. https://www.nice.org.uk/guidance/ng226"
+    "ng226"
   ],
   "related": [
     {

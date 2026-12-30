@@ -15,7 +15,7 @@ export const post: Post = {
     "Knee replacement wear and loosening"
   ],
   "date": "2026-12-09",
-  "updated": "2026-12-27",
+  "updated": "2026-12-30",
   "author": "Dr. Sumit Anand",
   "reviewed": "2026-12-09",
   "art": "knee",
@@ -39,7 +39,7 @@ export const post: Post = {
     },
     {
       "t": "p",
-      "x": "A total knee implant usually combines a metal part on the thigh bone, a metal base on the shin bone and a plastic insert between them. A 2019 pooled analysis of national joint registries in The Lancet (Evans and colleagues) found that about 82 in 100 total knee replacements were still in place at 25 years. Those figures describe groups of patients, not one person, and no surgeon can guarantee an implant lifespan."
+      "x": "A total knee implant usually combines a metal part on the thigh bone, a metal base on the shin bone and a plastic insert between them. A 2019 pooled analysis of national joint registries in The Lancet (Evans and colleagues) found that about 82 in 100 total knee replacements were still in place at 25 years.[^evansknee] Those figures describe groups of patients, not one person, and no surgeon can guarantee an implant lifespan."
     },
     {
       "t": "h2",
@@ -154,7 +154,7 @@ export const post: Post = {
     }
   ],
   "refs": [
-    "Evans JT, et al. How long does a knee replacement last? The Lancet. 2019;393:655-663."
+    "evansknee"
   ],
   "related": [
     {

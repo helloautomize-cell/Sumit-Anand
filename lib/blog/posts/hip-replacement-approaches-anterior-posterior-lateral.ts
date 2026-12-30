@@ -16,7 +16,7 @@ export const post: Post = {
     "muscle-sparing hip replacement"
   ],
   "date": "2026-12-14",
-  "updated": "2026-12-27",
+  "updated": "2026-12-30",
   "author": "Dr. Sumit Anand",
   "reviewed": "2026-12-14",
   "art": "hip",
@@ -25,6 +25,7 @@ export const post: Post = {
     "An approach is the route to the hip: back, side or front.",
     "Long-term results are similar across the main approaches.",
     "The approach affects early precautions, muscle handling and certain risks.",
+    "Dr. Anand performs the direct anterior approach himself, for hips that suit it.",
     "Ask which route is planned and why, and judge the surgeon by explanation and experience."
   ],
   "body": [
@@ -49,7 +50,7 @@ export const post: Post = {
     },
     {
       "t": "p",
-      "x": "To replace a hip, the surgeon must open the skin and move or separate the tissues around the joint. The path chosen determines which muscles and tendons are moved, how the hip is seen, and which precautions are advised afterwards. In Dr. Anand's usual plan the patient lies on their side, and the incision is about 10 to 15 cm long on the side or back of the hip."
+      "x": "To replace a hip, the surgeon must open the skin and move or separate the tissues around the joint. The path chosen determines which muscles and tendons are moved, how the hip is seen, and which precautions are advised afterwards. For the anterior approach you lie on your back and the incision is at the front of the thigh. For the posterior and lateral approaches you lie on your side, with an incision of about 10 to 15 cm on the back or side of the hip. Dr. Anand performs the direct anterior approach himself and chooses the route hip by hip."
     },
     {
       "t": "h2",
@@ -84,7 +85,7 @@ export const post: Post = {
     },
     {
       "t": "p",
-      "x": "The attraction is that the surgeon works between muscles rather than through them. When randomised trials are pooled, the direct anterior approach shows faster early recovery and a slightly shorter hospital stay than the posterior approach, and some analyses also report less early pain. These gains are real but modest, and they narrow over the following weeks to months."
+      "x": "The attraction is that the surgeon works between muscles rather than through them. When randomised trials are pooled, the direct anterior approach shows faster early recovery and a slightly shorter hospital stay than the posterior approach, and some analyses also report less early pain.[^ang,yang] These gains are real but modest, and they narrow over the following weeks to months."
     },
     {
       "t": "h3",
@@ -92,7 +93,7 @@ export const post: Post = {
     },
     {
       "t": "p",
-      "x": "The operation usually takes longer. Numbness over the outer thigh, from irritation of a small skin nerve (the lateral femoral cutaneous nerve), is clearly more common. Some pooled studies also report more fractures of the thigh bone during surgery, and there is a learning curve for the surgeon. Rates of dislocation were similar in a pooled analysis of randomised trials."
+      "x": "The operation usually takes longer. Numbness over the outer thigh, from irritation of a small skin nerve (the lateral femoral cutaneous nerve), is clearly more common. Some pooled studies also report more fractures of the thigh bone during surgery, and there is a learning curve for the surgeon. Rates of dislocation were similar in a pooled analysis of randomised trials.[^ang]"
     },
     {
       "t": "h3",
@@ -179,13 +180,13 @@ export const post: Post = {
     },
     {
       "q": "Which approach does Dr. Anand use?",
-      "a": "The approach is chosen after examining your hip and X-rays. Dr. Anand explains which route he recommends and why at consultation. The incision is usually about 10 to 15 cm on the side or back of the hip."
+      "a": "The approach is chosen after examining your hip and X-rays. He performs the direct anterior approach himself and recommends it where your bone, body shape and earlier surgery make it a good fit. Where another route is safer, he explains why at the consultation."
     }
   ],
   "refs": [
-    "Ang JJM, Onggo JR, Stokes CM, Ambikaipalan A. Comparing direct anterior approach versus posterior approach or lateral approach in total hip arthroplasty: a systematic review and meta-analysis. Eur J Orthop Surg Traumatol. 2023;33:2773-2792. [Link](https://doi.org/10.1007/s00590-023-03528-8)",
-    "Yang XT, et al. Direct anterior approach versus posterolateral approach in total hip arthroplasty: a meta-analysis of randomized controlled trials. Orthop Surg. 2020;12(4):1065-1073. [Full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC7454221/)",
-    "Meta-analysis of the direct anterior and posterior approaches for total hip arthroplasty. [Full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC11315513/)",
+    "ang",
+    "yang",
+    "Wang H, Liu JF, Wang F, et al. [A comparison of the clinical efficacy of total hip arthroplasty via direct anterior approach and posterior approach: a meta-analysis](https://pmc.ncbi.nlm.nih.gov/articles/PMC11315513/). Medicine (Baltimore). 2024;103:e39237.",
     "American Academy of Orthopaedic Surgeons, OrthoInfo. [Total Hip Replacement](https://orthoinfo.aaos.org/en/treatment/total-hip-replacement/)"
   ],
   "related": [

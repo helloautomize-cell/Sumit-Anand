@@ -15,6 +15,7 @@ import Doctor from "@/components/Doctor";
 import MainProcedures from "@/components/MainProcedures";
 import WhyChoose from "@/components/WhyChoose";
 import FlexGallery from "@/components/FlexGallery";
+import VideoStage from "@/components/VideoStage";
 import { faqs, reads } from "@/lib/content";
 import { faqNode, graph, jsonLd, clinicRef, physicianRef, webpageNode } from "@/lib/schema";
 import { SITE_URL } from "@/lib/seo";
@@ -292,6 +293,20 @@ export default function Home() {
             </div>
             <Carousel slides={training} />
           </div>
+        </section>
+
+        {/* VIDEOS */}
+        <section className="sec vs-sec" id="videos">
+          <div className="wrap">
+            <div className="sec-head split" data-reveal>
+              <div>
+                <p className="label">Watch</p>
+                <h2 className="h2">Ask him. He answers <em>on camera</em>.</h2>
+              </div>
+              <p className="lede">The questions patients bring to clinic, answered by Dr. Anand himself. Pick one and press play.</p>
+            </div>
+          </div>
+          <VideoStage />
         </section>
 
         {/* MEDIA BENTO */}

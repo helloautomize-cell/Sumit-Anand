@@ -15,7 +15,7 @@ export const post: Post = {
     "Ice and elevation after knee replacement"
   ],
   "date": "2026-12-11",
-  "updated": "2026-12-27",
+  "updated": "2026-12-30",
   "author": "Dr. Sumit Anand",
   "reviewed": "2026-12-11",
   "art": "knee",
@@ -145,7 +145,7 @@ export const post: Post = {
   "refs": [
     "American Academy of Orthopaedic Surgeons, OrthoInfo. [Total Knee Replacement](https://orthoinfo.aaos.org/en/treatment/total-knee-replacement)",
     "American Academy of Orthopaedic Surgeons, OrthoInfo. [Anesthesia for Hip and Knee Surgery](https://orthoinfo.aaos.org/en/treatment/anesthesia-for-hip-and-knee-surgery/)",
-    "National Institute for Health and Care Excellence. [Joint replacement (primary): hip, knee and shoulder (NG157)](https://www.nice.org.uk/guidance/ng157). 2020."
+    "ng157"
   ],
   "related": [
     {

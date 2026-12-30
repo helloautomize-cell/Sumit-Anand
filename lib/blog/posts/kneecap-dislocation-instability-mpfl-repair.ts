@@ -16,7 +16,7 @@ export const post: Post = {
     "recurrent patella dislocation"
   ],
   "date": "2026-12-25",
-  "updated": "2026-12-27",
+  "updated": "2026-12-30",
   "author": "Dr. Sumit Anand",
   "reviewed": "2026-12-25",
   "art": "knee",

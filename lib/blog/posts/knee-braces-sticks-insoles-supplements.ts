@@ -15,7 +15,7 @@ export const post: Post = {
     "Unloader knee brace"
   ],
   "date": "2026-12-06",
-  "updated": "2026-12-27",
+  "updated": "2026-12-30",
   "author": "Dr. Sumit Anand",
   "reviewed": "2026-12-06",
   "art": "knee",
@@ -39,7 +39,7 @@ export const post: Post = {
     },
     {
       "t": "p",
-      "x": "A walking stick held in the hand opposite the sore knee can reduce load on the knee and is one of the simplest aids to try. An unloader brace may help some people whose arthritis is mainly on one side, and a simple sleeve can add a feeling of security, though neither changes the arthritis. Evidence for insoles is mixed, and large trials show no clear benefit from glucosamine or chondroitin for most people. Ask a doctor before buying anything."
+      "x": "A walking stick held in the hand opposite the sore knee can reduce load on the knee and is one of the simplest aids to try. An unloader brace may help some people whose arthritis is mainly on one side, and a simple sleeve can add a feeling of security, though neither changes the arthritis. Evidence for insoles is mixed, and large trials show no clear benefit from glucosamine or chondroitin for most people.[^clegg] Ask a doctor before buying anything."
     },
     {
       "t": "h2",
@@ -105,7 +105,7 @@ export const post: Post = {
     },
     {
       "t": "p",
-      "x": "For most people with knee arthritis, strengthening exercise, weight care and sensible activity come before any device, and the NICE guideline (NG226) names exercise and weight management as core treatments. Add a stick if walking is painful, then consider a brace or footwear change if your surgeon or physiotherapist suggests it. See also [knee injections compared](/blog/knee-injections-steroid-hyaluronic-acid-prp/)."
+      "x": "For most people with knee arthritis, strengthening exercise, weight care and sensible activity come before any device, and the NICE guideline (NG226) names exercise and weight management as core treatments.[^ng226] Add a stick if walking is painful, then consider a brace or footwear change if your surgeon or physiotherapist suggests it. See also [knee injections compared](/blog/knee-injections-steroid-hyaluronic-acid-prp/)."
     },
     {
       "t": "h2",
@@ -149,7 +149,7 @@ export const post: Post = {
     }
   ],
   "refs": [
-    "NICE. Osteoarthritis in over 16s: diagnosis and management (NG226). 2022. https://www.nice.org.uk/guidance/ng226"
+    "ng226"
   ],
   "related": [
     {

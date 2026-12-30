@@ -1,3 +1,5 @@
+import { sourceText } from "@/lib/sources";
+import { postSources } from "@/lib/blog/evidence";
 import { aboutFaqs, chapters as aboutChapters, pubs, roles } from "./about";
 import { answers } from "./answers";
 import { posts, type BBlock, type Post } from "./blog";
@@ -17,6 +19,7 @@ const SKIP_KEYS = new Set([
 
 function cleanText(s: string) {
   return s
+    .replace(/\[\^[\w,]+\]/g, "")
     .replace(/\*\*([^*]+)\*\*/g, "$1")
     .replace(/\*([^*]+)\*/g, "$1")
     .replace(/\[([^\]]+)\]\(([^)]+)\)/g, "$1")
@@ -100,7 +103,7 @@ function answerText(a: (typeof answers)[number]) {
     "\nQuestions patients ask:",
     ...a.faqs.flatMap((f) => [`Q: ${f.q}`, `A: ${cleanText(f.a)}`]),
     "\nSources:",
-    ...a.refs.map((x) => `- ${cleanText(x)}`),
+    ...a.refs.map((x) => `- ${cleanText(sourceText(x))}`),
   ].map((x) => cleanText(x)).filter(Boolean).join("\n");
 }
 
@@ -131,7 +134,7 @@ function blogText(p: Post) {
     "\nQuestions people ask:",
     ...p.faqs.flatMap((f) => [`Q: ${f.q}`, `A: ${cleanText(f.a)}`]),
     "\nSources:",
-    ...p.refs.map((x) => `- ${cleanText(x)}`),
+    ...postSources(p).map((x) => `- ${cleanText(sourceText(x))}`),
   ].map((x) => cleanText(x)).filter(Boolean).join("\n");
 }
 

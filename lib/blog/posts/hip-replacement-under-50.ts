@@ -16,7 +16,7 @@ export const post: Post = {
     "second opinion hip replacement"
   ],
   "date": "2026-12-17",
-  "updated": "2026-12-27",
+  "updated": "2026-12-30",
   "author": "Dr. Sumit Anand",
   "reviewed": "2026-12-17",
   "art": "hip",
@@ -76,7 +76,7 @@ export const post: Post = {
     },
     {
       "t": "p",
-      "x": "A 2019 pooled analysis in The Lancet (Evans and colleagues) of national joint registries found that about 58 in 100 total hip replacements were still in place at 25 years. This describes groups of mostly older patients, and it cannot predict one person's result. Dr. Anand notes that younger patients have a higher lifetime chance of needing a redo, because they live longer and are more active, and that wear and loosening are the main reasons for revision, both of which are usually treatable."
+      "x": "A 2019 pooled analysis in The Lancet (Evans and colleagues) of national joint registries found that about 58 in 100 total hip replacements were still in place at 25 years.[^evanship] This describes groups of mostly older patients, and it cannot predict one person's result. Dr. Anand notes that younger patients have a higher lifetime chance of needing a redo, because they live longer and are more active, and that wear and loosening are the main reasons for revision, both of which are usually treatable."
     },
     {
       "t": "h2",
@@ -144,7 +144,7 @@ export const post: Post = {
     }
   ],
   "refs": [
-    "Evans JT, et al. How long does a hip replacement last? The Lancet. 2019;393:647-654."
+    "evanship"
   ],
   "related": [
     {

@@ -15,6 +15,7 @@ export const post: Post = {
     "Kneecap pain stairs"
   ],
   "date": "2026-12-05",
+  "updated": "2026-12-30",
   "author": "Dr. Sumit Anand",
   "reviewed": "2026-12-05",
   "art": "knee",
@@ -152,7 +153,7 @@ export const post: Post = {
     }
   ],
   "refs": [
-    "NICE. Osteoarthritis in over 16s: diagnosis and management (NG226). 2022. https://www.nice.org.uk/guidance/ng226"
+    "ng226"
   ],
   "related": [
     {

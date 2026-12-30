@@ -16,7 +16,7 @@ export const post: Post = {
     "how long hip precautions last"
   ],
   "date": "2026-12-15",
-  "updated": "2026-12-27",
+  "updated": "2026-12-30",
   "author": "Dr. Sumit Anand",
   "reviewed": "2026-12-15",
   "art": "hip",

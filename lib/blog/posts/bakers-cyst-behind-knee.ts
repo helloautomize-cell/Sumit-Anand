@@ -16,7 +16,7 @@ export const post: Post = {
     "cyst behind knee causes"
   ],
   "date": "2026-12-24",
-  "updated": "2026-12-27",
+  "updated": "2026-12-30",
   "author": "Dr. Sumit Anand",
   "reviewed": "2026-12-24",
   "art": "knee",

@@ -16,7 +16,7 @@ export const post: Post = {
     "hip replacement surgeon Gurugram"
   ],
   "date": "2026-12-14",
-  "updated": "2026-12-27",
+  "updated": "2026-12-30",
   "author": "Dr. Sumit Anand",
   "reviewed": "2026-12-14",
   "art": "hip",
@@ -129,7 +129,7 @@ export const post: Post = {
     },
     {
       "t": "p",
-      "x": "You lie on your side. The incision is about 10 to 15 cm long, on the side or back of the hip. The surgeon removes the worn ball, shapes the socket, fits the cup and liner, shapes the thigh bone for the stem, and checks leg length and stability with a trial head. The final implants are inserted and the wound is closed in layers. The operation takes about one to one and a half hours in theatre."
+      "x": "How you lie depends on the approach. For the direct anterior approach you lie on your back, with the incision at the front of the thigh. For the other approaches you lie on your side, with an incision of about 10 to 15 cm on the side or back of the hip. The surgeon removes the worn ball, shapes the socket, fits the cup and liner, shapes the thigh bone for the stem, and checks leg length and stability with a trial head. The final implants are inserted and the wound is closed in layers. The operation takes about one to one and a half hours in theatre."
     },
     {
       "t": "h2",
@@ -146,7 +146,7 @@ export const post: Post = {
     },
     {
       "t": "p",
-      "x": "The direct anterior approach reaches the hip from the front, working between muscles, and is increasingly asked for. Pooled trials show somewhat faster early recovery than the posterior approach, at the cost of a longer operation and a clearly higher chance of numbness over the outer thigh. Long-term results are similar. Whether it suits your hip depends on your anatomy, bone and any earlier surgery. Read more about [the direct anterior approach](/treatments/total-hip-replacement/#anterior-approach)."
+      "x": "The direct anterior approach reaches the hip from the front, working between muscles, and is increasingly asked for. Pooled trials show somewhat faster early recovery than the posterior approach, at the cost of a longer operation and a clearly higher chance of numbness over the outer thigh.[^ang,yang] Long-term results are similar. Dr. Anand performs it himself. Whether it suits your hip depends on your anatomy, bone and any earlier surgery. Read more about [the direct anterior approach](/treatments/total-hip-replacement/#anterior-approach)."
     },
     {
       "t": "h2",
@@ -261,7 +261,7 @@ export const post: Post = {
     },
     {
       "t": "p",
-      "x": "Registry data give a general guide. A 2019 pooled analysis in The Lancet (Evans and colleagues) of national joint registries found that about 58 in 100 total hip replacements were still in place at 25 years. Such figures describe groups of people, and cannot predict what will happen to you. Many of the hips in those registries were operated on many years ago with older implants, so today's results may differ. Dr. Anand notes that most people over 70 will not need a redo, that wear and loosening are the main reasons for revision, and that both are usually treatable. A 2007 Lancet review by Learmonth and colleagues called total hip replacement the operation of the century, which reflects how consistently it has relieved pain in people with advanced hip disease."
+      "x": "Registry data give a general guide. A 2019 pooled analysis in The Lancet (Evans and colleagues) of national joint registries found that about 58 in 100 total hip replacements were still in place at 25 years.[^evanship] Such figures describe groups of people, and cannot predict what will happen to you. Many of the hips in those registries were operated on many years ago with older implants, so today's results may differ. Dr. Anand notes that most people over 70 will not need a redo, that wear and loosening are the main reasons for revision, and that both are usually treatable. A 2007 Lancet review by Learmonth and colleagues called total hip replacement the operation of the century, which reflects how consistently it has relieved pain in people with advanced hip disease."
     },
     {
       "t": "h2",
@@ -385,10 +385,10 @@ export const post: Post = {
     }
   ],
   "refs": [
-    "Ang JJM, Onggo JR, Stokes CM, Ambikaipalan A. Comparing direct anterior approach versus posterior approach or lateral approach in total hip arthroplasty: a systematic review and meta-analysis. Eur J Orthop Surg Traumatol. 2023;33:2773-2792. [Link](https://doi.org/10.1007/s00590-023-03528-8)",
-    "Yang XT, et al. Direct anterior approach versus posterolateral approach in total hip arthroplasty: a meta-analysis of randomized controlled trials. Orthop Surg. 2020;12(4):1065-1073. [Full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC7454221/)",
-    "Evans JT, et al. How long does a hip replacement last? The Lancet. 2019;393:647-654.",
-    "Learmonth ID, Young C, Rorabeck C. The operation of the century: total hip replacement. The Lancet. 2007;370:1508-1519."
+    "ang",
+    "yang",
+    "evanship",
+    "learmonth"
   ],
   "related": [
     {

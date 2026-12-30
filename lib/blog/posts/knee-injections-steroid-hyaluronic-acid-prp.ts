@@ -15,6 +15,7 @@ export const post: Post = {
     "Knee gel injection"
   ],
   "date": "2026-12-02",
+  "updated": "2026-12-30",
   "author": "Dr. Sumit Anand",
   "reviewed": "2026-12-02",
   "art": "knee",
@@ -47,7 +48,7 @@ export const post: Post = {
     },
     {
       "t": "p",
-      "x": "A corticosteroid is an anti-inflammatory medicine placed into the joint. It can reduce swelling and pain during a flare, and relief may last from a few weeks to a few months. The NICE osteoarthritis guideline (NG226) says corticosteroid injections can be considered when other pharmacological treatments are ineffective or unsuitable."
+      "x": "A corticosteroid is an anti-inflammatory medicine placed into the joint. It can reduce swelling and pain during a flare, and relief may last from a few weeks to a few months. The NICE osteoarthritis guideline (NG226) says corticosteroid injections can be considered when other pharmacological treatments are ineffective or unsuitable.[^ng226]"
     },
     {
       "t": "p",
@@ -91,7 +92,7 @@ export const post: Post = {
     },
     {
       "t": "p",
-      "x": "Injections may not suit people with a joint or skin infection, with poorly controlled diabetes, on blood thinners without advice from their doctor, or who are planning knee replacement soon. A steroid injection shortly before surgery can raise infection risk, so tell your surgeon about any injection you have had. This article does not tell you to start, stop or change any medicine."
+      "x": "Injections may not suit people with a joint or skin infection, with poorly controlled diabetes, on blood thinners without advice from their doctor, or who are planning knee replacement soon. A steroid injection shortly before surgery can raise infection risk, so tell your surgeon about any injection you have had.[^albanese] This article does not tell you to start, stop or change any medicine."
     },
     {
       "t": "h2",
@@ -159,7 +160,7 @@ export const post: Post = {
     }
   ],
   "refs": [
-    "NICE. Osteoarthritis in over 16s: diagnosis and management (NG226). 2022. https://www.nice.org.uk/guidance/ng226"
+    "ng226"
   ],
   "related": [
     {

@@ -18,7 +18,7 @@ const d: Tx = {
     kept: { t: "What stays yours", items: ["Both cruciate ligaments, including the ACL", "The healthy side of the knee", "The cartilage behind the kneecap", "More of your own bone"] },
     stat: { n: 90, suffix: "%", t: "of partial knees replace the inner side, where wear usually starts" },
   },
-  ribbon: ["About 1 to 1.5 hours in theatre", "Walking the same day or next morning", "Home in 1 to 3 days", "Cut of about 8 to 10 cm", "All four ligaments kept", "Can be converted to a total knee later"],
+  ribbon: ["About 1 to 1.5 hours in theatre", "Walking the same day or next morning", "Home in 3 to 4 days", "Cut of about 8 to 10 cm", "All four ligaments kept", "Can be converted to a total knee later"],
   order: ["what", "explore", "vs", "fit", "op", "recovery", "evidence", "risks", "doctor"],
   what: {
     head: "A smaller operation, for a knee worn in *one place*.",

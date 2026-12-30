@@ -1,6 +1,9 @@
 import type { Metadata } from "next";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import VideoRow from "@/components/VideoRow";
+import SourceList from "@/components/SourceList";
+import { pageSources } from "@/lib/sources";
 import Reveal from "@/components/Reveal";
 import Journey from "@/components/Journey";
 import Icon from "@/components/Icon";
@@ -233,6 +236,7 @@ export default function TotalKnee() {
                 <img src={img("dr-sumit-anand.webp")} alt="" width={64} height={64} loading="lazy" />
                 <p>Medically reviewed by <a href="/about/">Dr. Sumit Anand</a>, {site.degrees}, joint replacement surgeon · {site.registration} · Last reviewed 2 December 2026</p>
               </div>
+              <SourceList list={pageSources["total-knee-replacement"]} />
             </section>
           </div>
         </div>
@@ -241,6 +245,8 @@ export default function TotalKnee() {
         <section className="sec sec-journey" id="day-by-day">
           <Journey />
         </section>
+
+        <VideoRow slug="total-knee-replacement" />
 
         {/* RELATED */}
         <section className="sec paper-2 rounded-top">

@@ -16,7 +16,7 @@ const d: Tx = {
     kept: { t: "The goals", items: ["Surgery within a day or two", "Standing the next day", "Pain relief from the first day", "Back to where you lived before"] },
     stat: { n: 36, suffix: "h", t: "the target time from arrival to surgery in UK hip fracture standards" },
   },
-  ribbon: ["Surgery within 24 to 48 hours", "Standing the day after", "Only the ball is replaced", "Cemented stems for most", "Hospital stay of about 4 to 6 days", "Rehab starts on day one"],
+  ribbon: ["Surgery within 24 to 48 hours", "Standing the day after", "Only the ball is replaced", "Cemented stems for most", "Hospital stay of about 3 to 4 days", "Rehab starts on day one"],
   order: ["what", "explore", "vs", "op", "recovery", "fit", "evidence", "risks", "doctor"],
   what: {
     head: "Replacing the *broken* ball.",
@@ -62,8 +62,8 @@ const d: Tx = {
     head: "Rehab starts on *day one*.", lede: "Recovery after a hip fracture depends a lot on health and walking before the fall. A typical timeline:",
     items: [
       { when: "Day 1", t: "Standing", d: "The physiotherapist helps you sit out of bed and stand with a walker, putting full weight on the leg unless told otherwise.", img: "Older patient standing with a walker and physiotherapist" },
-      { when: "Day 2 to 5", t: "Walking on the ward", d: "Walking distance builds each day. Bowel, bladder, eating, drinking and confusion are watched closely, as they often need attention after a fracture.", img: "Patient walking in the ward corridor" },
-      { when: "Day 4 to 6", t: "Home or rehab", d: "You go home with support, or to a rehabilitation setting, once walking is safe. Home is checked for loose rugs, lighting and bathroom rails.", img: "Bathroom with grab rails and raised toilet seat" },
+      { when: "Day 2", t: "Walking further, first stairs", d: "Walking distance builds each day and stair practice starts when you are ready. Bowel, bladder, eating, drinking and confusion are watched closely, as they often need attention after a fracture.", img: "Patient walking in the ward corridor" },
+      { when: "Day 3 to 4", t: "Home or rehab", d: "You go home with support, or to a rehabilitation setting, once walking is safe. If another illness needs treatment first, you stay a little longer. Home is checked for loose rugs, lighting and bathroom rails.", img: "Bathroom with grab rails and raised toilet seat" },
       { when: "Day 12 to 15", t: "First review", d: "Wound check, walking review and a plan for bone strength, including vitamin D, calcium and medicines for osteoporosis.", img: "Clinic review with family present" },
       { when: "Weeks 6 to 12", t: "More independence", d: "Most people move from a walker to a stick. Balance and strength exercises reduce the risk of another fall.", img: "Patient doing balance exercises" },
       { when: "Month 3 to 12", t: "Settling", d: "Many people return close to their walking before the fall, though some need more support than before. Progress continues for months.", img: "Patient walking in a garden with a stick" },

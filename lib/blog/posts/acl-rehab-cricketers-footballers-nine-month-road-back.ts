@@ -16,7 +16,7 @@ export const post: Post = {
     "ACL rehab stages"
   ],
   "date": "2026-12-23",
-  "updated": "2026-12-27",
+  "updated": "2026-12-30",
   "author": "Dr. Sumit Anand",
   "reviewed": "2026-12-23",
   "art": "sport",
@@ -40,7 +40,7 @@ export const post: Post = {
     },
     {
       "t": "p",
-      "x": "Rehabilitation after ACL reconstruction usually passes through stages: protecting the graft and settling swelling, regaining full movement, building strength and control, running, jumping and landing work, sport-specific drills and then return to practice and match play. Typically it takes many months, and nine months is a commonly cited point. It depends on rehabilitation, graft healing, strength testing and the sport. A 2016 study in the British Journal of Sports Medicine found that waiting longer, up to nine months, and having stronger quadriceps before returning were linked with fewer reinjuries."
+      "x": "Rehabilitation after ACL reconstruction usually passes through stages: protecting the graft and settling swelling, regaining full movement, building strength and control, running, jumping and landing work, sport-specific drills and then return to practice and match play. Typically it takes many months, and nine months is a commonly cited point. It depends on rehabilitation, graft healing, strength testing and the sport. A 2016 study in the British Journal of Sports Medicine found that waiting longer, up to nine months, and having stronger quadriceps before returning were linked with fewer reinjuries.[^grindem]"
     },
     {
       "t": "h2",
@@ -200,7 +200,7 @@ export const post: Post = {
     }
   ],
   "refs": [
-    "Grindem H, Snyder-Mackler L, Moksnes H, Engebretsen L, Risberg MA. Simple decision rules can reduce reinjury risk by 84% after ACL reconstruction: the Delaware-Oslo ACL cohort study. British Journal of Sports Medicine. 2016;50(13):804-808."
+    "grindem"
   ],
   "related": [
     {

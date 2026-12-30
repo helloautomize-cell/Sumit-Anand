@@ -15,7 +15,7 @@ export const post: Post = {
     "Knee pain treatment options"
   ],
   "date": "2026-12-01",
-  "updated": "2026-12-27",
+  "updated": "2026-12-30",
   "author": "Dr. Sumit Anand",
   "reviewed": "2026-12-01",
   "art": "knee",
@@ -130,7 +130,7 @@ export const post: Post = {
     },
     {
       "t": "p",
-      "x": "A standing X-ray is the usual test, because it shows how the knee carries weight, how much cartilage space is left and whether there are spurs or a change in leg alignment. In the practice of Dr. Sumit Anand, an MRI is ordered only when it could change the plan, for example when a meniscus tear, a ligament injury or another cause is suspected. The NICE osteoarthritis guideline (NG226) also says that osteoarthritis is usually diagnosed clinically and does not normally need imaging to confirm it."
+      "x": "A standing X-ray is the usual test, because it shows how the knee carries weight, how much cartilage space is left and whether there are spurs or a change in leg alignment. In the practice of Dr. Sumit Anand, an MRI is ordered only when it could change the plan, for example when a meniscus tear, a ligament injury or another cause is suspected. The NICE osteoarthritis guideline (NG226) also says that osteoarthritis is usually diagnosed clinically and does not normally need imaging to confirm it.[^ng226]"
     },
     {
       "t": "h2",
@@ -226,7 +226,7 @@ export const post: Post = {
     },
     {
       "t": "p",
-      "x": "Knee arthroscopy (keyhole surgery) to wash out or trim an arthritic knee has not been shown in trials to give more benefit than physiotherapy and medication, and the practice does not offer it for arthritis. Keyhole surgery does have a role for a mechanical problem such as a locked knee or a repairable tear. Glucosamine and chondroitin supplements have shown no clear benefit for most people in large trials, and a doctor should advise before you take any supplement. Claims of a \"natural cure\", \"cartilage regrowth\" or \"permanent cure with tablets or injections\" are not supported by evidence."
+      "x": "Knee arthroscopy (keyhole surgery) to wash out or trim an arthritic knee has not been shown in trials to give more benefit than physiotherapy and medication, and the practice does not offer it for arthritis.[^kirkley,siemieniuk] Keyhole surgery does have a role for a mechanical problem such as a locked knee or a repairable tear. Glucosamine and chondroitin supplements have shown no clear benefit for most people in large trials, and a doctor should advise before you take any supplement.[^clegg] Claims of a \"natural cure\", \"cartilage regrowth\" or \"permanent cure with tablets or injections\" are not supported by evidence."
     },
     {
       "t": "h2",
@@ -256,7 +256,7 @@ export const post: Post = {
     },
     {
       "t": "p",
-      "x": "Registry data give a general idea of longevity. A 2019 pooled analysis of national registries in The Lancet (Evans and colleagues) estimated that about 82 in 100 total knee replacements were still in place at 25 years. Such figures describe groups of patients and cannot predict what will happen to one person, and implants today differ from those studied."
+      "x": "Registry data give a general idea of longevity. A 2019 pooled analysis of national registries in The Lancet (Evans and colleagues) estimated that about 82 in 100 total knee replacements were still in place at 25 years.[^evansknee] Such figures describe groups of patients and cannot predict what will happen to one person, and implants today differ from those studied."
     },
     {
       "t": "h2",
@@ -366,8 +366,8 @@ export const post: Post = {
     }
   ],
   "refs": [
-    "NICE. Osteoarthritis in over 16s: diagnosis and management (NG226). 2022. https://www.nice.org.uk/guidance/ng226",
-    "Evans JT, et al. How long does a knee replacement last? The Lancet. 2019;393:655-663."
+    "ng226",
+    "evansknee"
   ],
   "related": [
     {

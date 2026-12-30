@@ -1,5 +1,6 @@
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import VideoRow from "@/components/VideoRow";
 import Reveal from "@/components/Reveal";
 import Icon from "@/components/Icon";
 import StatusChip from "@/components/StatusChip";
@@ -167,6 +168,7 @@ export default function HubPage({ hub }: { hub: Hub }) {
         </section>
 
         {/* FAQ */}
+        <VideoRow slug={hub.id} />
         <section className="sec paper-2 rounded-top" id="faq">
           <div className="wrap faq-grid">
             <div className="nap" data-reveal>

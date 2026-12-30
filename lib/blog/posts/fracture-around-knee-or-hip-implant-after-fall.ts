@@ -16,7 +16,7 @@ export const post: Post = {
     "fracture fixation or revision"
   ],
   "date": "2026-12-22",
-  "updated": "2026-12-27",
+  "updated": "2026-12-30",
   "author": "Dr. Sumit Anand",
   "reviewed": "2026-12-22",
   "art": "hip",

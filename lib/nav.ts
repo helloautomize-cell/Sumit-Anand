@@ -11,6 +11,7 @@ export const treatmentGroups: NavGroup[] = [
   ] },
   { t: "Hip", href: "/hip/", icon: "hip", items: [
     { href: "/treatments/total-hip-replacement/", t: "Total hip replacement", d: "New ball and socket", icon: "thr" },
+    { href: "/treatments/total-hip-replacement/#anterior-approach", t: "Direct anterior approach", d: "New hip from the front", icon: "thr" },
     { href: "/treatments/partial-hip-replacement/", t: "Partial hip replacement", d: "For hip fractures", icon: "phr" },
     { href: "/treatments/revision-hip-replacement/", t: "Revision hip replacement", d: "Redoing a failed hip", icon: "rhr" },
   ] },
