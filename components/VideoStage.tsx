@@ -25,22 +25,22 @@ export default function VideoStage() {
   return (
     <>
       <div className="wrap">
-        <div className="vs" data-reveal>
-          <div className="vs-screen">
+        <div className="vst" data-reveal>
+          <div className="vst-screen">
             {on ? <Player v={v} /> : (
-              <button type="button" className="vs-poster" onClick={play} aria-label={`Play video: ${v.t}`}>
+              <button type="button" className="vst-poster" onClick={play} aria-label={`Play video: ${v.t}`}>
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img key={v.id} src={img(poster(v))} alt="" width={960} height={540} loading="lazy" />
                 <PlayIcon />
-                <span className="vs-q"><b key={v.id}>{v.t}</b><small>{[v.dur, v.lang].filter(Boolean).join(" · ")}</small></span>
+                <span className="vst-q"><b key={v.id}>{v.t}</b><small>{[v.dur, v.lang].filter(Boolean).join(" · ")}</small></span>
               </button>
             )}
           </div>
-          <div className="vs-side">
-            <div className="vs-tabs" role="group" aria-label="Filter questions">
+          <div className="vst-side">
+            <div className="vst-tabs" role="group" aria-label="Filter questions">
               {tabs.map(([k, t]) => <button key={k} type="button" aria-pressed={tab === k} onClick={() => filter(k)}>{t}</button>)}
             </div>
-            <ol className="vs-list">
+            <ol className="vst-list">
               {list.map((x) => (
                 <li key={x.id}>
                   <button type="button" aria-current={x.id === cur} onClick={() => choose(x.id)}>
@@ -51,7 +51,7 @@ export default function VideoStage() {
                 </li>
               ))}
             </ol>
-            <p className="vs-note">Videos load from YouTube only when you press play.{on && <> <button type="button" onClick={stop}>Close video</button></>}</p>
+            <p className="vst-note">Videos load from YouTube only when you press play.{on && <> <button type="button" onClick={stop}>Close video</button></>}</p>
           </div>
         </div>
       </div>
@@ -77,7 +77,7 @@ export default function VideoStage() {
       </div>
 
       <div className="wrap">
-        <ul className="vs-soc" data-reveal>
+        <ul className="vst-soc" data-reveal>
           {site.social.map((s) => (
             <li key={s.id}><a href={s.href} target="_blank" rel="me noopener"><SocialIcon id={s.id} /><span><b>{s.name}</b><small>{s.handle}</small></span><i aria-hidden="true">→</i></a></li>
           ))}

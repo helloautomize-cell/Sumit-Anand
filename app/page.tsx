@@ -296,7 +296,7 @@ export default function Home() {
         </section>
 
         {/* VIDEOS */}
-        <section className="sec vs-sec" id="videos">
+        <section className="sec vst-sec" id="videos">
           <div className="wrap">
             <div className="sec-head split" data-reveal>
               <div>
