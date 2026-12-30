@@ -178,7 +178,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 
 /* Reveal */
 html.js [data-reveal] { opacity: 0; transform: translateY(16px); transition: opacity .8s var(--ease), transform .8s var(--ease); }
-html.js [data-reveal].in { opacity: 1; transform: none; }
+html.js [data-reveal][data-in], html.js [data-reveal].in { opacity: 1; transform: none; }
 .bento [data-reveal]:nth-child(2), .media [data-reveal]:nth-child(2), .reads [data-reveal]:nth-child(2) { transition-delay: .08s; }
 .bento [data-reveal]:nth-child(3), .media [data-reveal]:nth-child(3), .reads [data-reveal]:nth-child(3) { transition-delay: .16s; }
 .bento [data-reveal]:nth-child(4), .media [data-reveal]:nth-child(4) { transition-delay: .06s; }
@@ -1420,7 +1420,7 @@ html:not(.js) .res-chart .l1 { stroke-dashoffset: 0; }
 
 /* ============ Hub (overview) pages ============ */
 html.js [data-reveal="clip"] { opacity: 1; transform: none; clip-path: inset(18% 0 0 0 round var(--radius)); transition: clip-path 1s var(--ease), opacity .8s; }
-html.js [data-reveal="clip"].in { clip-path: inset(0 0 0 0 round var(--radius)); }
+html.js [data-reveal="clip"][data-in], html.js [data-reveal="clip"].in { clip-path: inset(0 0 0 0 round var(--radius)); }
 
 /* Hero */
 .hh { position: relative; overflow: hidden; background: var(--panel); color: var(--panel-ink); padding: clamp(28px, 4vw, 48px) 0 clamp(72px, 9vw, 120px); isolation: isolate; }
@@ -4447,12 +4447,12 @@ body .btn-ghost:hover { background-size: 100% 100%; color: var(--paper); transfo
 .am-route { fill: none; stroke: var(--ink); stroke-width: 6; stroke-linecap: round; stroke-dasharray: 100; animation: am-go .9s var(--ease) both; }
 .am-dot { fill: var(--accent); stroke: var(--ink); stroke-width: 3; }
 @keyframes am-go { from { stroke-dashoffset: 100; } to { stroke-dashoffset: 0; } }
-.am-side .s1, .am-back .b1, .am-back .b2 { fill: #B9503F; }
+.am[data-route="side"] .s1, .am[data-route="back"] .b1, .am[data-route="back"] .b2 { fill: #B9503F; }
 .am-tabs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; margin: 18px 0 16px; padding: 4px; border-radius: 99px; background: var(--paper-2); }
 .am-tabs button { min-height: 44px; border: 0; border-radius: 99px; background: none; color: var(--ink); font: 600 .95rem/1 var(--body); cursor: pointer; transition: background .25s, color .25s; }
 .am-tabs button[aria-selected="true"] { background: var(--ink); color: #fff; }
 .am-tabs button:focus-visible { outline: 2px solid var(--accent-text); outline-offset: 2px; }
-.am > p { margin: 0; min-height: 5.6em; line-height: 1.6; color: var(--ink-2); }
+.am > p { margin: 0; min-height: 6.6em; line-height: 1.6; color: var(--ink-2); }
 .am > p b { display: block; color: var(--ink); font: 600 1.15rem/1.4 var(--display); }
 .daa-pts { list-style: none; margin: clamp(40px, 6vw, 72px) 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid rgba(17, 17, 17, .16); }
 .daa-pts > li { padding: 28px clamp(16px, 2.4vw, 32px) 0 0; }

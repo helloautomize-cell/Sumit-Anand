@@ -21,7 +21,7 @@ export default function ApproachMap() {
     setI(n); btn.current[n]?.focus();
   };
   return (
-    <div className={`am am-${r.id}`} data-reveal>
+    <div className="am" data-route={r.id} data-reveal>
       <svg viewBox="0 -14 420 392" role="img" aria-label={`Cross-section of the hip showing the ${r.tech.toLowerCase()} route`}>
         <defs>
           <radialGradient id="am-ball" cx="38%" cy="32%"><stop offset="0" stopColor="#FFFDF4" /><stop offset="1" stopColor="#DDD2B0" /></radialGradient>
