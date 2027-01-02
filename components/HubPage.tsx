@@ -8,7 +8,7 @@ import { HeroArt } from "@/components/HubArt";
 import { Compare, Ladder, TreatFinder } from "@/components/HubParts";
 import { hubLinks, type Hub } from "@/lib/hubs";
 import { breadcrumbNode, faqNode, graph, jsonLd as serializeLd, webpageNode } from "@/lib/schema";
-import { askWa, bookWa, img, site } from "@/lib/site";
+import { askWa, bookWa, site, pic } from "@/lib/site";
 
 const acc = (s: string) => s.split("*").map((p, i) => (i % 2 ? <em key={i}>{p}</em> : p));
 const Arrow = () => <span aria-hidden="true">→</span>;
@@ -22,6 +22,7 @@ export default function HubPage({ hub }: { hub: Hub }) {
       description: hub.metaDesc,
       type: ["CollectionPage", "MedicalWebPage"],
       lastReviewed: "2026-12-03",
+      dateModified: site.coreUpdated,
       breadcrumbId,
     }),
     breadcrumbNode([{ name: "Home", path: "/" }, { name: hub.crumb, path: hub.path }], breadcrumbId),
@@ -141,7 +142,7 @@ export default function HubPage({ hub }: { hub: Hub }) {
             <div className="wy">
               <figure className="wy-photo" data-reveal="clip">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={img("knee-replacement-surgery-team.webp")} alt="Dr. Sumit Anand operating with his surgical team" loading="lazy" width={1200} height={900} />
+                <img {...pic("knee-replacement-surgery-team.webp")} alt="Dr. Sumit Anand operating with his surgical team" loading="lazy" width={1200} height={900} />
                 <figcaption><b>Dr. Sumit Anand</b>{site.degrees} · {site.registration}</figcaption>
               </figure>
               <div className="wy-t wy-a" data-reveal>
@@ -191,7 +192,7 @@ export default function HubPage({ hub }: { hub: Hub }) {
               ))}
               <div className="rev-box">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={img("dr-sumit-anand.webp")} alt="" width={64} height={64} loading="lazy" />
+                <img {...pic(site.photo.file)} alt="" width={64} height={64} loading="lazy" />
                 <p>Medically reviewed by <a href="/about/">Dr. Sumit Anand</a>, {site.degrees}, joint replacement surgeon · {site.registration} · Last reviewed 3 December 2026</p>
               </div>
             </div>

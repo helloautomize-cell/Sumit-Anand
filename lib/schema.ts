@@ -1,6 +1,7 @@
 import { SITE_URL, abs } from "./seo";
 import { site } from "./site";
 import { txPages } from "./tx";
+import { poster, watchUrl, type Video } from "./videos";
 
 export type JsonNode = Record<string, unknown>;
 
@@ -10,6 +11,8 @@ export const ids = {
   clinic: `${SITE_URL}/#clinic`,
   physician: `${SITE_URL}/#physician`,
   logo: `${SITE_URL}/#logo`,
+  photo: `${SITE_URL}/#doctor-photo`,
+  hospital: `${SITE_URL}/#hospital`,
 };
 
 const ref = (id: string) => ({ "@id": id });
@@ -40,7 +43,7 @@ export function graph(nodes: JsonNode[]) {
 }
 
 export function jsonLd(data: unknown) {
-  return JSON.stringify(data).replace(/</g, "\u003c");
+  return JSON.stringify(data).replace(/</g, "\\u003c");
 }
 
 export function logoNode(): JsonNode {
@@ -70,7 +73,7 @@ export function organizationNode(): JsonNode {
       contactType: "appointments",
       telephone: site.phoneTel,
       url: `https://wa.me/${site.whatsapp}`,
-      availableLanguage: ["English", "Hindi"],
+      availableLanguage: site.languages,
     }],
   };
 }
@@ -94,6 +97,7 @@ export function clinicNode(): JsonNode {
       postalCode: "122004",
       addressCountry: "IN",
     },
+    geo: { "@type": "GeoCoordinates", latitude: site.geo.lat, longitude: site.geo.lng },
     hasMap: site.mapLink,
     openingHoursSpecification: site.hours.map((h) => ({
       "@type": "OpeningHoursSpecification",
@@ -127,6 +131,43 @@ export function clinicNode(): JsonNode {
   };
 }
 
+export function photoNode(): JsonNode {
+  return {
+    "@type": "ImageObject",
+    "@id": ids.photo,
+    url: abs(site.photo.path),
+    contentUrl: abs(site.photo.path),
+    width: site.photo.width,
+    height: site.photo.height,
+    caption: site.photo.caption,
+    representativeOfPage: true,
+  };
+}
+
+export function hospitalNode(): JsonNode {
+  return {
+    "@type": "Hospital",
+    "@id": ids.hospital,
+    name: site.hospital,
+    image: abs("/images/miracles-apollo-spectra-exterior-day.webp"),
+    address: {
+      "@type": "PostalAddress",
+      streetAddress: `${site.address.line1}, ${site.address.line2}`,
+      addressLocality: "Gurugram",
+      addressRegion: "Haryana",
+      postalCode: "122004",
+      addressCountry: "IN",
+    },
+  };
+}
+
+// Same names as the memberships list on the About page
+const memberships = [
+  "American College of Surgeons",
+  "Delhi Orthopaedic Association",
+  "Indian Society for Knee Surgeons, Arthroscopy and Arthroplasty (ISKSAA)",
+];
+
 export function physicianNode(): JsonNode {
   return {
     "@type": ["Physician", "Person"],
@@ -136,14 +177,15 @@ export function physicianNode(): JsonNode {
     jobTitle: site.role,
     description: `${site.name} is a joint replacement and sports injury surgeon at ${site.hospital}, with ${site.experience} in orthopaedics and fellowship training in the USA, Germany and Switzerland.`,
     url: abs("/about/"),
-    image: abs("/images/dr-sumit-anand.webp"),
+    image: ref(ids.photo),
     telephone: site.phoneTel,
     sameAs: site.social.map((s) => s.href),
     email: `${site.emailUser}@${site.emailDomain}`,
-    identifier: { "@type": "PropertyValue", propertyID: "Delhi Medical Council registration", value: "55866" },
+    identifier: { "@type": "PropertyValue", propertyID: "Delhi Medical Council Reg. No.", value: "55866" },
     medicalSpecialty: ["Musculoskeletal", "Surgical"],
     worksFor: clinicRef(),
-    memberOf: organizationRef(),
+    hospitalAffiliation: ref(ids.hospital),
+    memberOf: memberships.map((name) => ({ "@type": "Organization", name })),
     address: {
       "@type": "PostalAddress",
       streetAddress: `${site.address.line1}, ${site.address.line2}`,
@@ -163,7 +205,7 @@ export function physicianNode(): JsonNode {
       { "@type": "EducationalOccupationalCredential", credentialCategory: "fellowship", name: "Fellow, American College of Surgeons" },
       { "@type": "EducationalOccupationalCredential", credentialCategory: "registration", name: site.registration },
     ],
-    knowsLanguage: ["English", "Hindi"],
+    knowsLanguage: site.languages,
     knowsAbout: [
       "total knee replacement", "partial knee replacement", "total hip replacement", "partial hip replacement",
       "revision joint replacement", "ACL reconstruction", "meniscus repair", "knee arthroscopy", "sports injuries",
@@ -185,7 +227,7 @@ export function websiteNode(): JsonNode {
 }
 
 export function sitewideGraph() {
-  return graph([logoNode(), websiteNode(), organizationNode(), clinicNode(), physicianNode()]);
+  return graph([logoNode(), photoNode(), websiteNode(), organizationNode(), hospitalNode(), clinicNode(), physicianNode()]);
 }
 
 export function breadcrumbNode(items: { name: string; path: string }[], id?: string): JsonNode {
@@ -246,6 +288,38 @@ export function webpageNode(opts: {
     primaryImageOfPage: opts.primaryImage ? { "@type": "ImageObject", url: abs(opts.primaryImage) } : undefined,
   });
 }
+
+/** Only videos with a confirmed upload date are marked up */
+export function videoNodes(list: Video[]): JsonNode[] {
+  return list.filter((v) => v.uploaded).map((v) => ({
+    "@type": "VideoObject",
+    "@id": `${watchUrl(v)}#video`,
+    name: v.t,
+    description: `${v.t} A video by ${site.name}, ${site.role}.`,
+    thumbnailUrl: abs(`/images/${poster(v)}`),
+    uploadDate: v.uploaded,
+    duration: v.dur ? `PT${v.dur.split(":")[0]}M${Number(v.dur.split(":")[1])}S` : undefined,
+    contentUrl: watchUrl(v),
+    embedUrl: v.embed === false ? undefined : `https://www.youtube-nocookie.com/embed/${v.id}`,
+    inLanguage: v.lang === "Hindi" ? "hi" : undefined,
+    creator: physicianRef(),
+  }));
+}
+
+/** Conditions each treatment page covers */
+const treats: Record<string, [string, string][]> = {
+  "total-knee-replacement": [["knee-osteoarthritis", "Knee osteoarthritis"]],
+  "partial-knee-replacement": [["knee-osteoarthritis", "Knee osteoarthritis"]],
+  "navigation-knee-replacement": [["knee-osteoarthritis", "Knee osteoarthritis"]],
+  "revision-knee-replacement": [["painful-joint-replacement", "Painful joint replacement"]],
+  "revision-hip-replacement": [["painful-joint-replacement", "Painful joint replacement"]],
+  "total-hip-replacement": [["hip-arthritis", "Hip arthritis"], ["avascular-necrosis-hip", "Avascular necrosis of the hip"]],
+  "acl-reconstruction": [["acl-tear", "ACL tear"]],
+  "meniscus-repair": [["meniscus-tear", "Meniscus tear"]],
+  "arthroscopy": [["meniscus-tear", "Meniscus tear"]],
+};
+export const conditionRefs = (slug: string) =>
+  (treats[slug] ?? []).map(([s, name]) => medicalEntityRef(`/conditions/${s}/`, name, "condition"));
 
 export function medicalEntityRef(path: string, name: string, kind: "procedure" | "condition"): JsonNode {
   return { "@type": kind === "procedure" ? "MedicalProcedure" : "MedicalCondition", "@id": `${abs(path)}#${kind}`, name };

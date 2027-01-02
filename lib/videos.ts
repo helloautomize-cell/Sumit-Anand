@@ -9,6 +9,7 @@ export type Video = {
   dur?: string;
   lang?: "Hindi";
   embed?: false;
+  uploaded?: string; // YouTube upload date, needed for video schema
 };
 
 const list: Video[] = [
@@ -20,15 +21,15 @@ const list: Video[] = [
   { id: "CxYb5_C3Q3Y", kind: "long", t: "What should you eat after knee or hip replacement?", dur: "1:56", lang: "Hindi" },
   { id: "gFMZzOI2ODs", kind: "long", t: "How do you look after the stitches?", dur: "1:48" },
   { id: "GccAga3qeyA", kind: "long", t: "Joints that click: is it arthritis?", dur: "3:20", lang: "Hindi" },
-  { id: "DZAukptBnto", kind: "long", t: "Five simple knee exercises", dur: "3:06" },
+  { id: "DZAukptBnto", kind: "long", t: "Five simple knee exercises", dur: "3:06", uploaded: "2024-07-04T07:30:05-07:00" },
   { id: "NNV8hgK-gdg", kind: "long", t: "Hip replacement recovery, step by step", dur: "2:53", embed: false },
   { id: "rRROqn5Esgk", kind: "long", t: "How long does a knee implant last?", dur: "2:56", embed: false },
   { id: "PitJgYdIcF4", kind: "long", t: "Spinal or general anaesthesia?", dur: "4:13", embed: false },
-  { id: "zlCfkiiLtWw", kind: "long", t: "Leg length after a hip replacement", dur: "3:03", embed: false },
+  { id: "zlCfkiiLtWw", kind: "long", t: "Leg length after a hip replacement", dur: "3:03", embed: false, uploaded: "2024-05-24T07:30:22-07:00" },
   { id: "K-5VKge3VNA", kind: "long", t: "Airport security after a joint replacement", dur: "1:53", embed: false },
   { id: "26rQejvVQ58", kind: "long", t: "Can you run after a hip replacement?", dur: "2:26", embed: false },
   { id: "9zfxbm1T2tE", kind: "long", t: "Signs that a knee needs replacement", dur: "6:12", embed: false },
-  { id: "Q1FfBhaHhik", kind: "long", t: "Warning signs after a knee replacement", dur: "3:39", embed: false },
+  { id: "Q1FfBhaHhik", kind: "long", t: "Warning signs after a knee replacement", dur: "3:39", embed: false, uploaded: "2024-06-02T07:30:08-07:00" },
   { id: "VsYrLLqWt14", kind: "long", t: "Avascular necrosis: core decompression or a new hip?", dur: "3:49", embed: false },
   { id: "quOf4Jd_fKo", kind: "long", t: "Cold pack or hot pack?", dur: "2:48", embed: false },
   { id: "Kh32EEEXNvo", kind: "reel", t: "A knee implant, shown on a bone model" },

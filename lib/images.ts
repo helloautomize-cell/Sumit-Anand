@@ -15,7 +15,7 @@ export const phMap: Record<string, { src: string; alt: string }> = {
   "Keyhole ACL reconstruction in theatre": { src: "surgical-team-operating.webp", alt: "Surgical team operating on a knee in theatre" },
   "Dr. Anand reviewing revision X-rays with a patient and family": { src: "patna-knee-course-lecture-survival.webp", alt: "Dr. Sumit Anand presenting 25-year knee replacement survival data at Patna Knee Course 2026" },
   "Dr. Anand explaining the plan on a knee model": { src: "patna-knee-course-lecture-robotic.webp", alt: "Dr. Sumit Anand lecturing on knee replacement positioning and alignment at Patna Knee Course 2026" },
-  "Dr. Anand talking through the consent form with a patient": { src: "dr-sumit-anand-white-coat.webp", alt: "Dr. Sumit Anand, joint replacement and sports injury surgeon" },
+  "Dr. Anand talking through the consent form with a patient": { src: "dr-sumit-anand-orthopaedic-surgeon-gurugram.webp", alt: "Dr. Sumit Anand, orthopaedic surgeon in Gurugram" },
   "Dr. Anand explaining hip precautions to a patient": { src: "dr-sumit-anand-patna-knee-course-podium.webp", alt: "Dr. Sumit Anand speaking at Patna Knee Course 2026" },
   "Dr. Anand explaining the arthroscopy plan using MRI images": { src: "ircad-india-award.webp", alt: "Dr. Sumit Anand receiving recognition at IRCAD India" },
   "Dr. Anand explaining an ACL model to a young athlete": { src: "patna-knee-course-award.webp", alt: "Dr. Sumit Anand honoured at Patna Knee Course 2026" },

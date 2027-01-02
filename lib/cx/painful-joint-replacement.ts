@@ -3,11 +3,11 @@ import type { Cx } from "./types";
 const d: Cx = {
   slug: "painful-joint-replacement", title: "Painful joint replacement", joint: "knee", reviewed: "2026-12-03",
   alt: ["Pain after knee replacement", "Pain after hip replacement", "Failed joint replacement"],
-  metaTitle: "Pain After Knee or Hip Replacement: Causes and Treatment in Gurugram | Dr. Sumit Anand",
-  metaDesc: "Still in pain after a knee or hip replacement? Common causes such as infection, loosening, instability and stiffness, how they are found, and when revision helps. Dr. Sumit Anand, Miracle Apollo Spectra, Gurugram.",
+  metaTitle: "Pain After Knee or Hip Replacement | Dr. Sumit Anand",
+  metaDesc: "Pain after a knee or hip replacement? Dr. Sumit Anand, Gurugram, explains common causes such as infection and loosening, the tests, and when redo helps.",
   parent: { href: "/treatments/", t: "Treatments" },
   hero: {
-    lines: ["Still in pain after", "a *new* joint?"], eyebrow: "Painful joint replacement",
+    lines: ["*Pain* after knee", "or hip replacement"], eyebrow: "Dr. Sumit Anand, Miracle Apollo Spectra",
     lede: "Most people are pleased with their knee or hip replacement. Some are not, and pain that lasts or returns has a cause that can often be found. Infection, loosening, instability and stiffness are the common ones. The aim is a clear diagnosis first, and further surgery only when it will help.",
     quick: [
       { k: "What it is", v: "Pain or problems that last or return after a knee or hip replacement" },
@@ -27,11 +27,11 @@ const d: Cx = {
     label: "What patients notice", head: "Different problems, *different* clues.", lede: "The pattern of pain often points to the cause before any test.",
     clock: { t: "Pain pattern to note", vals: [0.6, 0.5, 0.6, 0.8], d: "Pain at rest and at night can point to infection. Pain on first standing up, easing after a few steps, can point to loosening." },
     items: [
-      { t: "Pain that never settled", icon: "clock", size: "big", d: "Pain that has not improved since the operation, or improved and then returned, needs a full assessment. Pain that was good for years and then came back raises the question of wear or loosening.", pic: { ph: "Older woman holding her knee while sitting" } },
+      { t: "Pain that never settled", icon: "clock", size: "big", d: "Pain that has not improved since the operation, or improved and then returned, needs a full check-up. Pain that was good for years and then came back raises the question of wear or loosening.", pic: { ph: "Older woman holding her knee while sitting" } },
       { t: "Swelling and warmth", icon: "spark", d: "Persistent swelling or warmth can be a sign of infection, even without fever." },
       { t: "Wobbly feeling", icon: "route", d: "A knee that feels loose on stairs, or a hip that dislocates, points to instability." },
       { t: "Stiffness", icon: "knee", d: "A knee that will not bend past about 90 degrees makes stairs and sitting hard." },
-      { t: "Start-up pain", icon: "alert", size: "wide", d: "Pain in the thigh or shin on the first steps after rest, easing as you walk, can suggest an implant has loosened from the bone.", pic: { ph: "X-ray showing a dark line around a loose implant" } },
+      { t: "Start-up pain", icon: "alert", size: "wide", d: "You may feel pain in the thigh or shin on the first steps after rest, and it eases as you walk. This can suggest an implant has loosened from the bone.", pic: { ph: "X-ray showing a dark line around a loose implant" } },
       { t: "Pain felt elsewhere", icon: "scan", d: "Pain from the back or hip can be felt around a replaced knee." },
     ],
   },
@@ -41,7 +41,7 @@ const d: Cx = {
       { tag: "Working well", t: "A settled *replacement*.", d: "Metal parts cover the bone ends, with a smooth plastic insert between them. They are fixed firmly to the bone, and the soft tissues hold the joint stable.", s: { implant: 1 } },
       { tag: "Infection", t: "Germs on the *implant*.", d: "Bacteria can settle on the implant, early after surgery or years later. It causes pain, swelling and sometimes fever, and needs prompt treatment, often surgery with antibiotics.", s: { implant: 1, hot: 1 } },
       { tag: "Loosening", t: "The bond with bone *fails*.", d: "Over time, an implant can loosen from the bone, from wear, bone loss or hidden infection. X-rays show a dark line around it. A loose implant usually needs revision.", s: { implant: 1, loose: 1, hot: 0.35 } },
-      { tag: "Instability or stiffness", t: "Too loose, or too *tight*.", d: "If the soft tissues are not balanced, the knee may feel wobbly or may not bend enough. Physio helps some; others need adjustment or revision.", s: { implant: 1, hot: 0.4 } },
+      { tag: "Instability or stiffness", t: "Too loose, or too *tight*.", d: "If the soft tissues are not balanced, the knee may feel wobbly or may not bend enough. Physio helps some. Others need adjustment or revision.", s: { implant: 1, hot: 0.4 } },
       { tag: "After revision", t: "A new, *stable* joint.", d: "Revision surgery replaces the failed parts and rebuilds lost bone. When the cause is found and fixed, most people get a clear improvement.", s: { implant: 1 } },
     ],
   },
@@ -101,7 +101,7 @@ const d: Cx = {
   },
   doctor: {
     head: "Revision is *specialist* work.", src: "revision-joint-replacement-surgery.webp", alt: "Dr. Sumit Anand performing revision joint replacement surgery",
-    text: "Dr. Sumit Anand trained in complex primary and revision joint replacement at AIIMS, New Delhi, and in fellowships in the USA, Germany and Switzerland. He sees patients whose replacements were done elsewhere, finds the cause first, and only advises revision when it is likely to help.",
+    text: "Dr. Sumit Anand trained in complex first-time and revision joint replacement at AIIMS, New Delhi. He also did fellowships in the USA, Germany and Switzerland. He sees patients whose replacements were done elsewhere. He finds the cause first, and only advises revision when it is likely to help.",
   },
   faqs: [
     { q: "Is some pain normal after a joint replacement?", a: "Yes. Pain and swelling can take several months to settle, especially after a knee replacement. Pain that is getting worse, returns after a good period, or stops you sleeping deserves review." },

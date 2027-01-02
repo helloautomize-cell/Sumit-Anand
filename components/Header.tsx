@@ -2,7 +2,7 @@
 import { useEffect, useRef, useState } from "react";
 import NavIcon from "@/components/NavIcons";
 import { conditions, treatmentGroups, type NavItem } from "@/lib/nav";
-import { askWa, bookWa, img, site } from "@/lib/site";
+import { askWa, bookWa, site, pic } from "@/lib/site";
 
 const plain = [
   { href: "/blog/", label: "Blog" },
@@ -98,7 +98,7 @@ export default function Header() {
         <div className="wrap hdr-in">
           <a href="/" className="logo" aria-label="Dr. Sumit Anand, home">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={img("logo-horizontal.png")} alt="Dr. Sumit Anand, Joint Replacement and Sports Injury Surgeon" width={587} height={146} />
+            <img {...pic("logo-horizontal.png")} alt="Dr. Sumit Anand, Joint Replacement and Sports Injury Surgeon" width={587} height={146} />
           </a>
           <nav aria-label="Main" onMouseLeave={leave}>
             <ul>

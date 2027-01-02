@@ -1,61 +1,23 @@
-import { abs, IS_INDEXABLE, SITE_URL } from "@/lib/seo";
-import { site } from "@/lib/site";
+import { abs, IS_INDEXABLE } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
+// Search and answer engines that are named so their access is clear. A named group replaces "*",
+// so it carries the same rules.
 const BOTS = [
-  "Googlebot",
-  "Googlebot-Image",
-  "Googlebot-Video",
-  "Google-Extended",
-  "Bingbot",
-  "Applebot",
-  "Applebot-Extended",
-  "DuckDuckBot",
-  "DuckAssistBot",
-  "YandexBot",
-  "GPTBot",
-  "OAI-SearchBot",
-  "ChatGPT-User",
-  "ClaudeBot",
-  "Claude-SearchBot",
-  "Claude-User",
-  "anthropic-ai",
-  "PerplexityBot",
-  "Perplexity-User",
-  "Meta-ExternalAgent",
-  "Meta-ExternalFetcher",
-  "Amazonbot",
-  "CCBot",
-  "cohere-ai",
-  "MistralAI-User",
-  "YouBot",
-  "DiffBot",
-  "Bytespider",
-  "Twitterbot",
-  "LinkedInBot",
-  "WhatsApp",
-  "facebookexternalhit",
+  "Googlebot", "Google-Extended", "Bingbot", "OAI-SearchBot", "ChatGPT-User", "GPTBot", "ClaudeBot",
+  "Claude-SearchBot", "Claude-User", "PerplexityBot", "Perplexity-User", "Applebot", "Applebot-Extended",
+  "DuckAssistBot", "Meta-ExternalAgent", "Amazonbot", "MistralAI-User", "CCBot",
 ];
+const RULES = ["Allow: /", "Disallow: /api/"];
 
 export function GET() {
-  const lines: string[] = [
-    `# Website powered by ${site.credit.label} - ${site.credit.href}`,
+  const lines = [
     ...(IS_INDEXABLE
-      ? [
-          "User-agent: *",
-          "Allow: /",
-          "Disallow: /api/",
-          "",
-          ...BOTS.flatMap((bot) => [`User-agent: ${bot}`, "Allow: /", ""]),
-        ]
+      ? ["User-agent: *", ...RULES, "", ...BOTS.map((b) => `User-agent: ${b}`), ...RULES, ""]
       : ["User-agent: *", "Disallow: /", ""]),
     `Sitemap: ${abs("/sitemap.xml")}`,
-    `# LLM guide: ${SITE_URL}/llms.txt`,
-    `# Full content: ${SITE_URL}/llms-full.txt`,
     "",
   ];
-  return new Response(lines.join("\n"), {
-    headers: { "Content-Type": "text/plain; charset=utf-8" },
-  });
+  return new Response(lines.join("\n"), { headers: { "Content-Type": "text/plain; charset=utf-8" } });
 }

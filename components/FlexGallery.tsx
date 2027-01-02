@@ -2,7 +2,7 @@
 import useEmblaCarousel from "embla-carousel-react";
 import Autoplay from "embla-carousel-autoplay";
 import { useEffect, useState } from "react";
-import { img } from "@/lib/site";
+import { pic } from "@/lib/site";
 
 // Patients sitting cross-legged after knee surgery. Photos shared with consent, faces cropped out.
 const shots = [
@@ -46,7 +46,7 @@ export default function FlexGallery() {
             {shots.map((s, i) => (
               <li key={s.src} className={`fg-s ${i === sel ? "on" : ""}`} aria-roledescription="slide" aria-label={`${i + 1} of ${shots.length}`}>
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={img(s.src)} alt={s.alt} width={1280} height={630} loading="lazy" />
+                <img {...pic(s.src)} alt={s.alt} width={1280} height={630} loading="lazy" />
               </li>
             ))}
           </ul>

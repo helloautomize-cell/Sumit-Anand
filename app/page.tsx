@@ -17,9 +17,10 @@ import WhyChoose from "@/components/WhyChoose";
 import FlexGallery from "@/components/FlexGallery";
 import VideoStage from "@/components/VideoStage";
 import { faqs, reads } from "@/lib/content";
-import { faqNode, graph, jsonLd, clinicRef, physicianRef, webpageNode } from "@/lib/schema";
-import { SITE_URL } from "@/lib/seo";
-import { askWa, bookWa, img, site, wa } from "@/lib/site";
+import { pick, reels, stage } from "@/lib/videos";
+import { videoNodes, faqNode, graph, jsonLd, clinicRef, physicianRef, webpageNode } from "@/lib/schema";
+import { doctorImage, SITE_URL, socialMeta } from "@/lib/seo";
+import { askWa, bookWa, site, wa, pic } from "@/lib/site";
 
 const training: Slide[] = [
   { src: "englewood-knee-replacement-theatre.webp", place: "Englewood Hospital, New Jersey, USA", caption: "Knee replacement in theatre with the arthroplasty team", w: 1200, h: 900 },
@@ -38,7 +39,7 @@ export const metadata = {
   title: homeTitle,
   description: homeDescription,
   alternates: { canonical: "/" },
-  openGraph: { title: homeTitle, description: homeDescription, url: "/" },
+  ...socialMeta(homeTitle, homeDescription, "/", doctorImage),
 };
 
 function homeJsonLd() {
@@ -48,10 +49,11 @@ function homeJsonLd() {
       name: homeTitle,
       description: homeDescription,
       type: ["WebPage", "MedicalWebPage"],
-      dateModified: "2026-12-02",
+      dateModified: site.coreUpdated,
       about: [physicianRef(), clinicRef()],
-      primaryImage: "/images/dr-sumit-anand.webp",
+      primaryImage: site.photo.path,
     }),
+    ...videoNodes(pick([...stage.map((v) => v.id), ...reels])),
     faqNode(faqs, `${SITE_URL}/#faq`),
   ]);
 }
@@ -71,14 +73,10 @@ export default function Home() {
             <div className="hero-copy">
               <p className="label eyebrow">
                 <span className="ey-dot" aria-hidden="true" />
-                Knee and hip replacement · Sports injury · Gurugram
+                Dr. Sumit Anand · MS (Ortho), FACS
               </p>
-              <h1 className="h1">
-                Every step,{" "}
-                <span className="accent-wrap">
-                  <em>yours</em>
-                </span>{" "}
-                again.
+              <h1 className="h1 home-h1">
+                <em>Knee and hip</em> replacement surgeon in Gurugram
               </h1>
               <p className="lede">
                 Dr. Sumit Anand is a joint replacement and sports injury surgeon at Miracle Apollo Spectra, Gurugram. MS (Ortho), FACS, trained at AIIMS New Delhi with fellowships in the USA, Germany and Switzerland.
@@ -92,9 +90,8 @@ export default function Home() {
             <div className="hero-art">
               <div className="arch">
                 <picture>
-                  <source media="(max-width: 899px)" srcSet={img("dr-sumit-anand-square.webp")} width={1000} height={1000} />
                   {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img src={img("dr-sumit-anand.webp")} alt="Dr. Sumit Anand, orthopaedic surgeon, in a white coat" width={956} height={1200} fetchPriority="high" />
+                  <img {...pic(site.photo.file)} alt={site.photo.alt} width={956} height={1200} fetchPriority="high" />
                 </picture>
               </div>
               <svg className="hero-ring" viewBox="0 0 200 200" aria-hidden="true">
@@ -205,7 +202,7 @@ export default function Home() {
               <article className="tile t-muscle" data-reveal>
                 <p className="label">Muscle-sparing approach</p>
                 <h3>Under the muscle, not through the tendon.</h3>
-                <p>Where the knee allows, Dr. Anand reaches the joint through a subvastus or midvastus route, which leaves the quadriceps tendon, the tendon that straightens your knee, intact.</p>
+                <p>Where the knee allows, Dr. Anand reaches the joint through a subvastus or midvastus route. This leaves the quadriceps tendon, the tendon that straightens your knee, uncut.</p>
                 <svg viewBox="0 0 320 180" className="muscle" aria-hidden="true">
                   <path className="m-tendon" d="M160 0 V120" />
                   <path className="m-muscle" d="M150 10 C110 40 90 90 96 140 C112 150 140 150 150 128 Z" />
@@ -227,7 +224,7 @@ export default function Home() {
 
               <article className="tile t-xray" data-reveal>
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={img("schulthess-long-leg-xray.webp")} alt="Long-leg X-ray with alignment measurements before knee surgery" loading="lazy" width={704} height={1200} />
+                <img {...pic("schulthess-long-leg-xray.webp")} alt="Long-leg X-ray with alignment measurements before knee surgery" loading="lazy" width={704} height={1200} />
                 <p className="glass">Alignment planned from hip to ankle · Schulthess Klinik, Zurich</p>
               </article>
 
@@ -265,7 +262,7 @@ export default function Home() {
 
               <article className="tile t-abroad" data-reveal>
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={img("tashkent-opd-knee-examination.webp")} alt="Dr. Anand examining a patient's knee at a visiting OPD in Tashkent" loading="lazy" width={968} height={960} />
+                <img {...pic("tashkent-opd-knee-examination.webp")} alt="Dr. Anand examining a patient's knee at a visiting OPD in Tashkent" loading="lazy" width={968} height={960} />
                 <div>
                   <p className="label">Visiting OPD, Uzbekistan</p>
                   <h3>Seeing patients in Tashkent, too.</h3>
@@ -319,27 +316,27 @@ export default function Home() {
             <div className="media">
               <figure className="m m-toi" data-reveal>
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={img("times-of-india-feature.webp")} alt="Times of India clipping with Dr. Anand's article on knee replacement for senior citizens" loading="lazy" width={1200} height={1132} />
+                <img {...pic("times-of-india-feature.webp")} alt="Times of India clipping with Dr. Anand's article on knee replacement for senior citizens" loading="lazy" width={1200} height={1132} />
                 <figcaption><span className="label">The Times of India · 26 December 2024</span>Knee replacement and quality of life for senior citizens</figcaption>
               </figure>
               <figure className="m m-fm" data-reveal>
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={img("fever-fm-show.webp")} alt="Fever FM 104 show poster, Path to Knee Injury Prevention" loading="lazy" width={1200} height={1200} />
+                <img {...pic("fever-fm-show.webp")} alt="Fever FM 104 show poster, Path to Knee Injury Prevention" loading="lazy" width={1200} height={1200} />
                 <figcaption><span className="label">Fever FM 104, Delhi</span>Path to knee injury prevention</figcaption>
               </figure>
               <figure className="m m-ephs" data-reveal>
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={img("ephs-2023-egypt.webp")} alt="Dr. Anand speaking at the 7th EPHS conference in Egypt" loading="lazy" width={900} height={1200} />
+                <img {...pic("ephs-2023-egypt.webp")} alt="Dr. Anand speaking at the 7th EPHS conference in Egypt" loading="lazy" width={900} height={1200} />
                 <figcaption><span className="label">7th EPHS 2023 · Egypt</span>International faculty</figcaption>
               </figure>
               <figure className="m m-ircad" data-reveal>
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={img("ircad-faculty.webp")} alt="Faculty at IRCAD India" loading="lazy" width={1200} height={675} />
+                <img {...pic("ircad-faculty.webp")} alt="Faculty at IRCAD India" loading="lazy" width={1200} height={675} />
                 <figcaption><span className="label">IRCAD India</span>Knee arthroplasty cadaveric course</figcaption>
               </figure>
               <figure className="m m-patna" data-reveal>
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={img("knee-replacement-lecture.webp")} alt="Lecture on knee replacement at the Patna Knee Course" loading="lazy" width={1200} height={900} />
+                <img {...pic("knee-replacement-lecture.webp")} alt="Lecture on knee replacement at the Patna Knee Course" loading="lazy" width={1200} height={900} />
                 <figcaption><span className="label">Patna Knee Course 2026</span>Faculty lecture</figcaption>
               </figure>
             </div>

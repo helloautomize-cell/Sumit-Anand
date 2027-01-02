@@ -1,3 +1,4 @@
+import { relatedTreatment } from "@/lib/related-treatment";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import Reveal from "@/components/Reveal";
@@ -12,7 +13,7 @@ import { ChapterBar, RoomPlanner, Share, WeekPlan } from "@/components/BlogParts
 import { categories, postMins, postWords, type BBlock, type Post } from "@/lib/blog";
 import { fmtDate } from "@/lib/answers";
 import { breadcrumbNode, faqNode, graph, jsonLd, organizationRef, physicianRef, webpageNode } from "@/lib/schema";
-import { img, site, wa } from "@/lib/site";
+import { site, wa, pic } from "@/lib/site";
 
 const toneIcon = { why: "spark", ask: "ask", warn: "bell" } as const;
 const toneLabel = { why: "Good to know", ask: "Ask this", warn: "Important" } as const;
@@ -142,6 +143,7 @@ export default function BlogPost({ p }: { p: Post }) {
   // the video sits after the first chapter
   const heads = p.body.flatMap((b, i) => (b.t === "h2" ? [i] : []));
   const cut = heads[1] ?? p.body.length;
+  const treatment = relatedTreatment(p.slug, p.related);
   const cat = categories.find((c) => c.name === p.category);
   return (
     <>
@@ -158,13 +160,13 @@ export default function BlogPost({ p }: { p: Post }) {
                 <p className="bp-dek">{p.dek}</p>
                 <div className="bp-by">
                   {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img src={img("dr-sumit-anand-avatar-circle.webp")} alt="" width={52} height={52} />
+                  <img {...pic(site.photo.file)} alt="" width={52} height={52} />
                   <div>
                     <b>{p.author}</b>
                     <span><time dateTime={p.date}>{fmtDate(p.date)}</time> · {postMins(p)} min read</span>
                   </div>
                   {p.reviewed
-                    ? <span className="bp-rev ok"><HIcon name="shield" size={22} blob={false} /> Medically reviewed {fmtDate(p.reviewed)}</span>
+                    ? <span className="bp-rev ok"><HIcon name="shield" size={22} blob={false} /> Medically reviewed by {site.name}, {site.degrees}, {site.registration}, on {fmtDate(p.reviewed)}</span>
                     : <span className="bp-rev wait"><HIcon name="shield" size={22} blob={false} /> Awaiting medical review</span>}
                 </div>
               </div>
@@ -226,7 +228,7 @@ export default function BlogPost({ p }: { p: Post }) {
 
             <section className="bp-author on-dark" data-reveal aria-label="About the author">
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={img("dr-sumit-anand-white-coat.webp")} alt="Dr. Sumit Anand" width={160} height={160} />
+              <img {...pic(site.photo.file)} alt={site.photo.alt} width={956} height={1200} />
               <div>
                 <p className="label on-dark">About the author</p>
                 <h2 className="bp-h2 sm">Dr. Sumit Anand</h2>
@@ -252,6 +254,8 @@ export default function BlogPost({ p }: { p: Post }) {
                 ))}
               </div>
             </section>
+
+            {treatment && <p className="rel-tx">Related treatment: <a href={treatment.href}>{treatment.t}</a></p>}
 
             <section className="an-refs" aria-label="Sources and medical disclaimer">
               <SourceList list={list} />

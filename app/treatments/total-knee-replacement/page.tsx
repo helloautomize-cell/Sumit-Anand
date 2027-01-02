@@ -9,27 +9,28 @@ import Journey from "@/components/Journey";
 import Icon from "@/components/Icon";
 import { Implant, KneeCompare, SelfCheck, Toc } from "@/components/Tkr";
 import { how, options, prepare, related, risks, tkrFaqs, urgent } from "@/lib/tkr";
-import { breadcrumbNode, faqNode, graph, jsonLd as serializeLd, webpageNode } from "@/lib/schema";
+import { conditionRefs, breadcrumbNode, faqNode, graph, jsonLd as serializeLd, webpageNode } from "@/lib/schema";
 import { abs, socialMeta } from "@/lib/seo";
-import { askWa, bookWa, img, site } from "@/lib/site";
+import { askWa, bookWa, site, pic } from "@/lib/site";
 
 const path = "/treatments/total-knee-replacement/";
 const url = abs(path);
 export const metadata: Metadata = {
-  title: "Total Knee Resurfacing (Knee Replacement) in Gurugram | Dr. Sumit Anand",
-  description: "Total knee replacement explained: who it is for, the surgery, recovery week by week and risks. Dr. Sumit Anand, MS (Ortho), FACS, Miracle Apollo Spectra, Gurugram.",
+  title: "Total Knee Resurfacing (Replacement) | Dr. Sumit Anand",
+  description: "Total knee replacement in Gurugram by Dr. Sumit Anand, MS (Ortho), FACS: who it is for, the surgery, 3 to 4 days in hospital, recovery by week and risks.",
   alternates: { canonical: url },
-  ...socialMeta("Total Knee Resurfacing (Knee Replacement) in Gurugram | Dr. Sumit Anand", "Total knee replacement explained: who it is for, the surgery, recovery week by week and risks. Dr. Sumit Anand, MS (Ortho), FACS, Miracle Apollo Spectra, Gurugram.", path),
+  ...socialMeta("Total Knee Resurfacing (Replacement) | Dr. Sumit Anand", "Total knee replacement in Gurugram by Dr. Sumit Anand, MS (Ortho), FACS: who it is for, the surgery, 3 to 4 days in hospital, recovery by week and risks.", path),
 };
 
 const jsonLd = graph([
   webpageNode({
     path,
-    name: "Total Knee Resurfacing (Knee Replacement) in Gurugram | Dr. Sumit Anand",
-    description: "Total knee replacement explained: who it is for, the surgery, recovery week by week and risks.",
+    name: metadata.title as string,
+    description: metadata.description as string,
+    dateModified: site.coreUpdated,
     type: "MedicalWebPage",
     lastReviewed: "2026-12-02",
-    about: { "@id": `${url}#procedure` },
+    about: [{ "@id": `${url}#procedure` }, ...conditionRefs("total-knee-replacement")],
     breadcrumbId: `${url}#breadcrumb`,
   }),
   {
@@ -73,10 +74,10 @@ export default function TotalKnee() {
             </nav>
             <div className="svc-hero-grid">
               <div>
-                <p className="label eyebrow"><span className="ey-dot" aria-hidden="true" />Knee · Joint replacement</p>
+                <p className="label eyebrow"><span className="ey-dot" aria-hidden="true" />Total knee replacement in Gurugram</p>
                 <h1 className="h1 svc-h1">Total knee <em>resurfacing</em>.</h1>
                 <p className="lede">
-                  Total knee resurfacing is Dr. Anand's minimally invasive way of doing a total knee replacement. Only thin layers of worn surface are replaced with metal and a smooth plastic insert, using a cruciate-retaining, high-flex implant and a muscle-sparing approach. It is for people whose knee pain keeps limiting walking, stairs or sleep after medicines, exercises and other steps have stopped helping. Dr. Sumit Anand plans each knee on standing X-rays and operates at Miracle Apollo Spectra, Gurugram.
+                  Total knee resurfacing is Dr. Anand's minimally invasive way of doing a total knee replacement. Only thin layers of worn surface are replaced with metal and a smooth plastic insert. He uses a cruciate-retaining, high-flex implant and a muscle-sparing approach. It is for people whose knee pain keeps limiting walking, stairs or sleep after medicines, exercises and other steps have stopped helping. Dr. Sumit Anand plans each knee on standing X-rays and operates at Miracle Apollo Spectra, Gurugram.
                 </p>
                 <div className="cta-row">
                   <a className="btn btn-primary btn-split" href={bookWa} target="_blank" rel="noopener">Book on WhatsApp <span className="ico"><Arrow /></span></a>
@@ -100,8 +101,8 @@ export default function TotalKnee() {
               <p className="label">What it is</p>
               <h2 className="h2">A new surface, not a new <em>knee</em>.</h2>
               <p>The knee is where the thigh bone (femur) meets the shin bone (tibia). Both ends are covered by smooth cartilage that lets them glide. In osteoarthritis this cartilage wears thin, usually on the inner side first. Bone starts to rub on bone, small bony spurs grow at the edges, and the leg can slowly bow.</p>
-              <p>In a total knee replacement, also called total knee arthroplasty, only the worn surfaces are removed, a few millimetres of bone and cartilage from each end. They are replaced with precisely sized metal parts and a smooth plastic insert between them. Your own muscles, tendons and, where they are healthy, ligaments stay. So the knee still bends and straightens by your own muscle power; it simply stops grinding.</p>
-              <p>The operation also corrects alignment. A bowed or knock-kneed leg is straightened as the parts are placed, which spreads the load evenly and is part of why a well-done replacement lasts.</p>
+              <p>In a total knee replacement, also called total knee arthroplasty, only the worn surfaces are removed. This is a few millimetres of bone and cartilage from each end. They are replaced with precisely sized metal parts and a smooth plastic insert between them. Your own muscles, tendons and, where they are healthy, ligaments stay. So the knee still bends and straightens by your own muscle power. It simply stops grinding.</p>
+              <p>The operation also corrects alignment. A bowed or knock-kneed leg is straightened as the parts are placed. This spreads the load evenly and is part of why a well-done replacement lasts.</p>
             </section>
 
             {/* INSIDE */}
@@ -116,9 +117,9 @@ export default function TotalKnee() {
             <section id="who" className="svc-sec">
               <p className="label">Is it time?</p>
               <h2 className="h2">Signs your knee may need <em>more</em> than medicines.</h2>
-              <p>There is no single score that decides surgery. Dr. Anand looks at how much the knee limits your life, what the X-rays show and your general health, and decides with you. These are the signs people most often describe before a replacement helps them.</p>
+              <p>There is no single score that decides surgery. Dr. Anand looks at how much the knee limits your life, what the X-rays show and your general health. He then decides with you. These are the signs people most often describe before a replacement helps them.</p>
               <SelfCheck />
-              <p>Knee replacement may not be the right step if there is an active infection anywhere in the body, if the leg&apos;s circulation is poor, or if the pain comes from the hip or spine rather than the knee. That is why the examination comes first.</p>
+              <p>Knee replacement may not be the right step if there is an active infection anywhere in the body or if the leg&apos;s blood flow is poor. It may also not be right if the pain comes from the hip or spine rather than the knee. That is why the examination comes first.</p>
             </section>
 
             {/* OPTIONS */}
@@ -157,7 +158,7 @@ export default function TotalKnee() {
               </ul>
               <figure className="svc-photo" data-reveal>
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={img("knee-replacement-surgery-team.webp")} alt="Dr. Sumit Anand performing a knee replacement with his surgical team" loading="lazy" width={1200} height={900} />
+                <img {...pic("knee-replacement-surgery-team.webp")} alt="Dr. Sumit Anand performing a knee replacement with his surgical team" loading="lazy" width={1200} height={900} />
                 <figcaption>Dr. Anand with his surgical team in theatre.</figcaption>
               </figure>
             </section>
@@ -166,7 +167,7 @@ export default function TotalKnee() {
             <section id="recovery" className="svc-sec">
               <p className="label">Recovery</p>
               <h2 className="h2">Small steps, most of them in the first <em>six weeks</em>.</h2>
-              <p>Recovery is where the result is made. The new joint is in place on day one; the muscles around it need weeks of steady exercise to work well again. Here is what most people can expect. The full day-by-day view sits just below this article.</p>
+              <p>Recovery is where the result is made. The new joint is in place on day one. The muscles around it need weeks of steady exercise to work well again. Here is what most people can expect. The full day-by-day view sits just below this article.</p>
               <ol className="rec">
                 <li><b>Day 1</b><span>Stand and walk a few steps with a walker and the physiotherapist. Start ankle pumps and thigh tightening.</span></li>
                 <li><b>Day 3 to 4</b><span>Home, walking with a walker and managing a few stairs. Some swelling and warmth are normal.</span></li>
@@ -233,7 +234,7 @@ export default function TotalKnee() {
               </div>
               <div className="rev-box">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={img("dr-sumit-anand.webp")} alt="" width={64} height={64} loading="lazy" />
+                <img {...pic(site.photo.file)} alt="" width={64} height={64} loading="lazy" />
                 <p>Medically reviewed by <a href="/about/">Dr. Sumit Anand</a>, {site.degrees}, joint replacement surgeon · {site.registration} · Last reviewed 2 December 2026</p>
               </div>
               <SourceList list={pageSources["total-knee-replacement"]} />

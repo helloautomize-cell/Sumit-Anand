@@ -3,11 +3,11 @@ import type { Cx } from "./types";
 const d: Cx = {
   slug: "avascular-necrosis-hip", title: "Avascular necrosis of the hip", joint: "hip", reviewed: "2026-12-03",
   alt: ["AVN hip", "Osteonecrosis of the femoral head", "Hip bone death"],
-  metaTitle: "Avascular Necrosis (AVN) of the Hip: Stages and Treatment in Gurugram | Dr. Sumit Anand",
-  metaDesc: "Avascular necrosis of the hip explained: causes such as steroids and alcohol, early signs, stages, MRI diagnosis, hip-saving surgery and hip replacement. Dr. Sumit Anand, Miracle Apollo Spectra, Gurugram.",
+  metaTitle: "Avascular Necrosis (AVN) of Hip, Gurugram | Dr. Sumit Anand",
+  metaDesc: "Avascular necrosis (AVN) of the hip by Dr. Sumit Anand, Gurugram: causes such as steroids and alcohol, early signs, stages, MRI and treatment choices.",
   parent: { href: "/hip/", t: "Hip" },
   hero: {
-    lines: ["When the hip's ball", "loses its *blood* supply."], eyebrow: "Avascular necrosis",
+    lines: ["Avascular *necrosis*", "(AVN) of the hip"], eyebrow: "Dr. Sumit Anand, Miracle Apollo Spectra",
     lede: "In avascular necrosis, part of the ball of the hip loses its blood supply and the bone begins to die. At first the X-ray can look normal. Without treatment, the weakened bone can collapse and the hip wears out, often in people aged 30 to 50. Found early, the hip can sometimes be saved.",
     quick: [
       { k: "What it is", v: "Death of bone in the ball of the hip from lost blood supply" },
@@ -41,7 +41,7 @@ const d: Cx = {
     clock: { t: "When it hurts most", vals: [0.55, 0.65, 0.75, 0.7], d: "Unlike early arthritis, AVN pain may come at rest and at night, even before the X-ray changes." },
     items: [
       { t: "Deep groin pain", icon: "hip", size: "big", d: "A deep, aching pain in the groin or buttock, sometimes spreading to the thigh or knee. It can start suddenly or build over weeks.", pic: { ph: "Young man holding his groin while standing" } },
-      { t: "Pain on walking", icon: "route", d: "Pain worse on standing and walking, with a limp as it progresses." },
+      { t: "Pain on walking", icon: "route", d: "Pain worse on standing and walking, with a limp as it gets worse." },
       { t: "Stiffness", icon: "clock", d: "Turning the hip inwards becomes painful and limited." },
       { t: "Both hips", icon: "users", d: "AVN often affects both hips, even if only one hurts. Both are checked on MRI." },
       { t: "Sudden worsening", icon: "alert", size: "wide", d: "A sharp increase in pain can mean the ball has started to collapse. This needs prompt review, as it changes the treatment options.", pic: { ph: "X-ray showing a flattened femoral head" } },
@@ -97,17 +97,17 @@ const d: Cx = {
   },
   todo: {
     head: "Protect your hips *starting now*.", lede: "Steps that lower the risk to both hips.",
-    items: ["Stop or cut down alcohol", "Stop smoking", "Never stop prescribed steroids suddenly; ask your doctor about the dose", "Use a stick to reduce load while waiting for review", "Bring all old X-rays and MRIs to your visit"],
+    items: ["Stop or cut down alcohol", "Stop smoking", "Never stop prescribed steroids suddenly. Ask your doctor about the dose", "Use a stick to reduce load while waiting for review", "Bring all old X-rays and MRIs to your visit"],
   },
   doctor: {
     head: "Hip care from early *MRI* to new hip.", src: "schulthess-klinik-zurich.webp", alt: "Dr. Sumit Anand during his fellowship at Schulthess Klinik, Zurich",
-    text: "Dr. Sumit Anand assesses AVN from the first MRI, explains which options fit your stage, and performs hip replacement when it is needed. He trained at AIIMS, New Delhi, with fellowships in the USA, Germany and Switzerland.",
+    text: "Dr. Sumit Anand checks AVN from the first MRI and explains which options fit your stage. He does hip replacement when it is needed. He trained at AIIMS, New Delhi, with fellowships in the USA, Germany and Switzerland.",
   },
   faqs: [
     { q: "What is avascular necrosis?", a: "It is the death of bone tissue because its blood supply is lost. In the hip, it affects the ball at the top of the thigh bone, which can weaken and collapse." },
     { q: "Can AVN heal by itself?", a: "Small lesions that are not in a weight-bearing area sometimes stay stable. Larger ones usually progress, so regular checks are important." },
     { q: "Did my steroid treatment cause it?", a: "Steroids are one of the most common links, especially high doses or long courses. Other causes include alcohol, injury and some medical conditions. Sometimes no cause is found." },
-    { q: "What is core decompression?", a: "A procedure where a channel is drilled into the dead area through a small cut, to lower pressure and encourage new blood vessels. It works most reliably before the ball collapses." },
+    { q: "What is core decompression?", a: "In this procedure, a channel is drilled into the dead area through a small cut. It lowers pressure and helps new blood vessels grow. It works most reliably before the ball collapses." },
     { q: "Will I need a hip replacement?", a: "If the ball has collapsed or arthritis has set in, hip replacement is usually the most reliable treatment. In earlier stages, hip-saving options may be tried first." },
     { q: "Can AVN affect other joints?", a: "Yes. The knee and shoulder can also be affected, especially after steroids. Your doctor may check them if you have symptoms." },
     { q: "Should both hips be scanned?", a: "Yes. AVN often affects both hips, even when only one hurts, so an MRI of both is standard." },

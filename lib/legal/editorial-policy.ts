@@ -31,7 +31,6 @@ const d: LegalPageData = {
       paras: [
         "Medical statements are based on sources such as national joint registries, NICE guidance, AAOS education material, peer-reviewed systematic reviews, controlled trials and standard orthopaedic practice.",
         "Where a number is uncertain or depends on the person, the page uses cautious wording such as usually, most people or typical. Figures are used to explain context, not to predict an individual result.",
-        "Where practice details still need confirmation from Dr. Anand or the hospital, those items are tracked internally and updated before launch sign-off.",
       ],
     },
     {

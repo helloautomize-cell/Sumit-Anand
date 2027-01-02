@@ -13,11 +13,11 @@ import { intlChapters, intlFaqs } from "@/lib/long/intl";
 import { inclusions, intlRoutes } from "@/lib/intl";
 import { breadcrumbNode, faqNode, graph, jsonLd, physicianRef, webpageNode } from "@/lib/schema";
 import { abs, socialMeta } from "@/lib/seo";
-import { img, site } from "@/lib/site";
+import { site, pic } from "@/lib/site";
 
 const path = "/international-patients/";
-const title = "International Patients | Knee and Hip Replacement Prices in USD | Dr. Sumit Anand, Gurugram";
-const desc = "Knee and hip replacement in India for international patients: package prices in US dollars, a video consultation with Dr. Sumit Anand before you travel, and video follow-up after you go home. Miracle Apollo Spectra, Gurugram.";
+const title = "Knee and Hip Replacement in India: Prices | Dr. Sumit Anand";
+const desc = "Knee and hip replacement in India for international patients: prices in US dollars, a video call with Dr. Sumit Anand before you fly, and video follow-up.";
 
 export const metadata: Metadata = {
   title, description: desc,
@@ -38,10 +38,10 @@ const ribbon = ["Package prices in US dollars", "Video call before you travel", 
 
 const journey = [
   { icon: "chat", when: "From home", t: "Send your reports", d: "Send your X-rays, any MRI and a short note about your pain, on WhatsApp or by email. Phone photos of the X-ray films are enough to start." },
-  { icon: "camera", when: "Within days", t: "Video consultation", d: "Dr. Anand goes through your reports with you on a video call, explains your options and tells you whether surgery is likely to help." },
-  { icon: "id", when: "Before you book travel", t: "Written estimate and visa letter", d: "You receive a written estimate in US dollars and, if you go ahead, the hospital letter you need for your medical visa." },
+  { icon: "camera", when: "Within days", t: "Video consultation", d: "Dr. Anand goes through your reports with you on a video call and explains your options. He tells you whether surgery is likely to help." },
+  { icon: "id", when: "Before you book travel", t: "Written estimate and visa letter", d: "You get a written estimate in US dollars. If you go ahead, you also get the hospital letter you need for your medical visa." },
   { icon: "plane", when: "Days 1 to 2", t: "Arrive and get checked", d: "Fly into Delhi and travel to the hospital by road. Blood tests, an ECG (heart tracing) and a physician check confirm you are fit for surgery." },
-  { icon: "knee", when: "Days 2 to 7", t: "Surgery and hospital stay", d: "Most people walk with a walker within a few hours to a day of surgery, practise stairs from about day 2 and leave hospital after 3 to 4 days." },
+  { icon: "knee", when: "Days 2 to 7", t: "Surgery and hospital stay", d: "Most people walk with a walker within a few hours to a day of surgery. They practise stairs from about day 2 and leave hospital after 3 to 4 days." },
   { icon: "clock", when: "Until about day 21", t: "Recover nearby", d: "Daily physiotherapy near the hospital, a check of the wound and the bend around day 15, and a final review before you fly." },
   { icon: "globe", when: "Back home", t: "Video follow-up", d: "You fly home with a written exercise plan. Reviews continue over video, with X-rays taken near where you live." },
 ];
@@ -67,7 +67,7 @@ const faqs = [
   { q: "What does the package price include?", a: "The package covers your planned operation and your hospital stay. The details (room type, implant, tests, medicines and physiotherapy) are listed in your written estimate before you book travel. Flights, visa fees, your hotel after discharge and food are not included." },
   { q: "Why does robotic-assisted surgery cost more?", a: "It uses extra equipment and single-use parts in the operating room. Dr. Anand tells you on the video call whether it adds anything for your joint, so you only pay for it when it helps." },
   { q: "How long should I plan to stay in India?", a: "For a knee or hip replacement, plan for about 3 weeks: a day or two of tests, 3 to 4 days in hospital, then daily physiotherapy and a check-up around day 15 before you fly home." },
-  { q: "Can both knees be done in one trip?", a: "Often, yes. Both knees can be replaced on the same day or a few days apart, depending on your heart and lung health and your blood count. This is decided after your tests." },
+  { q: "Can both knees be done in one trip?", a: "Often, yes. Both knees can be replaced on the same day or a few days apart. This depends on your heart and lung health and your blood count. This is decided after your tests." },
   { q: "Can a family member come with me?", a: "Yes. Up to two family members can usually travel with you on an e-Medical Attendant visa. Ask the team for their visa letters and about a family member staying with you in hospital." },
   { q: "How do I pay?", a: "Payment details come with your written estimate. Prices are in US dollars, and the hospital confirms which payment methods it accepts before you travel." },
   { q: "What if I need help after I go home?", a: "Follow-up continues over video at about six weeks, three months, six months and a year. You can share X-rays taken near you and message the team on WhatsApp or by email if anything worries you." },
@@ -76,7 +76,7 @@ const faqs = [
 const allFaqs = [...faqs, ...intlFaqs];
 
 const ld = graph([
-  webpageNode({ path, name: title, description: desc, type: "MedicalWebPage", about: [physicianRef()], breadcrumbId: `${abs(path)}#breadcrumb` }),
+  webpageNode({ path, name: title, description: desc, type: "MedicalWebPage", dateModified: site.coreUpdated, about: [physicianRef()], breadcrumbId: `${abs(path)}#breadcrumb` }),
   breadcrumbNode([{ name: "Home", path: "/" }, { name: "International patients", path }], `${abs(path)}#breadcrumb`),
   faqNode(allFaqs, `${abs(path)}#faq`),
 ]);
@@ -117,15 +117,14 @@ export default function Page() {
                   <div className="ixp-flipper">
                     <figure className="ixp-face front">
                       <picture>
-                        <source media="(max-width: 899px)" srcSet={img("dr-sumit-anand-square.webp")} width={1000} height={1000} />
                         {/* eslint-disable-next-line @next/next/no-img-element */}
-                        <img src={img("dr-sumit-anand.webp")} alt="Dr. Sumit Anand, joint replacement surgeon, in a white coat" width={956} height={1200} fetchPriority="high" />
+                        <img {...pic(site.photo.file)} alt={site.photo.alt} width={956} height={1200} fetchPriority="high" />
                       </picture>
                       <figcaption><span className="label">Your surgeon</span>Dr. Sumit Anand</figcaption>
                     </figure>
                     <figure className="ixp-face back">
                       {/* eslint-disable-next-line @next/next/no-img-element */}
-                      <img src={img("miracles-apollo-spectra-exterior-day.webp")} alt="Miracle Apollo Spectra, Gurugram" width={1400} height={933} loading="lazy" />
+                      <img {...pic("miracles-apollo-spectra-exterior-day.webp")} alt="Miracle Apollo Spectra, Gurugram" width={1400} height={933} loading="lazy" />
                       <figcaption><span className="label">Your hospital</span>Miracle Apollo Spectra, Gurugram</figcaption>
                     </figure>
                   </div>
@@ -226,7 +225,7 @@ export default function Page() {
               <div className="ixp-doc-art" data-reveal>
               <figure className="ixp-doc-photo">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={img("dr-sumit-anand-white-coat.webp")} alt="Dr. Sumit Anand, joint replacement and sports injury surgeon" width={1254} height={1254} loading="lazy" />
+                <img {...pic(site.photo.file)} alt={site.photo.alt} width={956} height={1200} loading="lazy" />
               </figure>
                 <div className="anno ixp-ch c1"><span className="label">Trained at</span><b>AIIMS, New Delhi</b></div>
                 <div className="anno ixp-ch c2"><span className="label">Fellowships</span><b>USA · Germany · Switzerland</b></div>
@@ -252,7 +251,7 @@ export default function Page() {
             <div className="ixp-how">
               <figure className="ixp-how-photo" data-reveal="clip">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={img("tashkent-opd-xray-consultation.webp")} alt="Dr. Sumit Anand explaining an X-ray to a patient at his visiting clinic in Tashkent" width={1400} height={1173} loading="lazy" />
+                <img {...pic("tashkent-opd-xray-consultation.webp")} alt="Dr. Sumit Anand explaining an X-ray to a patient at his visiting clinic in Tashkent" width={1400} height={1173} loading="lazy" />
                 <figcaption>Explaining an X-ray to a patient at his visiting clinic in Tashkent, Uzbekistan</figcaption>
               </figure>
               {approach.map((a, i) => (
@@ -277,12 +276,12 @@ export default function Page() {
               <div className="ixp-stack" data-par="-0.04">
                 <figure className="ixp-st a">
                   {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img src={img("tashkent-opd-knee-examination.webp")} alt="Dr. Sumit Anand examining a patient's knee" width={968} height={960} loading="lazy" />
+                  <img {...pic("tashkent-opd-knee-examination.webp")} alt="Dr. Sumit Anand examining a patient's knee" width={968} height={960} loading="lazy" />
                   <figcaption>Examining a knee</figcaption>
                 </figure>
                 <figure className="ixp-st b">
                   {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img src={img("knee-replacement-surgery-team.webp")} alt="Dr. Sumit Anand and the team during a knee replacement" width={1050} height={1400} loading="lazy" />
+                  <img {...pic("knee-replacement-surgery-team.webp")} alt="Dr. Sumit Anand and the team during a knee replacement" width={1050} height={1400} loading="lazy" />
                   <figcaption>In the operating room with his team</figcaption>
                 </figure>
               </div>
@@ -320,11 +319,11 @@ export default function Page() {
             <div className="ixp-hosp">
               <figure className="ixp-hosp-a" data-reveal="clip">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={img("miracles-apollo-spectra-exterior-day.webp")} alt="Miracle Apollo Spectra, Gurugram, from the outside" width={1400} height={933} loading="lazy" data-par="0.06" />
+                <img {...pic("miracles-apollo-spectra-exterior-day.webp")} alt="Miracle Apollo Spectra, Gurugram, from the outside" width={1400} height={933} loading="lazy" data-par="0.06" />
               </figure>
               <figure className="ixp-hosp-b" data-reveal="clip">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={img("hospital-reception-lounge.webp")} alt="Reception and waiting lounge at Miracle Apollo Spectra, Gurugram" width={1400} height={788} loading="lazy" data-par="0.05" />
+                <img {...pic("hospital-reception-lounge.webp")} alt="Reception and waiting lounge at Miracle Apollo Spectra, Gurugram" width={1400} height={788} loading="lazy" data-par="0.05" />
               </figure>
               <dl className="ixp-hosp-d" data-reveal>
                 <div><dt>Address</dt><dd>{site.address.line1}, {site.address.line2}, {site.address.line3}</dd></div>

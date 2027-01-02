@@ -11,10 +11,13 @@ export function abs(path: string) {
   return `${SITE_URL}${path.startsWith("/") ? path : `/${path}`}`;
 }
 
-export function socialMeta(title: string, description: string, path: string) {
+const DEFAULT_IMAGE = { url: "/images/miracles-apollo-spectra-exterior-day.webp", width: 1400, height: 933, alt: site.hospital };
+export const doctorImage = { url: site.photo.path, width: site.photo.width, height: site.photo.height, alt: site.photo.alt };
+
+export function socialMeta(title: string, description: string, path: string, image = DEFAULT_IMAGE) {
   const url = abs(path);
   return {
-    openGraph: { title, description, url, type: "website" as const },
-    twitter: { card: "summary_large_image" as const, title, description },
+    openGraph: { title, description, url, type: "website" as const, siteName: site.name, locale: "en_IN", images: [image] },
+    twitter: { card: "summary_large_image" as const, title, description, images: [image.url] },
   };
 }

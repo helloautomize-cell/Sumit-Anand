@@ -1,6 +1,6 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
-import { img, site } from "@/lib/site";
+import { site, pic } from "@/lib/site";
 
 type Stop = { x: number; y: number; city: string; year: string; title: string; text: string; photo?: string; alt?: string; lx?: "l" | "r" };
 // Positions: equirectangular, lon -85..95 -> 0..1000, lat 60..10 -> 0..400
@@ -8,7 +8,7 @@ const stops: Stop[] = [
   { x: 877, y: 328, city: "Mumbai", year: "2004", title: "MBBS", text: "Grant Medical College and Sir J.J. Group of Hospitals, Mumbai.", lx: "l" },
   { x: 905, y: 246, city: "New Delhi", year: "2011", title: "MS Orthopaedics", text: "Lady Hardinge Medical College, University of Delhi.", lx: "r" },
   { x: 912, y: 236, city: "AIIMS, New Delhi", year: "2014 to 2017", title: "Arthroplasty training", text: "Hip and knee replacement training at the All India Institute of Medical Sciences, and co-organising the AIIMS Arthroplasty Update.", photo: "aiims-arthroplasty-update-2016.webp", alt: "Dr. Anand at the 5th AIIMS Arthroplasty Update, 2016", lx: "r" },
-  { x: 61, y: 153, city: "New Jersey, USA", year: "Fellowship", title: "Englewood Hospital", text: "Hip and knee arthroplasty fellowship, operating alongside a dedicated joint replacement team.", photo: "englewood-knee-replacement-theatre.webp", alt: "Knee replacement in theatre at Englewood Hospital", lx: "r" },
+  { x: 61, y: 153, city: "New Jersey, USA", year: "Fellowship", title: "Englewood Hospital", text: "Hip and knee arthroplasty fellowship, operating with a joint replacement team.", photo: "englewood-knee-replacement-theatre.webp", alt: "Knee replacement in theatre at Englewood Hospital", lx: "r" },
   { x: 548, y: 72, city: "Dresden, Germany", year: "Fellowship", title: "Carl Gustav Carus University Hospital", text: "Arthroplasty fellowship, with the daily X-ray conference that plans every case.", photo: "dresden-fellowship-certificate.webp", alt: "Receiving the fellowship certificate in Dresden", lx: "r" },
   { x: 519, y: 101, city: "Zurich, Switzerland", year: "2017", title: "Schulthess Klinik", text: "Revision arthroplasty fellowship at one of Europe's specialist orthopaedic hospitals.", photo: "schulthess-klinik-zurich.webp", alt: "Schulthess Klinik, Zurich", lx: "l" },
   { x: 896, y: 254, city: "Gurugram", year: "Today", title: "Miracle Apollo Spectra, Gurugram", text: "Knee and hip replacement, revision surgery and sports injuries. Before this, Paras Hospital, Gurugram, and Primus Hospital, New Delhi.", photo: "knee-replacement-surgery-team.webp", alt: "Dr. Anand operating with his surgical team", lx: "l" },
@@ -80,7 +80,7 @@ export default function Doctor() {
           <div className="d2-tilt" ref={tilt}>
             <div className="arch dark">
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={img("dr-sumit-anand.webp")} alt="Portrait of Dr. Sumit Anand" loading="lazy" width={956} height={1200} />
+              <img {...pic(site.photo.file)} alt={site.photo.alt} loading="lazy" width={956} height={1200} />
               <span className="sheen" aria-hidden="true" />
             </div>
             <p className="namebar"><b>Dr. Sumit Anand</b><span>{site.degrees}</span></p>
@@ -157,7 +157,7 @@ export default function Doctor() {
           <article className="d2-card" key={a}>
             {s.photo ? (
               // eslint-disable-next-line @next/next/no-img-element
-              <img src={img(s.photo)} alt={s.alt} loading="lazy" />
+              <img {...pic(s.photo)} alt={s.alt} loading="lazy" />
             ) : (
               <div className="d2-noimg" aria-hidden="true">{s.year}</div>
             )}

@@ -1,3 +1,4 @@
+import { Fragment } from "react";
 import type { Tx } from "@/lib/tx/types";
 import Ph from "@/components/Ph";
 
@@ -38,7 +39,7 @@ export default function Versus({ d }: { d: NonNullable<Tx["vs"]> }) {
   const side = (total: boolean) => (
     <figure className={`duo-pic ${total ? "duo-b" : "duo-a"} ${knee ? "duo-art" : ""}`} style={d.at && ({ "--at": d.at[total ? 1 : 0] } as React.CSSProperties)}>
       {knee ? <Knee total={total} /> : <Ph label={d.pics![total ? 1 : 0]} tone="dark" />}
-      <figcaption>{(total ? d.b : d.a).replace("/", "/\u200b")}</figcaption>
+      <figcaption>{(total ? d.b : d.a).split("/").map((x, i) => <Fragment key={x}>{i > 0 && <>/<wbr /></>}{x}</Fragment>)}</figcaption>
     </figure>
   );
   return (

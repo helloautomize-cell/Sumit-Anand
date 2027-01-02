@@ -1,6 +1,7 @@
 "use client";
 import { useEffect, useState } from "react";
 import { site, wa } from "@/lib/site";
+import { track } from "@/lib/track";
 
 const email = `${site.emailUser}@${site.emailDomain}`;
 
@@ -41,11 +42,13 @@ export default function IntlEnquiry() {
       "I will attach my X-rays and reports.",
       "",
       `Sent from ${site.domain}`,
+      "Page: International patients",
     ].filter((l) => l !== null).join("\n");
 
   const ok = () => {
     if (!f.name.trim() || !f.country.trim() || !f.note.trim()) { setErr("Please add your name, your country and a few words about your pain."); return false; }
-    setErr(""); return true;
+    if (!navigator.onLine) { setErr("You seem to be offline. Your details are still here. Please try again when your internet is back."); return false; }
+    setErr(""); track("form_submit", { form: "international_enquiry" }); return true;
   };
   const viaWa = (e: React.FormEvent) => { e.preventDefault(); if (ok()) window.open(wa(body()), "_blank", "noopener"); };
   const viaMail = () => {
@@ -73,6 +76,7 @@ export default function IntlEnquiry() {
           <button className="btn btn-primary" type="submit">Send on WhatsApp</button>
           <button className="btn btn-ghost" type="button" onClick={viaMail}>Send by email</button>
         </div>
+        <p className="fine">By sending this, you agree that the clinic team may use these details to reply to you. Read our <a href="/privacy/">privacy policy</a>.</p>
         <p className="fine">This opens WhatsApp or your email app with your message filled in, so you can attach photos of your X-rays before you send. Nothing you type here is stored on this website.</p>
       </form>
 

@@ -59,7 +59,7 @@ export default function Consent() {
           <p className="label">Privacy choices</p>
           <h2>Your browser, <em>your</em> choice.</h2>
           <p>
-            We use necessary browser storage to remember this choice. Analytics storage and scripts are optional, are off unless you accept them, and are never used for medical details or message text.
+            <span className="consent-more">We use necessary browser storage to remember this choice. </span>Analytics storage and scripts are optional, are off unless you accept them, and are never used for medical details or message text.
           </p>
           <a href="/privacy/">Read the privacy policy</a>
         </div>

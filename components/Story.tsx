@@ -16,7 +16,7 @@ const marks = [
 
 const options = [
   { k: "A", t: "Exercises, weight care, medicines", d: "Strength work for the thigh and hip, a weight goal where it helps, and pain relief. Many people start, and stay, here.", time: "Weeks to months", visits: "Review in 6 to 8 weeks" },
-  { k: "B", t: "Injections or keyhole surgery", d: "For selected problems: an injection to settle a flare, or arthroscopy for a mechanical problem such as a torn meniscus.", time: "Day care or 1 night", visits: "Physiotherapy after" },
+  { k: "B", t: "Injections or keyhole surgery", d: "For selected problems: an injection to settle a flare, or arthroscopy for a problem such as a torn meniscus.", time: "Day care or 1 night", visits: "Physiotherapy after" },
   { k: "C", t: "Partial or total replacement", d: "When the cartilage is worn through and daily life stays limited despite A and B. Partial if only one side is worn.", time: "3 to 4 days in hospital", visits: "Review on day 15" },
 ];
 

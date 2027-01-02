@@ -1,3 +1,4 @@
+import { relatedTreatment } from "@/lib/related-treatment";
 import { Fragment, type ReactNode } from "react";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
@@ -8,7 +9,7 @@ import HIcon from "@/components/AnswerIcons";
 import { AnRail, CopyAnswer } from "@/components/AnswerParts";
 import { answers, answerIcon, clusters, fmtDate, readMins, type Answer, type Block } from "@/lib/answers";
 import { jsonLd, physicianRef } from "@/lib/schema";
-import { img, site, wa } from "@/lib/site";
+import { site, wa, pic } from "@/lib/site";
 
 /* Inline Markdown used in the supplied answers: [text](href) and **bold**. */
 export function Md({ s }: { s: string }) {
@@ -80,6 +81,7 @@ export default function AnswerPage({ a }: { a: Answer }) {
   const prev = answers[(i + answers.length - 1) % answers.length];
   const next = answers[(i + 1) % answers.length];
   const ask = wa(`Hello Dr. Sumit Anand, I read your answer "${a.h1}" and would like to ask about my own case.\n\nSent from ${site.domain}`);
+  const treatment = relatedTreatment(a.slug, a.related);
   const relAnswers = a.related.filter((r) => r.href.startsWith("/answers/"));
   const relOther = a.related.filter((r) => !r.href.startsWith("/answers/"));
   const slugOf = (href: string) => href.replace(/^\/answers\//, "").replace(/\/$/, "");
@@ -98,10 +100,10 @@ export default function AnswerPage({ a }: { a: Answer }) {
               <h1 className="an-h1">{a.h1}</h1>
               <div className="an-by">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={img("dr-sumit-anand-avatar-circle.webp")} alt="" width={48} height={48} />
+                <img {...pic(site.photo.file)} alt="" width={48} height={48} />
                 <p>
-                  <b>Written and reviewed by Dr. Sumit Anand</b>
-                  <span>MS (Ortho), FACS · {site.registration}</span>
+                  <b>Written and medically reviewed by Dr. Sumit Anand</b>
+                  <span>{site.degrees} · {site.registration}</span>
                 </p>
               </div>
               <ul className="an-meta">
@@ -179,7 +181,7 @@ export default function AnswerPage({ a }: { a: Answer }) {
               {a.doctorNote.map((p, j) => <blockquote key={j}><p><Md s={p} /></p></blockquote>)}
               <div className="an-sign">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={img("dr-sumit-anand-avatar-circle.webp")} alt="" width={56} height={56} />
+                <img {...pic(site.photo.file)} alt="" width={56} height={56} />
                 <p><span className="an-sig">Dr. Sumit Anand</span><small>Joint Replacement and Sports Injury Surgeon, Gurugram</small></p>
               </div>
             </section>
@@ -223,6 +225,8 @@ export default function AnswerPage({ a }: { a: Answer }) {
                 ))}
               </div>
             </section>
+
+            {treatment && <p className="rel-tx">Related treatment: <a href={treatment.href}>{treatment.t}</a></p>}
 
             <section className="an-refs" aria-label="Sources and medical disclaimer">
               <SourceList list={a.refs} />

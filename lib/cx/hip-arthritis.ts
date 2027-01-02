@@ -3,12 +3,12 @@ import type { Cx } from "./types";
 const d: Cx = {
   slug: "hip-arthritis", title: "Hip arthritis", joint: "hip", reviewed: "2026-12-03",
   alt: ["Hip osteoarthritis", "Arthritis of the hip joint", "Worn hip"],
-  metaTitle: "Hip Arthritis: Symptoms, Stages and Treatment in Gurugram | Dr. Sumit Anand",
-  metaDesc: "Hip arthritis explained: groin and thigh pain, stiffness, how it progresses, look-alike conditions, diagnosis and treatment from exercise to hip replacement. Dr. Sumit Anand, Miracle Apollo Spectra, Gurugram.",
+  metaTitle: "Hip Arthritis Treatment in Gurugram | Dr. Sumit Anand",
+  metaDesc: "Hip arthritis symptoms and treatment by Dr. Sumit Anand, Gurugram: groin and thigh pain, stiffness, tests, exercises, medicines and hip replacement.",
   parent: { href: "/hip/", t: "Hip" },
   hero: {
-    lines: ["Groin pain, stiff socks,", "a *hip* that sticks."], eyebrow: "Hip arthritis",
-    lede: "Hip arthritis wears away the smooth cartilage of the ball and socket joint. The pain is often felt in the groin, the front of the thigh, or even the knee, and simple tasks like putting on socks become hard. Exercise and good habits help for years. When they no longer do, hip replacement works very well.",
+    lines: ["Hip *arthritis*:", "signs and treatment"], eyebrow: "Dr. Sumit Anand, Miracle Apollo Spectra",
+    lede: "Hip arthritis wears away the smooth cartilage of the ball and socket joint. You often feel the pain in the groin, the front of the thigh, or even the knee. Simple tasks like putting on socks become hard. Exercise and good habits help for years. When they no longer do, hip replacement works very well.",
     quick: [
       { k: "What it is", v: "Wear of the cartilage lining the ball and socket of the hip" },
       { k: "Main signs", v: "Groin or thigh pain, stiffness, a limp, trouble with socks and shoes" },
@@ -20,7 +20,7 @@ const d: Cx = {
   },
   order: ["story", "feels", "alike", "why", "ladder", "confirm", "nums", "myths", "todo", "flags"],
   story: {
-    label: "How it changes", head: "From smooth ball to *rough* joint.", lede: "Scroll to watch the joint change. Hip arthritis usually progresses over years, though some hips worsen faster.",
+    label: "How it changes", head: "From smooth ball to *rough* joint.", lede: "Scroll to watch the joint change. Hip arthritis usually gets worse over years, though some hips worsen faster.",
     steps: [
       { tag: "Healthy hip", t: "A smooth *ball* in a deep socket.", d: "The round head of the thigh bone sits in the cup-shaped socket of the pelvis. Both are lined with cartilage, letting the hip turn freely in every direction while carrying the whole body's weight.", s: { cart: 1 } },
       { tag: "Early", t: "Cartilage *softens*.", d: "The cartilage begins to thin and roughen. Pain comes after long walks and the hip feels stiff after sitting. Hip strengthening and staying active help most at this stage.", s: { cart: 0.7, spur: 0.25, hot: 0.25 } },
@@ -100,7 +100,7 @@ const d: Cx = {
   },
   doctor: {
     head: "A hip specialist who *starts* with you.", src: "hip-replacement-operating-theatre.webp", alt: "Dr. Sumit Anand performing hip replacement surgery",
-    text: "Dr. Sumit Anand trained in hip and knee replacement at AIIMS, New Delhi, with fellowships in the USA, Germany and Switzerland. He helps people with hip arthritis stay active for as long as possible without surgery, and performs hip replacement when it is the right next step.",
+    text: "Dr. Sumit Anand trained in hip and knee replacement at AIIMS, New Delhi, with fellowships in the USA, Germany and Switzerland. He helps people with hip arthritis stay active for as long as possible without surgery. He does hip replacement when it is the right next step.",
   },
   faqs: [
     { q: "Why does my knee hurt if the problem is my hip?", a: "Nerves from the hip joint also supply the knee area, so the brain can feel hip pain in the knee. This is common and is why both joints are examined." },
@@ -109,7 +109,7 @@ const d: Cx = {
     { q: "When should I consider a hip replacement?", a: "When hip pain limits walking, sleep or daily tasks despite good non-surgical care, and the X-ray shows significant wear. The decision is yours, made with clear information." },
     { q: "Are injections useful for hip arthritis?", a: "A guided steroid injection can reduce pain for weeks to months in some people. It is not a long-term fix and is used carefully if surgery is planned." },
     { q: "How long does a hip replacement last?", a: "Most last many years. In a large registry study, more than half of hip replacements were still working after 25 years." },
-    { q: "Can young people get hip arthritis?", a: "Yes, often due to hip shape problems from childhood, past injury or avascular necrosis. Younger hips are assessed carefully for joint-saving options." },
+    { q: "Can young people get hip arthritis?", a: "Yes, often due to hip shape problems from childhood, past injury or avascular necrosis. Younger hips are checked carefully for joint-saving options." },
     { q: "Does weather affect hip pain?", a: "Many people notice more stiffness in cold weather. Keeping warm and staying active usually helps." },
   ],
   related: [

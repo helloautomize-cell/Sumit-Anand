@@ -53,7 +53,6 @@ const d: LegalPageData = {
       id: "known-limits",
       title: "Known limitations",
       paras: [
-        "Some images are placeholders while final approved artwork is being prepared. Their alternative text identifies them as placeholders or describes the planned subject.",
         "The embedded Google Map is provided by Google. Its internal accessibility is controlled by Google, though a text address, directions link, phone number and WhatsApp route are always provided nearby.",
         "Older scans, documents or images supplied by third parties may not always have ideal contrast or machine-readable text. The clinic can explain their content during a visit.",
       ],

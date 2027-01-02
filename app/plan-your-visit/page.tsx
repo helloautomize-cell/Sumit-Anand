@@ -12,15 +12,15 @@ import { socialMeta } from "@/lib/seo";
 import { bookWa, site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Plan Your Visit | Dr. Sumit Anand, Miracle Apollo Spectra, Gurugram",
-  description: "Everything for your first visit to Dr. Sumit Anand: how to book, what to bring, what happens on the day, getting to Miracle Apollo Spectra, Gurugram, insurance, costs and planning surgery.",
+  title: "Plan Your Visit to Dr. Sumit Anand | Orthopaedics, Gurugram",
+  description: "Your first visit to Dr. Sumit Anand in Gurugram: how to book, which reports to bring, what happens on the day, directions, insurance and surgery planning.",
   alternates: { canonical: `https://${site.domain}/plan-your-visit/` },
-  ...socialMeta("Plan Your Visit | Dr. Sumit Anand, Miracle Apollo Spectra, Gurugram", "Everything for your first visit to Dr. Sumit Anand: how to book, what to bring, what happens on the day, getting to Miracle Apollo Spectra, Gurugram, insurance, costs and planning surgery.", "/plan-your-visit/"),
+  ...socialMeta("Plan Your Visit to Dr. Sumit Anand | Orthopaedics, Gurugram", "Your first visit to Dr. Sumit Anand in Gurugram: how to book, which reports to bring, what happens on the day, directions, insurance and surgery planning.", "/plan-your-visit/"),
 };
 
 const before = [
   { when: "A few days before", t: "Book on WhatsApp", d: "Share the patient's name, age, the problem and your preferred day. The team confirms the slot and the consultation fee." },
-  { when: "The day before", t: "Gather your reports", d: "Put every X-ray, MRI, blood test, prescription and discharge summary in one folder, oldest first. Bring CDs and films, not just the written reports." },
+  { when: "The day before", t: "Gather your reports", d: "Put every X-ray, MRI, blood test, prescription and discharge summary in one folder, oldest first. Bring CDs and films along with the written reports." },
   { when: "The morning of", t: "Dress for an examination", d: "Wear loose trousers or shorts that roll above the knee, or clothes that make the hip easy to examine. Eat as usual unless told otherwise." },
   { when: "Leave early", t: "Allow time to arrive", d: "Gurugram traffic varies a lot. Plan to reach the hospital 15 to 20 minutes before your slot for registration." },
 ];
@@ -31,7 +31,7 @@ const day = {
     { t: "Registration", d: "At the hospital reception, share your name and appointment time. New patients fill a short form with contact and insurance details.", img: "Reception desk at Miracle Apollo Spectra" },
     { t: "Vitals", d: "A nurse checks your blood pressure, pulse and weight, which matter if surgery is ever considered.", img: "Nurse checking blood pressure" },
     { t: "Your story", d: "Dr. Anand asks what hurts, since when, what you have tried and what you want to get back to. This is the most important part of the visit.", img: "Doctor listening to a patient and family" },
-    { t: "Examination", d: "He examines the joint, its movement, stability and strength, and checks the nearby joints and spine.", img: "Doctor examining a patient's knee" },
+    { t: "Examination", d: "He examines how the joint moves, how firm it is and how strong it is. He also checks the nearby joints and spine.", img: "Doctor examining a patient's knee" },
     { t: "Scans, if needed", d: "If your X-rays are missing or old, a standing X-ray may be done the same day. MRI is advised only when it will change the plan.", img: "Patient having a standing knee X-ray" },
     { t: "Your plan", d: "You leave with a clear diagnosis, your options from exercise to surgery, and a written plan. Ask every question you have.", img: "Doctor explaining the plan with a knee model" },
   ],
@@ -50,17 +50,17 @@ const bring = [
 
 const getThere = [
   { icon: "pin", t: "Address", d: `${site.address.line1}, ${site.address.line2}, ${site.address.line3}. The hospital is in the Vatika India Next area of Sector 82.` },
-  { icon: "route", t: "By car or cab", d: "Search “Miracle Apollo Spectra, Gurugram” in Google Maps or your cab app. Drop-off is at the main entrance." },
+  { icon: "route", t: "By car or cab", d: "Search 'Miracle Apollo Spectra, Gurugram' in Google Maps or your cab app. Drop-off is at the main entrance." },
   { icon: "plane", t: "From the airport", d: "From Delhi airport, the hospital is reached by road. Allow extra time at peak hours and for traffic on the highway." },
   { icon: "hand", t: "Help on arrival", d: "Wheelchairs are available at the entrance for patients who find walking difficult. Ask the reception team." },
 ];
 
 const surgery = [
   { n: "01", t: "Pre-operative tests", d: "Blood tests, an ECG and other checks make sure you are fit for anaesthesia. Many can be done on the day of the decision." },
-  { n: "02", t: "Physician review", d: "Diabetes, blood pressure, heart and lung conditions are reviewed and optimised before surgery, which lowers risks." },
+  { n: "02", t: "Physician review", d: "Diabetes, blood pressure, heart and lung conditions are checked and brought under control before surgery. This lowers risks." },
   { n: "03", t: "Insurance approval", d: "For cashless insurance, the hospital's insurance desk sends a pre-authorisation request to your insurer or TPA." },
   { n: "04", t: "Admission day", d: "You are admitted on the day of surgery or the evening before, with clear fasting instructions." },
-  { n: "05", t: "Going home", d: "Most people go home in 3 to 4 days after a knee or hip replacement, and the same day after many keyhole procedures." },
+  { n: "05", t: "Going home", d: "Most people go home in 3 to 4 days after a knee or hip replacement. After many keyhole procedures, they go home the same day." },
 ];
 
 const money = [
@@ -90,7 +90,7 @@ function planJsonLd() {
   return graph([
     webpageNode({
       path,
-      name: "Plan Your Visit | Dr. Sumit Anand, Miracle Apollo Spectra, Gurugram",
+      name: "Plan Your Visit to Dr. Sumit Anand | Orthopaedics, Gurugram",
       description: "How to book, what to bring, what happens on the day, directions, insurance, costs and surgery planning for a visit to Dr. Sumit Anand.",
       type: "MedicalWebPage",
       lastReviewed: "2026-12-03",
@@ -113,8 +113,8 @@ export default function Page() {
             <div>
               <nav className="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li aria-current="page">Plan your visit</li></ol></nav>
               <p className="label"><span className="ey-dot" aria-hidden="true" />Plan your visit</p>
-              <h1 className="pk-h1 ct-h1"><span className="pk-line"><span>Your first visit,</span></span><span className="pk-line"><span><em>mapped</em> out.</span></span></h1>
-              <p className="lede">Knowing what to expect makes a hospital visit calmer. Here is everything, from the WhatsApp message that books your slot to the plan you take home, plus what to bring, how to get there and how insurance works.</p>
+              <h1 className="pk-h1 ct-h1"><span className="pk-line"><span>Plan your</span></span>{" "}<span className="pk-line"><span><em>first visit</em> to</span></span>{" "}<span className="pk-line"><span>Dr. Sumit Anand</span></span></h1>
+              <p className="lede">Knowing what to expect makes a hospital visit calmer. This page covers every step, from the WhatsApp message that books your slot to the plan you take home. It also tells you what to bring, how to get there and how insurance works.</p>
               <div className="cta-row">
                 <a className="btn btn-primary btn-split" href={bookWa} target="_blank" rel="noopener">Book on WhatsApp <span className="ico" aria-hidden="true">→</span></a>
                 <a className="btn btn-ghost" href="#bring">What to bring</a>
@@ -236,8 +236,8 @@ export default function Page() {
             <div data-reveal>
               <p className="label accent">Coming with family</p>
               <h2 className="h2">Bring the people who <em>help</em> you.</h2>
-              <p className="lede">Joint problems affect the whole family, especially for older parents. A family member in the room helps remember the advice, ask questions and plan the recovery at home. If you are travelling from another city, the clinic team can suggest places to stay nearby and help you plan tests and consultation on the same day.</p>
-              <p className="lede">After the visit, keep your written plan and reports together. Follow-up questions can go on the clinic WhatsApp, and the team will tell you when a review visit is due.</p>
+              <p className="lede">Joint problems affect the whole family, especially for older parents. A family member in the room helps remember the advice, ask questions and plan the recovery at home. If you are travelling from another city, the clinic team can suggest places to stay nearby. They can also help you plan tests and consultation on the same day.</p>
+              <p className="lede">After the visit, keep your written plan and reports together. Follow-up questions can go on the clinic WhatsApp, and the team will tell you when a review visit is due. Clinic hours are {site.hoursText}. To change your slot, call {site.phoneDisplay} or send the team a message on WhatsApp.</p>
             </div>
           </div>
         </section>

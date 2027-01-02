@@ -11,6 +11,7 @@ out/
 # Generated files
 *.tsbuildinfo
 lib/images-ready.ts
+lib/images-phone.ts
 
 # Quality-check and temporary output
 audit*/

@@ -10,11 +10,11 @@ import { ChapterNav } from "@/components/LongClient";
 import { athChapters, athFaqs, athNav } from "@/lib/long/athletes";
 import { breadcrumbNode, faqNode, graph, jsonLd, physicianRef, webpageNode } from "@/lib/schema";
 import { abs, socialMeta } from "@/lib/seo";
-import { askWa, img, site } from "@/lib/site";
+import { askWa, site, pic } from "@/lib/site";
 
 const path = "/athletes/";
-const title = "ACL Surgery for Professional Athletes | Synthetic Graft and LET | Dr. Sumit Anand, Gurugram";
-const desc = "ACL reconstruction for professional and competitive athletes: synthetic (artificial) graft, lateral extra-articular tenodesis (LET), meniscus repair and a tested return to sport. Dr. Sumit Anand, Miracle Apollo Spectra, Gurugram.";
+const title = "ACL Surgery for Professional Athletes | Dr. Sumit Anand";
+const desc = "ACL surgery for professional athletes by Dr. Sumit Anand, Gurugram: synthetic graft, LET, meniscus repair and a return to sport that is based on tests.";
 
 export const metadata: Metadata = {
   title, description: desc,
@@ -45,15 +45,15 @@ const faqs = [
   { q: "What is a synthetic ACL graft?", a: "It is an artificial ligament made of strong medical-grade fibres. It replaces the torn ACL without taking a tendon from your own leg, so there is no donor-site pain or weakness." },
   { q: "Who is suited to a synthetic graft?", a: "It suits a fresh tear where the remaining ACL tissue is healthy, often in athletes who want to avoid a tendon harvest. It is not right for every knee. Dr. Anand explains whether your knee suits a synthetic or an own-tendon graft after examining you and reviewing your MRI." },
   { q: "What is LET?", a: "LET (lateral extra-articular tenodesis) uses a narrow strip of the iliotibial band on the outer side of the knee, re-anchored to the thigh bone. It controls the twisting movement that strains a new ACL." },
-  { q: "Does LET lower the risk of a re-tear?", a: "In a large randomised trial of young, high-risk patients (the STABILITY study, 2020), adding LET to ACL reconstruction lowered the graft rupture rate from about 11 in 100 to about 4 in 100. It is most often advised for pivoting sport, a very loose knee or a repeat tear." },
-  { q: "When can I play again?", a: "When you pass the return-to-sport tests: strength, hop and movement tests close to the other leg, plus confidence on the field. Some athletes with a synthetic graft get there sooner; others need longer. Dr. Anand and your physio decide together, never by the calendar alone." },
+  { q: "Does LET lower the risk of a re-tear?", a: "The STABILITY study (2020) was a large randomised trial of young, high-risk patients. Adding LET to ACL reconstruction lowered the graft rupture rate from about 11 in 100 to about 4 in 100. It is most often advised for pivoting sport, a very loose knee or a repeat tear." },
+  { q: "When can I play again?", a: "When you pass the return-to-sport tests: strength, hop and movement tests close to the other leg, plus confidence on the field. Some athletes with a synthetic graft get there sooner. Others need longer. Dr. Anand and your physio decide together, never by the calendar alone." },
   { q: "Will my meniscus be treated at the same time?", a: "Yes. Meniscus tears often happen with an ACL tear. Wherever the tear and its blood supply allow, it is stitched rather than removed, in the same keyhole operation." },
 ];
 
 const allFaqs = [...faqs, ...athFaqs];
 
 const ld = graph([
-  webpageNode({ path, name: title, description: desc, type: "MedicalWebPage", about: [physicianRef()], breadcrumbId: `${abs(path)}#breadcrumb` }),
+  webpageNode({ path, name: title, description: desc, type: "MedicalWebPage", dateModified: site.coreUpdated, about: [physicianRef()], breadcrumbId: `${abs(path)}#breadcrumb` }),
   breadcrumbNode([{ name: "Home", path: "/" }, { name: "Sports injuries", path: "/sports-injuries/" }, { name: "Professional athletes", path }], `${abs(path)}#breadcrumb`),
   faqNode(allFaqs, `${abs(path)}#faq`),
 ]);
@@ -72,11 +72,11 @@ export default function Page() {
             <nav className="crumbs on-dark" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/sports-injuries/">Sports injuries</a></li><li aria-current="page">Professional athletes</li></ol></nav>
             <div className="at-grid">
               <div>
-                <p className="label on-dark"><span className="ey-dot" aria-hidden="true" />For professional and competitive athletes</p>
+                <p className="label on-dark"><span className="ey-dot" aria-hidden="true" />Dr. Sumit Anand, Miracle Apollo Spectra, Gurugram</p>
                 <h1 className="h1 on-dark ix-h1">
-                  <span className="ix-line"><span>Back to your</span></span>
-                  <span className="ix-line"><span>sport, on a knee</span></span>
-                  <span className="ix-line"><span>built to <em>turn</em>.</span></span>
+                  <span className="ix-line"><span>ACL surgery for</span></span>{" "}
+                  <span className="ix-line"><span><em>professional</em></span></span>{" "}
+                  <span className="ix-line"><span>athletes</span></span>
                 </h1>
                 <p className="on-dark-soft ix-lede">ACL reconstruction with a synthetic graft and LET, meniscus repair in the same operation, and a return-to-sport plan driven by tests. For athletes whose season, contract or team depends on the knee.</p>
                 <div className="cta-row">
@@ -86,7 +86,7 @@ export default function Page() {
               </div>
               <figure className="at-photo" data-reveal="clip">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={img("athlete-pivot-floodlight.webp")} alt="Footballer cutting sharply on a floodlit pitch, the twisting movement a reconstructed ACL has to control" width={1373} height={1145} fetchPriority="high" />
+                <img {...pic("athlete-pivot-floodlight.webp")} alt="Footballer cutting sharply on a floodlit pitch, the twisting movement a reconstructed ACL has to control" width={1373} height={1145} fetchPriority="high" />
                 <figcaption><span className="label">Built for pivoting sport</span>Cut, land and turn again</figcaption>
               </figure>
             </div>
@@ -119,7 +119,7 @@ export default function Page() {
                 <p className="label">Synthetic or own tendon</p>
                 <h2 className="h2">The graft that suits <em>your</em> knee.</h2>
               </div>
-              <p className="lede">Both rebuild the ACL. A synthetic graft spares your tendons and can speed early rehab; an own-tendon graft has the longest track record. The right choice depends on your tear and your sport.</p>
+              <p className="lede">Both rebuild the ACL. A synthetic graft spares your tendons and can speed early rehab. An own-tendon graft has the longest track record. The right choice depends on your tear and your sport.</p>
             </div>
             <div className="at-cmp" data-reveal>
               <div className="at-cmp-h"><span /><b>Own-tendon graft</b><b className="on">Synthetic graft</b></div>

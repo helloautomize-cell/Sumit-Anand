@@ -3,16 +3,16 @@ import type { Cx } from "./types";
 const d: Cx = {
   slug: "meniscus-tear", title: "Meniscus tear", joint: "knee", reviewed: "2026-12-03",
   alt: ["Torn meniscus", "Cartilage tear in the knee", "Meniscal tear"],
-  metaTitle: "Meniscus Tear: Symptoms, Types and Treatment in Gurugram | Dr. Sumit Anand",
-  metaDesc: "Meniscus tear explained: sports and age-related tears, locking and catching, MRI findings, when physio works, and when repair is needed. Dr. Sumit Anand, Miracle Apollo Spectra, Gurugram.",
+  metaTitle: "Meniscus Tear Treatment in Gurugram | Dr. Sumit Anand",
+  metaDesc: "Meniscus tear symptoms and treatment by Dr. Sumit Anand, Gurugram: locking and catching, MRI findings, when physiotherapy works and when to repair.",
   parent: { href: "/sports-injuries/", t: "Sports injuries" },
   hero: {
-    lines: ["A small tear,", "a knee that *catches*."], eyebrow: "Meniscus tear",
+    lines: ["Meniscus *tear*:", "signs and treatment"], eyebrow: "Dr. Sumit Anand, Miracle Apollo Spectra",
     lede: "The menisci are two C-shaped cushions inside each knee. A twist in sport can tear a healthy meniscus, while after 40 the meniscus can tear from simple daily movements. Many tears settle with physio. Tears that lock the knee, or sports tears in young knees, often need keyhole repair.",
     quick: [
       { k: "What it is", v: "A split in one of the two cartilage cushions inside the knee" },
       { k: "Main signs", v: "Pain along the joint line, swelling, catching or locking" },
-      { k: "Treatment", v: "Physio for most worn tears; repair for locking or young sports tears" },
+      { k: "Treatment", v: "Physio for most worn tears. Repair for locking or young sports tears" },
     ],
     chips: ["Catching", "Locking", "Pain on twisting", "Swelling next day"],
     pic: { ph: "Runner stopping with a hand on the inner knee" },
@@ -46,7 +46,7 @@ const d: Cx = {
       { tag: "Sports tear", t: "A split in a *healthy* meniscus.", d: "A twist on a bent knee splits the meniscus. If the tear is in the outer zone, which has a blood supply, it can often be stitched and heal.", s: { tear: 1, hot: 0.6 } },
       { tag: "Degenerative tear", t: "Frayed with *age*.", d: "In older knees, the meniscus becomes weaker and develops tears without a big injury, often alongside early cartilage thinning.", s: { tear: 1, cart: 0.7, hot: 0.3 } },
       { tag: "Locked knee", t: "A piece gets *stuck*.", d: "A large tear can flip into the middle of the joint and block movement. This is one of the clearest reasons for early surgery.", s: { tear: 1, hot: 0.85 } },
-      { tag: "Meniscus lost", t: "More load on *cartilage*.", d: "When much of a meniscus is removed or no longer works, the cartilage takes more load, raising the risk of arthritis later. This is why repair is preferred when possible.", s: { tear: 1, cart: 0.35, spur: 0.5, hot: 0.4 } },
+      { tag: "Meniscus lost", t: "More load on *cartilage*.", d: "When much of a meniscus is removed or no longer works, the cartilage takes more load. This raises the risk of arthritis later. This is why repair is preferred when possible.", s: { tear: 1, cart: 0.35, spur: 0.5, hot: 0.4 } },
     ],
   },
   confirm: {

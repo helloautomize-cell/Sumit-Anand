@@ -1,0 +1,377 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    {
+      "source": "/product.php",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "18509"
+        }
+      ],
+      "destination": "/treatments/total-knee-replacement/",
+      "permanent": true
+    },
+    {
+      "source": "/product.php",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "18510"
+        }
+      ],
+      "destination": "/treatments/total-hip-replacement/",
+      "permanent": true
+    },
+    {
+      "source": "/product.php",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "18511"
+        }
+      ],
+      "destination": "/treatments/partial-knee-replacement/",
+      "permanent": true
+    },
+    {
+      "source": "/product.php",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "18512"
+        }
+      ],
+      "destination": "/treatments/partial-hip-replacement/",
+      "permanent": true
+    },
+    {
+      "source": "/product.php",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "18515"
+        }
+      ],
+      "destination": "/treatments/navigation-knee-replacement/",
+      "permanent": true
+    },
+    {
+      "source": "/product.php",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "18516"
+        }
+      ],
+      "destination": "/treatments/acl-reconstruction/",
+      "permanent": true
+    },
+    {
+      "source": "/product.php",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "18517"
+        }
+      ],
+      "destination": "/treatments/meniscus-repair/",
+      "permanent": true
+    },
+    {
+      "source": "/product.php",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "(18518|18519)"
+        }
+      ],
+      "destination": "/treatments/arthroscopy/",
+      "permanent": true
+    },
+    {
+      "source": "/product.php",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "18520"
+        }
+      ],
+      "destination": "/treatments/sports-medicine/",
+      "permanent": true
+    },
+    {
+      "source": "/product.php",
+      "destination": "/treatments/",
+      "permanent": true
+    },
+    {
+      "source": "/productlist.php",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "14819"
+        }
+      ],
+      "destination": "/treatments/total-knee-replacement/",
+      "permanent": true
+    },
+    {
+      "source": "/productlist.php",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "14820"
+        }
+      ],
+      "destination": "/treatments/total-hip-replacement/",
+      "permanent": true
+    },
+    {
+      "source": "/productlist.php",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "14821"
+        }
+      ],
+      "destination": "/treatments/partial-knee-replacement/",
+      "permanent": true
+    },
+    {
+      "source": "/productlist.php",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "14822"
+        }
+      ],
+      "destination": "/treatments/partial-hip-replacement/",
+      "permanent": true
+    },
+    {
+      "source": "/productlist.php",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "14825"
+        }
+      ],
+      "destination": "/treatments/navigation-knee-replacement/",
+      "permanent": true
+    },
+    {
+      "source": "/productlist.php",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "14826"
+        }
+      ],
+      "destination": "/treatments/acl-reconstruction/",
+      "permanent": true
+    },
+    {
+      "source": "/productlist.php",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "14827"
+        }
+      ],
+      "destination": "/treatments/meniscus-repair/",
+      "permanent": true
+    },
+    {
+      "source": "/productlist.php",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "(14828|14829)"
+        }
+      ],
+      "destination": "/treatments/arthroscopy/",
+      "permanent": true
+    },
+    {
+      "source": "/productlist.php",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "14830"
+        }
+      ],
+      "destination": "/treatments/sports-medicine/",
+      "permanent": true
+    },
+    {
+      "source": "/productlist.php",
+      "destination": "/treatments/",
+      "permanent": true
+    },
+    {
+      "source": "/productcategory.php",
+      "destination": "/treatments/",
+      "permanent": true
+    },
+    {
+      "source": "/aboutus.php",
+      "destination": "/about/",
+      "permanent": true
+    },
+    {
+      "source": "/gallery.php",
+      "destination": "/about/",
+      "permanent": true
+    },
+    {
+      "source": "/contactus.php",
+      "destination": "/contact/",
+      "permanent": true
+    },
+    {
+      "source": "/page.php",
+      "destination": "/privacy/",
+      "permanent": true
+    },
+    {
+      "source": "/updates.php",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/updates/:p*/:s(.*[Pp][Aa][Rr][Tt][Ii][Aa][Ll].*[Kk][Nn][Ee][Ee].*)",
+      "destination": "/treatments/partial-knee-replacement/",
+      "permanent": true
+    },
+    {
+      "source": "/updates/:p*/:s(.*[Pp][Aa][Rr][Tt][Ii][Aa][Ll].*[Hh][Ii][Pp].*)",
+      "destination": "/treatments/partial-hip-replacement/",
+      "permanent": true
+    },
+    {
+      "source": "/updates/:p*/:s(.*[Rr][Oo][Bb][Oo][Tt][Ii][Cc].*)",
+      "destination": "/treatments/navigation-knee-replacement/",
+      "permanent": true
+    },
+    {
+      "source": "/updates/:p*/:s(.*[Ee][Ll][Bb][Oo][Ww].*)",
+      "destination": "/treatments/",
+      "permanent": true
+    },
+    {
+      "source": "/updates/:p*/:s(.*[Ss][Hh][Oo][Uu][Ll][Dd][Ee][Rr].*)",
+      "destination": "/treatments/",
+      "permanent": true
+    },
+    {
+      "source": "/updates/:p*/:s(.*[Hh][Ii][Pp].*[Rr][Ee][Pp][Ll][Aa][Cc][Ee][Mm][Ee][Nn][Tt].*)",
+      "destination": "/treatments/total-hip-replacement/",
+      "permanent": true
+    },
+    {
+      "source": "/updates/:p*/:s(.*[Kk][Nn][Ee][Ee].*[Rr][Ee][Pp][Ll][Aa][Cc][Ee][Mm][Ee][Nn][Tt].*)",
+      "destination": "/treatments/total-knee-replacement/",
+      "permanent": true
+    },
+    {
+      "source": "/updates/:p*/:s(.*[Aa][Cc][Ll].*)",
+      "destination": "/treatments/acl-reconstruction/",
+      "permanent": true
+    },
+    {
+      "source": "/updates/:p*/:s(.*[Mm][Ee][Nn][Ii][Ss][Cc][Uu][Ss].*)",
+      "destination": "/treatments/meniscus-repair/",
+      "permanent": true
+    },
+    {
+      "source": "/updates/:p*/:s(.*[Aa][Rr][Tt][Hh][Rr][Oo][Ss][Cc][Oo][Pp][Yy].*)",
+      "destination": "/treatments/arthroscopy/",
+      "permanent": true
+    },
+    {
+      "source": "/updates/:p*/:s(.*[Kk][Ee][Yy][Hh][Oo][Ll][Ee].*)",
+      "destination": "/treatments/arthroscopy/",
+      "permanent": true
+    },
+    {
+      "source": "/updates/:p*/:s(.*[Ss][Pp][Oo][Rr][Tt][Ss].*)",
+      "destination": "/treatments/sports-medicine/",
+      "permanent": true
+    },
+    {
+      "source": "/updates/:p*/:s(.*[Kk][Nn][Ee][Ee].*[Pp][Aa][Ii][Nn].*)",
+      "destination": "/knee/",
+      "permanent": true
+    },
+    {
+      "source": "/updates/:p*",
+      "destination": "/treatments/",
+      "permanent": true
+    },
+    {
+      "source": "/images/dr-sumit-anand.webp",
+      "destination": "/images/dr-sumit-anand-orthopaedic-surgeon-gurugram.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/dr-sumit-anand-square.webp",
+      "destination": "/images/dr-sumit-anand-orthopaedic-surgeon-gurugram.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/dr-sumit-anand-white-coat.webp",
+      "destination": "/images/dr-sumit-anand-orthopaedic-surgeon-gurugram.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/dr-sumit-anand-avatar-circle.webp",
+      "destination": "/images/dr-sumit-anand-orthopaedic-surgeon-gurugram.webp",
+      "permanent": true
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*\\.vercel\\.app"
+        }
+      ],
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        }
+      ]
+    },
+    {
+      "source": "/images/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=604800, stale-while-revalidate=2592000"
+        }
+      ]
+    }
+  ]
+}

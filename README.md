@@ -1,4 +1,4 @@
-# drsumitanand.com
+# drsumitanandortho.com
 
 Website for Dr. Sumit Anand, joint replacement and sports injury surgeon at Miracle Apollo Spectra, Gurugram (Sector 82).
 Built by Automize Media Labs.

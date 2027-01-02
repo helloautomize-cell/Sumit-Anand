@@ -3,12 +3,12 @@ import type { Tx } from "./types";
 const d: Tx = {
   slug: "meniscus-repair", title: "Meniscus repair", body: "Knee",
   alt: ["Arthroscopic meniscus repair", "Meniscal tear surgery"],
-  metaTitle: "Meniscus Tear Treatment and Meniscus Repair in Gurugram | Dr. Sumit Anand",
-  metaDesc: "Meniscus tears explained: types of tear, rehab or surgery, repair or trim, keyhole operation, recovery and what the research shows. Dr. Sumit Anand, Miracle Apollo Spectra, Gurugram.",
+  metaTitle: "Meniscus Repair Surgery in Gurugram | Dr. Sumit Anand",
+  metaDesc: "Meniscus repair in Gurugram by Dr. Sumit Anand: types of tear, rehab or surgery, stitching or trimming the tear, the keyhole operation and recovery.",
   parent: { href: "/sports-injuries/", t: "Sports injuries" }, reviewed: "2026-12-03",
   hero: {
-    variant: "split", lines: ["Save the knee's", "*shock* absorber."], eyebrow: "Meniscus repair",
-    lede: "Each knee has two menisci, C-shaped cushions of tough cartilage that spread load and steady the joint. Some tears settle with rehab. When a tear locks or catches the knee, keyhole surgery can stitch it back where it can heal, saving the meniscus rather than removing it.",
+    variant: "split", lines: ["Meniscus *repair*", "in Gurugram"], eyebrow: "Dr. Sumit Anand, Miracle Apollo Spectra",
+    lede: "Each knee has two menisci, C-shaped cushions of tough cartilage that spread load and steady the joint. Some tears settle with rehab. When a tear locks or catches the knee, keyhole surgery can stitch it back where it can heal. This saves the meniscus instead of removing it.",
     pics: [
       { src: "knee-arthroscopy-acl-surgery.webp", alt: "Dr. Sumit Anand performing knee arthroscopy", cap: "Keyhole knee surgery" },
       { ph: "Arthroscopic view of stitches holding a meniscus tear" },
@@ -22,8 +22,8 @@ const d: Tx = {
     head: "Two small cushions, a *big* job.",
     paras: [
       "The menisci sit between the thigh bone and the shin bone, one on the inner side and one on the outer side. They spread the body's weight over a larger area of cartilage, absorb shock and help keep the knee stable. Losing a meniscus raises the load on the cartilage and the risk of arthritis.",
-      "Tears happen in two main ways. In younger people, a twist on a bent knee during sport can split a healthy meniscus. In people over about 40, the meniscus becomes weaker with age, and a tear can happen with a simple squat or no clear injury at all. These two kinds of tear are treated very differently.",
-      "Only the outer part of the meniscus has a good blood supply. Tears in that zone can be stitched and often heal. Tears in the inner part, or tears in a worn meniscus, usually cannot heal, and are managed with rehab or, if they cause locking, by trimming the loose piece.",
+      "Tears happen in two main ways. In younger people, a twist on a bent knee during sport can split a healthy meniscus. In people over about 40, the meniscus becomes weaker with age. A tear can happen with a simple squat or no clear injury at all. These two kinds of tear are treated very differently.",
+      "Only the outer part of the meniscus has a good blood supply. Tears in that zone can be stitched and often heal. Tears in the inner part, or tears in a worn meniscus, usually cannot heal. They are managed with rehab. If they cause locking, the loose piece is trimmed.",
     ],
   },
   explore: {
@@ -52,9 +52,9 @@ const d: Tx = {
     wa: "my meniscus tear",
     items: [
       { icon: "spark", t: "A locked knee", f: "Cannot straighten", b: "A knee that is stuck bent and will not straighten often has a torn piece caught in the joint. This needs prompt review, as early repair gives the strongest chance of saving the meniscus." },
-      { icon: "route", t: "Catching or giving way", f: "Mechanical symptoms", b: "True catching or the knee giving way from the meniscus, not just pain, is a sign that the tear is unstable." },
+      { icon: "route", t: "Catching or giving way", f: "Mechanical symptoms", b: "True catching, or the knee giving way from the meniscus, is a stronger sign than pain alone. It means the tear is unstable." },
       { icon: "users", t: "Young knee, sports tear", f: "Healthy meniscus", b: "In young people with a clear injury, tears in the outer zone are often repairable and are worth saving." },
-      { icon: "ligament", t: "ACL torn too", f: "Combined injury", b: "When the ACL is reconstructed, a meniscus tear is usually repaired at the same operation, and heals better with the ACL rebuilt." },
+      { icon: "ligament", t: "ACL torn too", f: "Combined injury", b: "When the ACL is rebuilt, a meniscus tear is usually repaired in the same operation. It heals better with the ACL rebuilt." },
       { icon: "clock", t: "Rehab has not helped", f: "After about 3 months", b: "For degenerative tears, a proper course of physiotherapy comes first. Surgery is considered only if real symptoms persist." },
       { icon: "scan", t: "MRI matches the symptoms", f: "Scan and story agree", b: "Meniscus tears are common on MRI in people without pain. Surgery is only considered when the tear explains your symptoms." },
     ],
@@ -81,7 +81,7 @@ const d: Tx = {
     items: [
       { big: "Sham", unit: "surgery comparison", t: "FIDELITY trial", d: "In people with degenerative meniscus tears and no arthritis, trimming the meniscus was no better than placebo surgery for knee pain and function at one year.", src: "Sihvonen R et al. N Engl J Med, 2013" },
       { big: "Physio", unit: "worked as well", t: "ESCAPE trial", d: "For non-locking degenerative tears in people aged 45 to 70, physiotherapy was not inferior to arthroscopic trimming at two years. Some people in the physio group later chose surgery.", src: "van de Graaf VA et al. JAMA, 2018" },
-      { big: "Save", unit: "the meniscus", t: "Repair over removal", d: "Long-term studies link removing meniscus tissue with a higher risk of arthritis, which is why repair is preferred for suitable tears in younger, active people.", src: "Systematic reviews of meniscal repair and meniscectomy" },
+      { big: "Save", unit: "the meniscus", t: "Repair over removal", d: "Long-term studies link removing meniscus tissue with a higher risk of arthritis. This is why repair is preferred for suitable tears in younger, active people.", src: "Systematic reviews of meniscal repair and meniscectomy" },
     ],
   },
   recovery: {
@@ -113,7 +113,7 @@ const d: Tx = {
     text: "Meniscus repair takes careful judgement about which tears can heal and precise keyhole technique. Dr. Sumit Anand teaches arthroscopy as IRCAD faculty and trained at AIIMS, New Delhi, and in fellowships in the USA, Germany and Switzerland. He will tell you plainly when surgery is not needed.",
   },
   faqs: [
-    { q: "Does every meniscus tear need surgery?", a: "No. Many tears, especially degenerative ones in people over 40, settle with physiotherapy and activity changes. Surgery is for tears that lock or catch the knee, sports tears in young knees that can be repaired, or tears that keep causing problems after proper rehab." },
+    { q: "Does every meniscus tear need surgery?", a: "No. Many tears, especially degenerative ones in people over 40, settle with physiotherapy and activity changes. Surgery is for tears that lock or catch the knee, and for sports tears in young knees that can be repaired. It is also for tears that keep causing problems after proper rehab." },
     { q: "My MRI shows a tear but my knee hardly hurts. What should I do?", a: "Meniscus tears are very common on MRI in people over 40, including many without pain. If the knee is not locking or catching, physiotherapy and watching how it behaves is usually the right start." },
     { q: "Can a meniscus tear heal on its own?", a: "Small tears in the outer zone, which has a blood supply, can heal. Tears in the inner zone, or in a worn meniscus, usually do not heal but often stop causing symptoms." },
     { q: "Why is repair slower than trimming?", a: "Stitched tissue needs weeks to knit together, so bending and weight are limited at first. Trimming removes the torn piece, so there is nothing to protect, but the meniscus is permanently smaller." },

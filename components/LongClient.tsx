@@ -25,7 +25,7 @@ export function LongTabs({ label, items }: { label: string; items: { t: string; 
       </div>
       {items.map((x, j) => (
         <div className="lg-tabpanel" role="tabpanel" key={x.t} hidden={i !== j}>
-          <h4>{x.t}</h4>
+          <h3>{x.t}</h3>
           {x.body.map((p, k) => <p key={k}>{rich(p)}</p>)}
           {x.points && <ul>{x.points.map((p) => <li key={p}><span className="ck"><Icon name="check" size={14} /></span><span>{rich(p)}</span></li>)}</ul>}
         </div>
@@ -62,7 +62,7 @@ export function LongCarousel({ label, items }: { label: string; items: { k: stri
           <li key={x.t} className={j === at ? "on" : ""}>
             <span className="lg-car-ico"><Icon name={x.icon} size={26} /></span>
             <p className="lg-car-k">{x.k}</p>
-            <h4>{x.t}</h4>
+            <h3>{x.t}</h3>
             <p>{rich(x.d)}</p>
           </li>
         ))}

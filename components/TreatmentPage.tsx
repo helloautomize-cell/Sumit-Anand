@@ -13,9 +13,9 @@ import BeforeAfter from "@/components/BeforeAfter";
 import { acc } from "@/components/Acc";
 import { Count, Explore, FaqFilter, FitCards, Motion, OpTrack } from "@/components/Tx";
 import type { Block, Pic, Tx } from "@/lib/tx/types";
-import { breadcrumbNode, faqNode, graph, jsonLd, webpageNode } from "@/lib/schema";
+import { breadcrumbNode, conditionRefs, faqNode, graph, jsonLd, webpageNode } from "@/lib/schema";
 import { abs } from "@/lib/seo";
-import { askWa, bookWa, img, site } from "@/lib/site";
+import { askWa, bookWa, site, pic } from "@/lib/site";
 
 const Arrow = () => <span aria-hidden="true">→</span>;
 
@@ -31,7 +31,7 @@ export function Shot({ p, par, tone }: { p: Pic; par?: string; tone?: "light" | 
     return (
       <>
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src={img(p.src)} alt={p.alt ?? ""} width={1200} height={900} data-par={par} />
+        <img {...pic(p.src)} alt={p.alt ?? ""} width={1200} height={900} data-par={par} />
         {p.cap && <figcaption>{p.cap}</figcaption>}
       </>
     );
@@ -54,7 +54,7 @@ function Hero({ d }: { d: Tx }) {
   );
   const head = (
     <>
-      <h1 className="pk-h1">{h.lines.map((l) => <span key={l} className="pk-line"><span>{acc(l)}</span></span>)}</h1>
+      <h1 className="pk-h1">{h.lines.map((l, i) => <span key={l} className="pk-line"><span>{i > 0 && " "}{acc(l)}</span></span>)}</h1>
     </>
   );
   const intro = (
@@ -213,7 +213,7 @@ const blocks: Record<Block, (d: Tx) => React.ReactNode> = {
             <figure key={t.t} data-reveal="clip" style={{ transitionDelay: `${i * 120}ms` }}>
               {t.src ? (
                 // eslint-disable-next-line @next/next/no-img-element
-                <img src={img(t.src)} alt={t.alt ?? ""} width={900} height={700} loading="lazy" />
+                <img {...pic(t.src)} alt={t.alt ?? ""} width={900} height={700} loading="lazy" />
               ) : <Ph label={t.ph ?? ""} />}
               <figcaption><b>{t.t}</b>{t.d}</figcaption>
             </figure>
@@ -293,7 +293,7 @@ const blocks: Record<Block, (d: Tx) => React.ReactNode> = {
     <section className="pk-doc" key="doctor">
       <div className="pk-doc-img">
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src={img(d.doctor.src)} alt={d.doctor.alt} width={1600} height={1000} loading="lazy" data-par="0.08" />
+        <img {...pic(d.doctor.src)} alt={d.doctor.alt} width={1600} height={1000} loading="lazy" data-par="0.08" />
       </div>
       <div className="wrap pk-doc-in">
         <div className="pk-doc-card" data-reveal>
@@ -319,7 +319,8 @@ export function txJsonLd(d: Tx) {
       description: d.metaDesc,
       type: "MedicalWebPage",
       lastReviewed: d.reviewed,
-      about: { "@id": procedureId },
+      dateModified: site.coreUpdated,
+      about: [{ "@id": procedureId }, ...conditionRefs(d.slug)],
       breadcrumbId: `${url}#breadcrumb`,
     }),
     {
@@ -362,7 +363,7 @@ export function PageTail({ d, relHead = "Other *options* to know.", sources = []
               <FaqFilter faqs={d.faqs} />
               <div className="rev-box">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={img("dr-sumit-anand.webp")} alt="" width={64} height={64} loading="lazy" />
+                <img {...pic(site.photo.file)} alt="" width={64} height={64} loading="lazy" />
                 <p>Medically reviewed by <a href="/about/">Dr. Sumit Anand</a>, {site.degrees}, joint replacement and sports injury surgeon · {site.registration} · Last reviewed {reviewed}</p>
               </div>
               <SourceList list={sources} />

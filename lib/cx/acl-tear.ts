@@ -3,11 +3,11 @@ import type { Cx } from "./types";
 const d: Cx = {
   slug: "acl-tear", title: "ACL tear", joint: "knee", reviewed: "2026-12-03",
   alt: ["Anterior cruciate ligament tear", "Torn ACL", "ACL injury"],
-  metaTitle: "ACL Tear: Symptoms, Tests and Treatment Options in Gurugram | Dr. Sumit Anand",
-  metaDesc: "ACL tear explained: the pop and swelling, how it is diagnosed, rehab or reconstruction, what happens if it is left, and how to lower the risk. Dr. Sumit Anand, Miracle Apollo Spectra, Gurugram.",
+  metaTitle: "ACL Tear Tests and Treatment in Gurugram | Dr. Sumit Anand",
+  metaDesc: "ACL tear symptoms, tests and treatment in plain words by Dr. Sumit Anand, Gurugram: the pop and swelling, rehab or surgery, and how to lower the risk.",
   parent: { href: "/sports-injuries/", t: "Sports injuries" },
   hero: {
-    lines: ["A pop, a swollen knee,", "and a *wobble* that stays."], eyebrow: "ACL tear",
+    lines: ["ACL tear: signs,", "tests and *treatment*"], eyebrow: "Dr. Sumit Anand, Miracle Apollo Spectra",
     lede: "The anterior cruciate ligament (ACL) holds the shin bone steady under the thigh bone when you twist, land or change direction. It usually tears in sport, often without any contact. Some people cope well with rehab alone. Others need the ligament rebuilt to stop the knee giving way.",
     quick: [
       { k: "What it is", v: "A tear of the main ligament that stops the knee twisting and shifting" },
@@ -28,11 +28,11 @@ const d: Cx = {
       { t: "Giving way", icon: "route", d: "Weeks later, the knee may shift or buckle on turning, stairs or uneven ground." },
       { t: "Loss of trust", icon: "users", d: "Many people describe a knee they no longer trust in sport or daily life." },
       { t: "Hard to straighten", icon: "knee", size: "wide", d: "Early on, swelling and pain can stop the knee straightening fully. A knee that stays locked may also have a torn meniscus, which needs checking.", pic: { ph: "Swollen knee after an ACL injury" } },
-      { t: "Pain on the side", icon: "scan", d: "Bone bruising and other injured structures often cause pain on the outer or inner side." },
+      { t: "Pain on the side", icon: "scan", d: "Bone bruising and other injured parts often cause pain on the outer or inner side." },
     ],
   },
   story: {
-    label: "What happens inside", head: "From *pop* to unstable knee.", lede: "Scroll to see what happens to the knee after an ACL tear, and why an unstable knee can damage other parts over time.",
+    label: "What happens inside", head: "From *pop* to unstable knee.", lede: "Scroll to see what happens to the knee after an ACL tear. An unstable knee can damage other parts over time.",
     steps: [
       { tag: "Healthy knee", t: "The ACL holds the *centre*.", d: "The ACL runs through the middle of the knee, from the thigh bone to the shin bone. It stops the shin sliding forward and controls twisting.", s: { acl: 1 } },
       { tag: "The injury", t: "The ligament *tears*.", d: "During a twist or awkward landing, the ACL tears, usually completely. Blood fills the joint and the knee swells fast. Other parts, such as the meniscus, can be injured at the same time.", s: { acl: 0, hot: 1 } },
@@ -97,7 +97,7 @@ const d: Cx = {
   },
   todo: {
     head: "The *first week* after a twist.", lede: "While you wait to be seen, these steps help.",
-    items: ["Rest the knee and use crutches if walking hurts", "Ice for 15 minutes a few times a day", "Work on getting the knee fully straight", "Tighten the thigh muscle for 10 seconds, 10 times, several times a day", "Avoid sport and twisting until you are assessed"],
+    items: ["Rest the knee and use crutches if walking hurts", "Ice for 15 minutes a few times a day", "Work on getting the knee fully straight", "Tighten the thigh muscle for 10 seconds, 10 times, several times a day", "Avoid sport and twisting until a doctor has checked you"],
   },
   doctor: {
     head: "From diagnosis to *back on the field*.", src: "ircad-faculty.webp", alt: "Dr. Sumit Anand teaching keyhole surgery as IRCAD faculty",
@@ -108,7 +108,7 @@ const d: Cx = {
     { q: "Do I need an MRI?", a: "An examination can often diagnose an ACL tear. An MRI confirms it and shows other injuries, such as meniscus tears, which affect the plan." },
     { q: "How soon should I have surgery?", a: "Usually after swelling settles and the knee moves well, often a few weeks after injury. Earlier surgery may be advised if the knee is locked by a torn meniscus." },
     { q: "What if I do not have surgery?", a: "You will need a strong rehab programme and may need to avoid pivoting sports. If the knee keeps giving way, reconstruction can still be done later." },
-    { q: "How long is recovery after reconstruction?", a: "Most people walk without crutches in a few weeks, run at about 3 to 4 months and return to pivoting sport at around 9 to 12 months." },
+    { q: "How long is recovery after reconstruction?", a: "Most people walk without crutches in a few weeks and run at about 3 to 4 months. They return to pivoting sport at around 9 to 12 months." },
     { q: "Can children tear their ACL?", a: "Yes. Treatment in growing children needs special care to protect the growth plates, and is planned case by case." },
     { q: "Will I get arthritis?", a: "An ACL injury raises the long-term risk of arthritis, especially with meniscus damage. Keeping the knee stable and strong helps protect it." },
     { q: "Can I prevent another ACL tear?", a: "Prevention programmes that train landing, balance and strength reduce the risk. Waiting until you pass return-to-sport tests also helps." },

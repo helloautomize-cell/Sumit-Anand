@@ -16,8 +16,8 @@ import { askWa, bookWa, site } from "@/lib/site";
 import { breadcrumbNode, clinicRef, faqNode, graph, jsonLd, physicianRef, webpageNode } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Contact Dr. Sumit Anand | Orthopaedic Surgeon, Miracle Apollo Spectra, Gurugram",
-  description: "Book a consultation with Dr. Sumit Anand on WhatsApp or by phone. Clinic hours, address at Miracle Apollo Spectra, Gurugram, second opinions and help for patients travelling from other cities.",
+  title: "Contact Dr. Sumit Anand, Orthopaedic Surgeon, Gurugram",
+  description: "Book a visit with Dr. Sumit Anand on WhatsApp or phone +91 93303 93301. Clinic timings, address and directions to Miracle Apollo Spectra, Gurugram.",
   alternates: { canonical: `https://${site.domain}/contact/` },
   ...socialMeta('Contact Dr. Sumit Anand | Orthopaedic Surgeon, Miracle Apollo Spectra, Gurugram', 'Book a consultation with Dr. Sumit Anand on WhatsApp or by phone. Clinic hours, address at Miracle Apollo Spectra, Gurugram, second opinions and help for patients travelling from other cities.', "/contact/"),
 };
@@ -33,15 +33,15 @@ const ways = [
 
 const away = [
   { t: "Share your reports", d: "Send recent X-rays, MRI images and a short note about your symptoms on WhatsApp. Photos of the films or the report pages are fine to begin with." },
-  { t: "Get a first view", d: "Dr. Anand's team will tell you whether a visit is likely to help and which tests to bring, so you do not travel for nothing." },
-  { t: "Plan the dates", d: "If surgery may be needed, you can plan the consultation, any tests and a possible admission close together, which saves extra trips." },
+  { t: "Get a first view", d: "Dr. Anand's team will tell you whether a visit is likely to help and which tests to bring. This way you do not travel for nothing." },
+  { t: "Plan the dates", d: "If surgery may be needed, you can plan the consultation, any tests and a possible admission close together. This saves extra trips." },
   { t: "Arrive prepared", d: "Bring the original films, CDs and reports. See Plan your visit for the full checklist and directions." },
 ];
 
 const after = [
   { t: "The team reads it", d: "Messages are read during clinic hours by Dr. Anand's clinic team. Messages sent late at night are answered the next working morning." },
   { t: "You get a slot", d: "The team offers the nearest suitable time, tells you the consultation fee and confirms the hospital address." },
-  { t: "Reports are reviewed", d: "If you attached X-rays or MRI images, the team checks whether anything else is needed before the visit, so you do not have to come twice." },
+  { t: "Reports are reviewed", d: "If you attached X-rays or MRI images, the team checks whether anything else is needed before the visit. This way you do not have to come twice." },
   { t: "A reminder before you come", d: "You receive a short reminder with the time, what to bring and how to reach Miracle Apollo Spectra, Gurugram." },
 ];
 
@@ -56,7 +56,7 @@ const faqs = [
   { q: "Will my reports be kept private?", a: "Your messages and reports are used only to plan your care. They are not shared for marketing. Please avoid sending details you do not want stored on your phone's WhatsApp." },
   { q: "Can a family member contact on my behalf?", a: "Yes. Many bookings are made by children for their parents. Please share the patient's name, age and the main problem." },
   { q: "Which language can I speak in?", a: "Consultations are held in English or Hindi. If a family member speaks another language, they are welcome to come and help explain your symptoms." },
-  { q: "Can I change or cancel my appointment?", a: "Yes. Send a WhatsApp message or call as early as you can, so the slot can be offered to another patient and a new time found for you." },
+  { q: "Can I change or cancel my appointment?", a: "Yes. Send a WhatsApp message or call as early as you can. The team can give the slot to another patient and find a new time for you." },
   { q: "Is Dr. Anand available for online consultations?", a: "Please ask the clinic team on WhatsApp. A first look at your reports can often guide whether an in-person visit is needed." },
 ];
 
@@ -69,7 +69,7 @@ function contactJsonLd() {
       name: "Contact Dr. Sumit Anand",
       description: "WhatsApp and phone booking, clinic hours, address, directions and visit planning for Dr. Sumit Anand at Miracle Apollo Spectra, Gurugram.",
       type: "ContactPage",
-      dateModified: "2026-12-03",
+      dateModified: site.coreUpdated,
       about: [physicianRef(), clinicRef()],
       breadcrumbId,
     }),
@@ -90,8 +90,8 @@ export default function Page() {
             <div>
               <nav className="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li aria-current="page">Contact</li></ol></nav>
               <p className="label"><span className="ey-dot" aria-hidden="true" />Contact</p>
-              <h1 className="pk-h1 ct-h1"><span className="pk-line"><span>One message</span></span><span className="pk-line"><span>is <em>all</em> it takes.</span></span></h1>
-              <p className="lede">Booking with Dr. Sumit Anand happens on WhatsApp. Tell us who it is for, what hurts and which reports you have, and the clinic team will reply with a slot and what to bring. Prefer to talk? Call during clinic hours.</p>
+              <h1 className="pk-h1 ct-h1"><span className="pk-line"><span>Contact</span></span>{" "}<span className="pk-line"><span><em>Dr. Sumit Anand</em></span></span>{" "}<span className="pk-line"><span>in Gurugram</span></span></h1>
+              <p className="lede">Book your visit with Dr. Sumit Anand on WhatsApp. Tell us who it is for, what hurts and which reports you have. The clinic team will reply with a slot and what to bring. Prefer to talk? Call during clinic hours.</p>
               <div className="ct-live"><StatusChip /></div>
             </div>
             <ul className="ct-ways">
@@ -130,7 +130,7 @@ export default function Page() {
               <p className="label accent">Clinic hours</p>
               <h2 className="h2">When the clinic is <em>open</em>.</h2>
               <p className="lede">Consultations run through the day from Monday to Saturday, with a short clinic on Sunday mornings. Surgery days can shift clinic times, so please book ahead rather than walking in.</p>
-              <p className="ct-note">Sunday clinics are short and fill quickly, so book early if a weekday is hard for you. If you are coming for a follow-up after surgery, mention the date of your operation in your message, so the team can plan the right time for your wound check or review.</p>
+              <p className="ct-note">Sunday clinics are short and fill quickly, so book early if a weekday is hard for you. If you are coming for a follow-up after surgery, write the date of your operation in your message. The team can then plan the right time for your wound check or review.</p>
               <p className="ct-em"><Icon name="alert" size={18} /><span>In an emergency, call <a href="tel:108">108</a> or <a href="tel:112">112</a>, or go to the nearest emergency department.</span></p>
             </div>
             <div data-reveal><WeekChart /></div>
@@ -143,7 +143,7 @@ export default function Page() {
               <p className="label accent">Find us</p>
               <h2 className="h2">{acc("Miracle Apollo Spectra, *Gurugram*.")}</h2>
               <address>{site.address.line1}<br />{site.address.line2}<br />{site.address.line3}</address>
-              <p>The hospital is in the Vatika India Next area of Sector 82. Search for “Miracle Apollo Spectra, Gurugram” in your maps app and ask at the reception for Dr. Sumit Anand's orthopaedic clinic. The reception team can guide you to the right floor, and wheelchairs are available at the entrance for anyone who finds walking difficult.</p>
+              <p>The hospital is in the Vatika India Next area of Sector 82. Search for &quot;Miracle Apollo Spectra, Gurugram&quot; in your maps app and ask at the reception for Dr. Sumit Anand's orthopaedic clinic. The reception team can guide you to the right floor. Wheelchairs are available at the entrance for anyone who finds walking difficult.</p>
               <div className="cta-row">
                 <a className="btn btn-primary" href={site.mapLink} target="_blank" rel="noopener">Open in Google Maps</a>
                 <a className="btn btn-ghost" href="/plan-your-visit/">Plan your visit</a>
@@ -183,7 +183,7 @@ export default function Page() {
             <div data-reveal>
               <p className="label accent">Second opinions</p>
               <h2 className="h2">Told you need surgery? <em>Ask</em> again.</h2>
-              <p className="lede">A second opinion is a normal, sensible step before a joint replacement, a revision or a sports injury operation. Dr. Anand will look at your scans and history, explain what he sees in plain words, and tell you honestly if surgery can wait or is not needed at all.</p>
+              <p className="lede">A second opinion is a normal, sensible step before a joint replacement, a revision or a sports injury operation. Dr. Anand will look at your scans and history and explain what he sees in plain words. He will tell you honestly if surgery can wait or is not needed at all.</p>
               <ul className="ct-list">
                 <li>Bring every report, X-ray and MRI you have</li>
                 <li>Bring the advice or estimate you were given</li>

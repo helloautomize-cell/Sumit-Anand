@@ -3,11 +3,11 @@ import type { Tx } from "./types";
 const d: Tx = {
   slug: "sports-medicine", title: "Sports injury care", body: "Knee, ankle, shoulder and muscles", proc: "Noninvasive",
   alt: ["Sports medicine", "Sports injury treatment", "Return to sport rehabilitation"],
-  metaTitle: "Sports Injury Treatment and Sports Medicine in Gurugram | Dr. Sumit Anand",
-  metaDesc: "Sports injury care explained: common injuries, rest versus active rehab, return-to-sport testing, injury prevention and when surgery is needed. Dr. Sumit Anand, Miracle Apollo Spectra, Gurugram.",
+  metaTitle: "Sports Injury Treatment in Gurugram | Dr. Sumit Anand",
+  metaDesc: "Sports injury treatment in Gurugram by Dr. Sumit Anand: common injuries, rest or active rehab, tests before you return to sport, and when surgery helps.",
   parent: { href: "/sports-injuries/", t: "Sports injuries" }, reviewed: "2026-12-03",
   hero: {
-    variant: "split", lines: ["Back to the game,", "*safely*."], eyebrow: "Sports injury care",
+    variant: "split", lines: ["Sports injury", "*treatment*", "in Gurugram"], eyebrow: "Dr. Sumit Anand, Miracle Apollo Spectra",
     lede: "Most sports injuries never need an operation. They need the right diagnosis, a planned rehab and a clear test before you go back. This is care for runners, weekend players and serious athletes, with surgery kept for the injuries that truly need it.",
     pics: [
       { ph: "Athlete doing a single-leg hop test with a physiotherapist" },
@@ -21,16 +21,16 @@ const d: Tx = {
   what: {
     head: "More than *rest* and painkillers.",
     paras: [
-      "Sports medicine covers the diagnosis, treatment and prevention of injuries caused by exercise and sport. It includes sudden injuries, such as a twisted ankle or a torn ligament, and overuse injuries, such as tendon pain or runner's knee, which build up over weeks of training.",
-      "The most common advice after an injury, to rest until it stops hurting, often leads to a weak joint and a return to the same injury. Tissues heal more strongly when they are loaded gradually. Good care protects the injury for a short time, then builds strength, control and confidence in planned stages.",
-      "Dr. Sumit Anand works with physiotherapists to set a plan for each stage and a clear test before you go back to sport. When an injury does need surgery, such as a torn ACL in someone who wants to return to pivoting sport, he can carry out the operation and the plan continues afterwards.",
+      "Sports medicine covers the diagnosis, treatment and prevention of injuries caused by exercise and sport. It includes sudden injuries, such as a twisted ankle or a torn ligament. It also includes overuse injuries, such as tendon pain or runner's knee, which build up over weeks of training.",
+      "The most common advice after an injury is to rest until it stops hurting. This often leads to a weak joint and the same injury again. Tissues heal more strongly when you load them little by little. Good care protects the injury for a short time, then builds strength, control and confidence in planned stages.",
+      "Dr. Sumit Anand works with physiotherapists to set a plan for each stage and a clear test before you go back to sport. Some injuries do need surgery, such as a torn ACL in someone who wants to return to pivoting sport. He can do the operation, and the plan continues afterwards.",
     ],
   },
   explore: {
     label: "Common injuries", head: "Four injuries we *see* every week.", lede: "Tap each one to see what it is and how it is usually treated.",
     caption: "Common sports injuries",
     items: [
-      { id: "ankle", t: "Ankle sprain", tech: "Lateral ligament sprain", share: "Mostly rehab", d: "A roll of the ankle stretches or tears the outer ligaments. Most heal with early movement, balance training and a brace for sport. Repeated sprains or a loose ankle may need further assessment.", img: "Physiotherapist testing an ankle after a sprain" },
+      { id: "ankle", t: "Ankle sprain", tech: "Lateral ligament sprain", share: "Mostly rehab", d: "A roll of the ankle stretches or tears the outer ligaments. Most heal with early movement, balance training and a brace for sport. Repeated sprains or a loose ankle may need more tests.", img: "Physiotherapist testing an ankle after a sprain" },
       { id: "tendon", t: "Tendon pain", tech: "Tendinopathy", share: "Loading programme", d: "Pain in the Achilles, kneecap or other tendons after a rise in training. Tendons respond to a planned, progressive loading programme over about 12 weeks. Complete rest and repeated steroid injections are usually avoided.", img: "Athlete doing a slow heel-drop exercise" },
       { id: "pfp", t: "Runner's knee", tech: "Patellofemoral pain", share: "Strength and load", d: "Pain around or behind the kneecap, worse on stairs, squats or long sitting. Hip and thigh strengthening with smart changes to training load are the main treatment.", img: "Runner doing hip strengthening exercises" },
       { id: "muscle", t: "Muscle strain", tech: "Hamstring or calf strain", share: "Graded return", d: "A sudden pull at the back of the thigh or calf during sprinting. Early gentle loading and a staged return to running lower the chance of it happening again.", img: "Athlete doing a hamstring strengthening exercise" },
@@ -40,15 +40,15 @@ const d: Tx = {
     label: "When to see a specialist", head: "Six signs it is *more* than a strain.", lede: "Many minor injuries settle in a week or two. These signs mean it is worth getting checked.",
     wa: "a sports injury",
     items: [
-      { icon: "spark", t: "A pop and swelling", f: "Within hours", b: "A pop with fast swelling of the knee after a twist often means a torn ligament, such as the ACL, or a broken bone." },
-      { icon: "route", t: "Giving way", f: "Unstable joint", b: "A knee or ankle that keeps giving way on turns may have a torn ligament that needs assessment, and sometimes surgery." },
+      { icon: "spark", t: "A pop and swelling", f: "Within hours", b: "You feel a pop after a twist, and the knee swells fast. This often means a torn ligament, such as the ACL, or a broken bone." },
+      { icon: "route", t: "Giving way", f: "Unstable joint", b: "A knee or ankle that keeps giving way on turns may have a torn ligament. It needs a check-up, and sometimes surgery." },
       { icon: "alert", t: "Cannot bear weight", f: "Right after injury", b: "Being unable to take four steps, or pain over the bone, needs an X-ray to rule out a fracture." },
       { icon: "clock", t: "Not settling", f: "After 2 to 3 weeks", b: "Pain that does not improve with sensible rest and exercise needs a proper diagnosis." },
       { icon: "knee", t: "Locking or catching", f: "Mechanical symptoms", b: "A knee that locks may have a torn meniscus or a loose body inside the joint." },
       { icon: "users", t: "Keeps coming back", f: "Repeated injury", b: "The same injury again and again usually means a weakness or training problem that a plan can fix." },
     ],
     tests: [
-      { src: "tashkent-opd-knee-examination.webp", alt: "Dr. Sumit Anand testing the stability of a knee", t: "Examination", d: "Stability tests, strength, movement and where it hurts." },
+      { src: "tashkent-opd-knee-examination.webp", alt: "Dr. Sumit Anand testing the stability of a knee", t: "Examination", d: "How firm the joint is, strength, movement and where it hurts." },
       { ph: "Ultrasound scan of a tendon", t: "Ultrasound or MRI", d: "Only when the result will change the plan." },
       { ph: "Athlete doing a strength test on a machine", t: "Strength and hop tests", d: "Measures the gap between the injured and healthy side." },
     ],
@@ -90,7 +90,7 @@ const d: Tx = {
   evidence: {
     head: "What the research *supports*.", lede: "Strong studies back planned exercise, both for treating injuries and for preventing them.",
     items: [
-      { big: "1/3", unit: "fewer injuries", t: "FIFA 11+ warm-up", d: "In a large trial in young female footballers, a structured warm-up programme lowered the risk of injury by about a third, and severe injuries by about half.", src: "Soligard T et al. BMJ, 2008" },
+      { big: "1/3", unit: "fewer injuries", t: "FIFA 11+ warm-up", d: "This large trial was in young female footballers. A planned warm-up programme lowered the risk of injury by about a third, and severe injuries by about half.", src: "Soligard T et al. BMJ, 2008" },
       { big: "ACL", unit: "prevention works", t: "Neuromuscular training", d: "Programmes that train landing, balance and strength lower the rate of ACL injuries, especially in young athletes in pivoting sports.", src: "Meta-analyses of ACL injury prevention programmes" },
       { big: "Load", unit: "heals tendons", t: "Tendon rehab", d: "Progressive loading programmes are a first-line treatment for tendon pain such as Achilles and patellar tendinopathy.", src: "Systematic reviews of exercise for tendinopathy" },
     ],
@@ -116,7 +116,7 @@ const d: Tx = {
     { q: "Should I rest completely after a sports injury?", a: "Protect it for the first few days, then start gentle movement and loading as pain allows. Long, complete rest usually weakens the area and slows recovery." },
     { q: "Do I need an MRI?", a: "Not always. Many injuries can be diagnosed from the story and examination. A scan is advised when it will change the treatment, such as a suspected ligament tear or a stress fracture." },
     { q: "When can I go back to my sport?", a: "When you pass clear tests of strength, movement and control, and feel confident, rather than after a fixed number of weeks. Your plan sets these goals for each stage." },
-    { q: "Do I need surgery for my injury?", a: "Most sports injuries do not need surgery. Surgery is considered for problems such as a torn ACL in someone returning to pivoting sport, a repairable meniscus tear, or a joint that keeps dislocating." },
+    { q: "Do I need surgery for my injury?", a: "Most sports injuries do not need surgery. Surgery is considered for a torn ACL in someone returning to pivoting sport or for a repairable meniscus tear. It is also considered for a joint that keeps slipping out." },
     { q: "Are injections helpful?", a: "Some injections can help in selected cases, but they are not a substitute for rehab. Repeated steroid injections into tendons are usually avoided." },
     { q: "Can injuries be prevented?", a: "Yes. Warm-up programmes that include strength, balance and landing training lower injury rates, and sensible changes to training load reduce overuse injuries." },
     { q: "I only play at weekends. Is this care for me?", a: "Yes. Weekend players are often at higher risk because training is irregular. The same principles of diagnosis, rehab and prevention apply." },

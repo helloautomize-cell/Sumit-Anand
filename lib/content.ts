@@ -12,7 +12,7 @@ export const services: Service[] = [
     slug: "total-knee-replacement",
     group: "Knee",
     title: "Total knee resurfacing",
-    line: "Dr. Anand's minimally invasive knee replacement. Only thin layers of worn surface are replaced, the posterior cruciate ligament is kept and a high-flex implant lets the knee bend deeply.",
+    line: "Dr. Anand's minimally invasive knee replacement. Only thin layers of worn surface are replaced. The posterior cruciate ligament is kept, and a high-flex implant lets the knee bend deeply.",
     often: ["Knee arthritis", "Bow legs", "Pain on stairs", "Night pain"],
     path: ["Standing X-rays, fitness check", "1.5 to 2 hours, spinal anaesthesia", "Walking within a few hours to a day"],
   },
@@ -28,7 +28,7 @@ export const services: Service[] = [
     slug: "navigation-knee-replacement",
     group: "Knee",
     title: "Robot/navigation knee replacement",
-    line: "A navigation system measures the leg's alignment during surgery, so each cut and the ligament balance can be checked and adjusted as the surgeon goes.",
+    line: "A navigation system measures the leg's alignment during surgery. The surgeon can check and adjust each cut and the ligament balance as he goes.",
     often: ["Marked deformity", "Previous fracture near the knee", "Alignment planning"],
     path: ["Long-leg alignment planning", "Live measurements in theatre", "Same recovery path as a total knee"],
   },
@@ -36,7 +36,7 @@ export const services: Service[] = [
     slug: "total-hip-replacement",
     group: "Hip",
     title: "Total hip replacement",
-    line: "The worn ball and socket are replaced with a new ball, liner and cup, sized and angled to your own anatomy and leg length.",
+    line: "The worn ball and socket are replaced with a new ball, liner and cup. The parts are sized and angled to fit your own hip and leg length.",
     often: ["Hip arthritis", "Avascular necrosis", "Groin pain on walking"],
     path: ["X-rays and leg length check", "About 1 to 1.5 hours", "Walking within a few hours to a day"],
   },
@@ -46,7 +46,7 @@ export const services: Service[] = [
     title: "Partial hip replacement",
     line: "Only the ball of the hip is replaced, most often after a fracture of the femoral neck in older adults.",
     often: ["Hip fracture after a fall", "Older adults"],
-    path: ["Urgent assessment after a fall", "Surgery planned with the physician", "Early standing to prevent complications"],
+    path: ["Urgent check-up after a fall", "Surgery planned with the physician", "Early standing to prevent complications"],
   },
   {
     slug: "revision-joint-replacement",
@@ -60,7 +60,7 @@ export const services: Service[] = [
     slug: "acl-reconstruction",
     group: "Sports",
     title: "ACL reconstruction",
-    line: "The torn anterior cruciate ligament is rebuilt with a graft through keyhole surgery, for a knee that keeps giving way or for return to pivoting sport.",
+    line: "The torn anterior cruciate ligament (ACL) is rebuilt with a graft through keyhole surgery. It is for a knee that keeps giving way, or for return to sports with sudden turns.",
     often: ["Knee gave way in sport", "Swelling after a twist", "Instability"],
     path: ["Examination and MRI", "Arthroscopic graft reconstruction", "Staged rehab back to sport"],
   },
@@ -68,7 +68,7 @@ export const services: Service[] = [
     slug: "meniscus-repair",
     group: "Sports",
     title: "Meniscus repair",
-    line: "Torn pieces of the knee's shock absorber are stitched back where the tear and its blood supply allow, so the cushion can heal and protect the joint.",
+    line: "Torn pieces of the knee's shock absorber are stitched back where the tear and its blood supply allow. The cushion can then heal and protect the joint.",
     often: ["Locking or catching", "Pain on twisting", "Swelling after squatting"],
     path: ["MRI to map the tear", "Keyhole stitching or trimming", "Protected bending for a few weeks"],
   },
@@ -216,7 +216,7 @@ export const chapters: Chapter[] = [
     word: "partial",
     eyebrow: "Inside your knee · Compartments",
     h: ["Sometimes only ", "one side", " is worn."],
-    text: "The knee has three parts, or compartments. When arthritis stays in one of them, usually the inner side, a partial knee replacement resurfaces only that part and keeps the rest of your own knee, including both cruciate ligaments.",
+    text: "The knee has three parts, or compartments. Sometimes arthritis stays in one of them, usually the inner side. A partial knee replacement then resurfaces only that part. The rest of your own knee stays, including both cruciate ligaments.",
     chips: ["partial-knee-replacement"],
     view: "knee",
     pills: [
@@ -273,7 +273,7 @@ export const chapters: Chapter[] = [
     word: "turn",
     eyebrow: "Inside your hip · Ball and socket",
     h: ["A ball, a socket and a ", "smooth", " turn."],
-    text: "The hip is a ball and socket joint. When its cartilage wears out, or the ball loses its blood supply (avascular necrosis), walking, sitting cross-legged and putting on socks become hard. A hip replacement gives you a new ball, liner and cup.",
+    text: "The hip is a ball and socket joint. Its cartilage can wear out, or the ball can lose its blood supply (avascular necrosis). Walking, sitting cross-legged and putting on socks then become hard. A hip replacement gives you a new ball, liner and cup.",
     chips: ["total-hip-replacement", "partial-hip-replacement", "revision-joint-replacement"],
     view: "hip",
     pills: [
@@ -297,11 +297,11 @@ export const journey = [
 export const faqs = [
   {
     q: "When is knee replacement surgery needed?",
-    a: "Knee replacement is usually advised when arthritis causes daily pain, stiffness or deformity that keeps limiting walking, stairs or sleep even after medicines, weight care, physiotherapy and injections. An examination and standing X-rays decide whether a total or partial knee replacement suits you.",
+    a: "Knee replacement is usually advised when arthritis causes daily pain, stiffness or a bent knee. The problem keeps limiting walking, stairs or sleep even after medicines, weight care, physiotherapy and injections. An examination and standing X-rays decide whether a total or partial knee replacement suits you.",
   },
   {
     q: "How long is recovery after knee or hip replacement?",
-    a: "Most patients stand and walk with support within a day of surgery. Many walk independently within a few weeks and return to most daily activities in about six weeks to three months, depending on age, fitness and how closely the exercises are followed.",
+    a: "Most patients stand and walk with support within a day of surgery. Many walk on their own within a few weeks. Most daily activities return in about six weeks to three months. This depends on age, fitness and how closely you follow the exercises.",
   },
   {
     q: "What is the difference between partial and total knee replacement?",
@@ -309,15 +309,15 @@ export const faqs = [
   },
   {
     q: "Does every ACL tear need surgery?",
-    a: "No. ACL reconstruction is generally advised for people who play pivoting sports, have a knee that keeps giving way, or have a meniscus tear as well. Less active people with a stable knee may do well with structured rehabilitation alone.",
+    a: "No. ACL reconstruction is generally advised if you play sports with sudden turns, if your knee keeps giving way, or if you have a meniscus tear as well. Less active people with a stable knee may do well with structured rehabilitation alone.",
   },
   {
     q: "What should I bring to my first visit?",
-    a: "Bring any previous X-rays, MRI scans and reports, a list of the medicines you take, and notes from earlier operations if you have had one. Wear loose clothing so the knee or hip can be examined easily.",
+    a: "Bring any old X-rays, MRI scans and reports, and a list of the medicines you take. If you have had an operation before, bring those notes too. Wear loose clothing so the knee or hip can be examined easily.",
   },
   {
     q: "Where and when does Dr. Sumit Anand see patients?",
-    a: "He consults at Miracle Apollo Spectra, Gurugram (H Block, Sector 82), Monday to Saturday from 10 am to 8 pm and on Sunday from 10:30 am to 12 pm. To book, call or WhatsApp +91 93303 93301.",
+    a: "He sees patients at Miracle Apollo Spectra, Gurugram (H Block, Sector 82). Timings are Monday to Saturday, 10 am to 8 pm, and Sunday, 10:30 am to 12 pm. To book, call or WhatsApp +91 93303 93301.",
   },
 ];
 

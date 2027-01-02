@@ -1,6 +1,6 @@
 "use client";
 import { useState } from "react";
-import { img } from "@/lib/site";
+import { img, pic } from "@/lib/site";
 
 // Drag-to-compare photo pair. A full-size transparent range input does the dragging, so it also works by keyboard and screen reader.
 export default function BeforeAfter({ before, after, beforeAlt, afterAlt, w = 960, h = 1280 }: {
@@ -13,7 +13,7 @@ export default function BeforeAfter({ before, after, beforeAlt, afterAlt, w = 96
       <img className="ba-after" src={img(after)} alt={afterAlt} width={w} height={h} loading="lazy" draggable={false} />
       <div className="ba-before">
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src={img(before)} alt={beforeAlt} width={w} height={h} loading="lazy" draggable={false} />
+        <img {...pic(before)} alt={beforeAlt} width={w} height={h} loading="lazy" draggable={false} />
       </div>
       <span className="ba-tag ba-t1">Before</span>
       <span className="ba-tag ba-t2">After</span>

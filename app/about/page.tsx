@@ -7,16 +7,16 @@ import Carousel, { type Slide } from "@/components/Carousel";
 import Icon from "@/components/Icon";
 import AboutStory, { accent } from "@/components/AboutStory";
 import { Pubs, Stats, Treats } from "@/components/AboutBits";
-import { aboutFaqs, keyFacts, roles, ways } from "@/lib/about";
-import { physicianRef } from "@/lib/schema";
-import { socialMeta } from "@/lib/seo";
-import { askWa, bookWa, img, site } from "@/lib/site";
+import { aboutFaqs, doctorFacts, keyFacts, roles, ways } from "@/lib/about";
+import { breadcrumbNode, faqNode, graph, jsonLd as serializeLd, physicianRef, webpageNode } from "@/lib/schema";
+import { doctorImage, socialMeta } from "@/lib/seo";
+import { askWa, bookWa, site, pic } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "About Dr. Sumit Anand | Knee and Hip Replacement Surgeon, Gurugram",
-  description: "Dr. Sumit Anand, MS (Ortho), FACS: AIIMS-trained knee and hip replacement surgeon with fellowships in the USA, Germany and Switzerland. Miracle Apollo Spectra, Gurugram.",
+  title: "About Dr. Sumit Anand, Orthopaedic Surgeon in Gurugram",
+  description: "Dr. Sumit Anand, MS (Ortho), FACS, is a knee and hip replacement surgeon in Gurugram. He trained at AIIMS with fellowships in USA, Germany, Switzerland.",
   alternates: { canonical: `https://${site.domain}/about/` },
-  ...socialMeta("About Dr. Sumit Anand | Knee and Hip Replacement Surgeon, Gurugram", "Dr. Sumit Anand, MS (Ortho), FACS: AIIMS-trained knee and hip replacement surgeon with fellowships in the USA, Germany and Switzerland. Miracle Apollo Spectra, Gurugram.", "/about/"),
+  ...socialMeta("About Dr. Sumit Anand, Orthopaedic Surgeon in Gurugram", "Dr. Sumit Anand, MS (Ortho), FACS, is a knee and hip replacement surgeon in Gurugram. He trained at AIIMS with fellowships in USA, Germany, Switzerland.", "/about/", doctorImage),
 };
 
 const photos: Slide[] = [
@@ -31,23 +31,22 @@ const photos: Slide[] = [
 
 const Arrow = () => <span aria-hidden="true">→</span>;
 
-const jsonLd = {
-  "@context": "https://schema.org",
-  "@graph": [
-    physicianRef(),
-    {
-      "@type": "BreadcrumbList",
-      itemListElement: [
-        { "@type": "ListItem", position: 1, name: "Home", item: `https://${site.domain}/` },
-        { "@type": "ListItem", position: 2, name: "About Dr. Sumit Anand", item: `https://${site.domain}/about/` },
-      ],
-    },
-    {
-      "@type": "FAQPage",
-      mainEntity: aboutFaqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
-    },
-  ],
-};
+const path = "/about/";
+const url = `https://${site.domain}${path}`;
+const jsonLd = graph([
+  webpageNode({
+    path,
+    name: metadata.title as string,
+    description: metadata.description as string,
+    type: "ProfilePage",
+    dateModified: site.coreUpdated,
+    mainEntity: physicianRef(),
+    breadcrumbId: `${url}#breadcrumb`,
+    primaryImage: site.photo.path,
+  }),
+  breadcrumbNode([{ name: "Home", path: "/" }, { name: "About Dr. Sumit Anand", path }], `${url}#breadcrumb`),
+  faqNode(aboutFaqs, `${url}#faq`),
+]);
 
 export default function About() {
   return (
@@ -55,7 +54,7 @@ export default function About() {
       <a className="skip" href="#main">Skip to content</a>
       <Header />
       <main id="main" className="about">
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: serializeLd(jsonLd) }} />
 
         {/* HERO */}
         <section className="ab-hero">
@@ -66,9 +65,9 @@ export default function About() {
             <div className="ab-hero-grid">
               <div className="ab-copy">
                 <p className="label eyebrow"><span className="ey-dot" aria-hidden="true" />About your surgeon</p>
-                <h1 className="h1">The surgeon who <em>explains</em> first.</h1>
+                <h1 className="h1 ab-h1">Dr. Sumit Anand, <em>knee and hip</em> replacement surgeon in Gurugram</h1>
                 <p className="lede">
-                  Dr. Sumit Anand is an orthopaedic surgeon whose main work is knee and hip replacement, redo (revision) replacement and keyhole surgery for sports injuries. He trained at AIIMS, New Delhi, and in New Jersey, Dresden and Zurich, and today consults and operates at Miracle Apollo Spectra, Gurugram.
+                  Dr. Sumit Anand is an orthopaedic surgeon. His main work is knee and hip replacement, redo (revision) replacement and keyhole surgery for sports injuries. He trained at AIIMS, New Delhi, and in New Jersey, Dresden and Zurich. Today he sees patients and operates at Miracle Apollo Spectra, Gurugram.
                 </p>
                 <div className="cta-row">
                   <a className="btn btn-primary btn-split" href={bookWa} target="_blank" rel="noopener">Book on WhatsApp <span className="ico"><Arrow /></span></a>
@@ -79,8 +78,9 @@ export default function About() {
               <div className="ab-portrait">
                 <div className="ab-arch">
                   {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img src={img("dr-sumit-anand.webp")} alt="Portrait of Dr. Sumit Anand in a white coat" width={956} height={1200} fetchPriority="high" />
+                  <img {...pic(site.photo.file)} alt={site.photo.alt} width={956} height={1200} fetchPriority="high" />
                 </div>
+                <p className="ab-cap"><b>{site.name}</b>, {site.degrees}<br />{site.role}</p>
                 <svg className="ab-orbit" viewBox="0 0 500 500" aria-hidden="true">
                   <circle cx="250" cy="250" r="236" />
                   <circle cx="250" cy="14" r="6" className="o-dot" />
@@ -101,6 +101,19 @@ export default function About() {
         {/* STATS */}
         <section className="sec-tight">
           <div className="wrap"><Stats /></div>
+        </section>
+
+        {/* FACTS */}
+        <section className="sec-tight" id="facts">
+          <div className="wrap">
+            <div className="sec-head" data-reveal>
+              <p className="label">Quick facts</p>
+              <h2 className="h2">Dr. Sumit Anand at a <em>glance</em>.</h2>
+            </div>
+            <ul className="roles ab-plain">
+              {doctorFacts.map((f) => <li key={f}><span className="r-ico"><Icon name="check" size={20} /></span>{f}</li>)}
+            </ul>
+          </div>
         </section>
 
         {/* STORY */}
@@ -182,11 +195,11 @@ export default function About() {
                     <text x="10" y="146" className="t3">Implant survival over 10 years (illustrative)</text>
                   </svg>
                   <figcaption>
-                    <p>His 2023 systematic review and meta-analysis found that cruciate-retaining knee replacements, which keep the ligament at the back of the knee, lasted better over ten years than posterior-stabilised designs.</p>
+                    <p>His 2023 systematic review and meta-analysis compared two knee designs over ten years. Cruciate-retaining knee replacements, which keep the ligament at the back of the knee, lasted better than posterior-stabilised designs.</p>
                     <p className="fine on-dark-soft">Journal of Experimental Orthopaedics, 2023. The chart shows the direction of the finding, not the study&apos;s numbers.</p>
                   </figcaption>
                 </figure>
-                <p className="on-dark-soft">His other work looks at how knee deformity affects balance in navigated surgery, how to rebuild the joint line in knee replacement, and a soft-tissue repair that lowers the chance of hip dislocation after replacement.</p>
+                <p className="on-dark-soft">His other work looks at how a badly bent knee affects balance in navigated surgery, and how to rebuild the joint line in knee replacement. He has also studied a soft-tissue repair that lowers the chance of the hip slipping out after replacement.</p>
               </div>
               <div data-reveal><Pubs /></div>
             </div>
@@ -203,32 +216,32 @@ export default function About() {
             <div className="tb">
               <figure className="tb-i tb-toi" data-reveal>
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={img("times-of-india-feature.webp")} alt="Times of India clipping of Dr. Anand's article on knee replacement for senior citizens" loading="lazy" width={1200} height={1132} />
+                <img {...pic("times-of-india-feature.webp")} alt="Times of India clipping of Dr. Anand's article on knee replacement for senior citizens" loading="lazy" width={1200} height={1132} />
                 <figcaption><span className="label">The Times of India · 26 December 2024</span><b>Knee replacement and quality of life for senior citizens</b>How knee arthritis limits daily life for older people, and how a well-planned replacement helps them walk independently again.</figcaption>
               </figure>
               <figure className="tb-i tb-ircad" data-reveal>
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={img("ircad-faculty.webp")} alt="Dr. Anand as faculty at IRCAD India" loading="lazy" width={1200} height={675} />
+                <img {...pic("ircad-faculty.webp")} alt="Dr. Anand as faculty at IRCAD India" loading="lazy" width={1200} height={675} />
                 <figcaption><span className="label">IRCAD India</span><b>Faculty, knee arthroplasty cadaveric course</b></figcaption>
               </figure>
               <figure className="tb-i tb-fm" data-reveal>
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={img("fever-fm-show.webp")} alt="Fever FM 104 poster for the show Path to Knee Injury Prevention" loading="lazy" width={1200} height={1200} />
+                <img {...pic("fever-fm-show.webp")} alt="Fever FM 104 poster for the show Path to Knee Injury Prevention" loading="lazy" width={1200} height={1200} />
                 <figcaption><span className="label">Fever FM 104, Delhi</span><b>Path to knee injury prevention</b></figcaption>
               </figure>
               <figure className="tb-i tb-ephs" data-reveal>
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={img("ephs-2023-egypt.webp")} alt="Dr. Anand speaking at the 7th EPHS meeting in Egypt" loading="lazy" width={900} height={1200} />
+                <img {...pic("ephs-2023-egypt.webp")} alt="Dr. Anand speaking at the 7th EPHS meeting in Egypt" loading="lazy" width={900} height={1200} />
                 <figcaption><span className="label">7th EPHS 2023 · Egypt</span><b>International faculty</b></figcaption>
               </figure>
               <figure className="tb-i tb-patna" data-reveal>
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={img("knee-replacement-lecture.webp")} alt="Dr. Anand lecturing on knee replacement at the Patna Knee Course" loading="lazy" width={1200} height={900} />
+                <img {...pic("knee-replacement-lecture.webp")} alt="Dr. Anand lecturing on knee replacement at the Patna Knee Course" loading="lazy" width={1200} height={900} />
                 <figcaption><span className="label">Patna Knee Course 2026</span><b>Faculty lecture on knee replacement</b></figcaption>
               </figure>
               <figure className="tb-i tb-oa" data-reveal>
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={img("ortho-academica-2024.webp")} alt="Dr. Anand at Ortho Academica 2024" loading="lazy" width={1200} height={900} />
+                <img {...pic("ortho-academica-2024.webp")} alt="Dr. Anand at Ortho Academica 2024" loading="lazy" width={1200} height={900} />
                 <figcaption><span className="label">Ortho Academica 2024</span><b>Invited speaker</b></figcaption>
               </figure>
             </div>
@@ -250,9 +263,9 @@ export default function About() {
             <article className="abroad" data-reveal>
               <div className="abroad-imgs">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={img("tashkent-opd-xray-consultation.webp")} alt="Dr. Anand explaining an X-ray to a patient in Tashkent" loading="lazy" width={1400} height={1173} />
+                <img {...pic("tashkent-opd-xray-consultation.webp")} alt="Dr. Anand explaining an X-ray to a patient in Tashkent" loading="lazy" width={1400} height={1173} />
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={img("tashkent-opd-knee-examination.webp")} alt="Dr. Anand examining a patient's knee in Tashkent" loading="lazy" width={968} height={960} />
+                <img {...pic("tashkent-opd-knee-examination.webp")} alt="Dr. Anand examining a patient's knee in Tashkent" loading="lazy" width={968} height={960} />
               </div>
               <div className="abroad-copy">
                 <p className="label accent"><Icon name="plane" size={16} /> Visiting OPD, Uzbekistan</p>

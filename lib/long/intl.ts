@@ -16,8 +16,8 @@ export const intlChapters: Chapter[] = [
         caption: "Your X-rays reviewed with you, on screen",
         head: "What happens on the *video call*",
         paras: [
-          "Dr. Anand goes through your X-rays with you, asks about your pain, walking and general health, and tells you plainly whether surgery is likely to help. If it is not, he says so.",
-          "If you go ahead, you receive a written plan, a written estimate in US dollars and the letter you need for your medical visa.",
+          "Dr. Anand goes through your X-rays with you and asks about your pain, walking and general health. He tells you plainly whether surgery is likely to help. If it is not, he says so.",
+          "If you go ahead, you get a written plan and a written estimate in US dollars. You also get the letter you need for your medical visa.",
         ],
       },
       {
@@ -126,6 +126,6 @@ export const intlNav = intlChapters.map((c) => ({ id: c.id, nav: c.nav }));
 // A few extra questions for the FAQ section and its schema.
 export const intlFaqs = [
   { q: "Which airport should I fly into?", a: "Indira Gandhi International Airport, New Delhi. The hospital in Sector 82, Gurugram, is usually about an hour away by road." },
-  { q: "Will the implant set off airport security?", a: "It may. Tell the security officer you have a joint replacement; you may be checked with a hand scanner. Carrying your discharge summary helps." },
-  { q: "Can I meet Dr. Anand before travelling?", a: "Start with a video consultation. Dr. Anand also holds a visiting clinic in Tashkent, Uzbekistan; ask the team for the next dates." },
+  { q: "Will the implant set off airport security?", a: "It may. Tell the security officer you have a joint replacement. You may be checked with a hand scanner. Carrying your discharge summary helps." },
+  { q: "Can I meet Dr. Anand before travelling?", a: "Start with a video consultation. Dr. Anand also holds a visiting clinic in Tashkent, Uzbekistan. Ask the team for the next dates." },
 ];

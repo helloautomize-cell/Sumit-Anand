@@ -11,7 +11,7 @@ import { Credit, PageTail, Shot } from "@/components/TreatmentPage";
 import type { Cx, CxBlock } from "@/lib/cx/types";
 import { breadcrumbNode, faqNode, graph, jsonLd, webpageNode } from "@/lib/schema";
 import { abs } from "@/lib/seo";
-import { askWa, bookWa, img, site } from "@/lib/site";
+import { askWa, bookWa, site, pic } from "@/lib/site";
 
 const Head = ({ label, head, lede, dark }: { label?: string; head: string; lede?: string; dark?: boolean }) => (
   <div className="sec-head" data-reveal>
@@ -29,7 +29,7 @@ function Hero({ d }: { d: Cx }) {
         <div className="cx-hero-copy">
           <nav className="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href={d.parent.href}>{d.parent.t}</a></li><li aria-current="page">{d.title}</li></ol></nav>
           <p className="label"><span className="ey-dot" aria-hidden="true" />{h.eyebrow}</p>
-          <h1 className="pk-h1 cx-h1">{h.lines.map((l) => <span key={l} className="pk-line"><span>{acc(l)}</span></span>)}</h1>
+          <h1 className="pk-h1 cx-h1">{h.lines.map((l, i) => <span key={l} className="pk-line"><span>{i > 0 && " "}{acc(l)}</span></span>)}</h1>
           <p className="lede">{h.lede}</p>
           <div className="cta-row">
             <a className="btn btn-primary btn-split" href={bookWa} target="_blank" rel="noopener">Book on WhatsApp <span className="ico"><span aria-hidden="true">→</span></span></a>
@@ -227,6 +227,7 @@ export function cxJsonLd(d: Cx) {
       description: d.metaDesc,
       type: "MedicalWebPage",
       lastReviewed: d.reviewed,
+      dateModified: site.coreUpdated,
       about: { "@id": conditionId },
       breadcrumbId: `${url}#breadcrumb`,
     }),
@@ -267,7 +268,7 @@ export default function ConditionPage({ d }: { d: Cx }) {
           <div className="wrap cx-doc-grid">
             <figure data-reveal="clip">
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={img(d.doctor.src)} alt={d.doctor.alt} width={1200} height={900} loading="lazy" data-par="0.05" />
+              <img {...pic(d.doctor.src)} alt={d.doctor.alt} width={1200} height={900} loading="lazy" data-par="0.05" />
             </figure>
             <div data-reveal>
               <p className="label accent">Your doctor</p>

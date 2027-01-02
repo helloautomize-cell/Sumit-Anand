@@ -2,7 +2,7 @@
 import useEmblaCarousel from "embla-carousel-react";
 import Autoplay from "embla-carousel-autoplay";
 import { useCallback, useEffect, useRef, useState } from "react";
-import { img } from "@/lib/site";
+import { pic } from "@/lib/site";
 
 export type Slide = { src: string; place: string; caption: string; w: number; h: number };
 
@@ -58,7 +58,7 @@ export default function Carousel({ slides }: { slides: Slide[] }) {
               <figure>
                 <div className="ph">
                   {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img src={img(s.src)} alt={s.caption} width={s.w} height={s.h} loading="lazy" />
+                  <img {...pic(s.src)} alt={s.caption} width={s.w} height={s.h} loading="lazy" />
                 </div>
                 <figcaption><span className="label">{s.place}</span>{s.caption}</figcaption>
               </figure>

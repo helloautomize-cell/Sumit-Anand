@@ -24,7 +24,7 @@ function Block({ b }: { b: LBlock }) {
           {b.items.map((it, i) => (
             <article key={it.t} className={`lg-tile ${it.size ?? ""} ${it.tone ?? ""}`} data-reveal style={{ transitionDelay: `${(i % 4) * 70}ms` }}>
               <span className="lg-ico"><Icon name={it.icon} size={24} /></span>
-              <h4>{it.t}</h4>
+              <h3>{it.t}</h3>
               <p>{rich(it.d)}</p>
             </article>
           ))}
@@ -40,7 +40,7 @@ function Block({ b }: { b: LBlock }) {
           {b.items.map((s, i) => (
             <li key={s.t} data-reveal>
               <span className="lg-n">{String(i + 1).padStart(2, "0")}</span>
-              <div>{s.when && <p className="lg-when">{s.when}</p>}<h4>{s.t}</h4><p>{rich(s.d)}</p></div>
+              <div>{s.when && <p className="lg-when">{s.when}</p>}<h3>{s.t}</h3><p>{rich(s.d)}</p></div>
             </li>
           ))}
         </ol>
@@ -69,14 +69,14 @@ function Block({ b }: { b: LBlock }) {
     case "checklist":
       return (
         <div className="lg-check" data-reveal>
-          <h4>{b.title}</h4>
+          <h3>{b.title}</h3>
           <ul className={b.cols ? "cols" : ""}>{b.items.map((t) => <li key={t}><span className="ck"><Icon name="check" size={16} /></span><span>{rich(t)}</span></li>)}</ul>
         </div>
       );
     case "deep":
       return (
         <div className="lg-deep" data-reveal>
-          <h4>{b.title}</h4>
+          <h3>{b.title}</h3>
           {b.items.map((d, i) => (
             <details key={d.q} open={i === 0}>
               <summary><span>{d.q}</span><i aria-hidden="true" /></summary>
@@ -89,7 +89,7 @@ function Block({ b }: { b: LBlock }) {
       return (
         <aside className={`lg-call ${b.tone ?? "info"}`} data-reveal>
           <span className="lg-call-ico"><Icon name={b.tone === "warn" ? "alert" : b.tone === "good" ? "check" : "spark"} size={22} /></span>
-          <div><h4>{b.title}</h4><p>{rich(b.text)}</p></div>
+          <div><h3>{b.title}</h3><p>{rich(b.text)}</p></div>
         </aside>
       );
     case "split":

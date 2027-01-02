@@ -1,6 +1,6 @@
 "use client";
 import { useEffect, useId, useRef, useState } from "react";
-import { img } from "@/lib/site";
+import { pic } from "@/lib/site";
 import { poster, watchUrl, type Video } from "@/lib/videos";
 
 /* Click-to-play video. The page only carries a local poster; the YouTube player is added when a visitor presses play.
@@ -40,7 +40,7 @@ export default function VideoCard({ v }: { v: Video }) {
   const inside = (
     <>
       {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img src={img(poster(v))} alt="" width={v.kind === "reel" ? 540 : 960} height={v.kind === "reel" ? 960 : 540} loading="lazy" decoding="async" />
+      <img {...pic(poster(v))} alt="" width={v.kind === "reel" ? 540 : 960} height={v.kind === "reel" ? 960 : 540} loading="lazy" decoding="async" />
       <PlayIcon />
       <span className="vc-t">
         <b>{v.t}</b>

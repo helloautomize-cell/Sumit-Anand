@@ -3,12 +3,12 @@ import type { Tx } from "./types";
 const d: Tx = {
   slug: "arthroscopy", title: "Knee arthroscopy", body: "Knee",
   alt: ["Keyhole knee surgery", "Arthroscopic knee surgery"],
-  metaTitle: "Knee Arthroscopy (Keyhole Surgery) in Gurugram | Dr. Sumit Anand",
-  metaDesc: "Knee arthroscopy explained: what keyhole surgery can fix, when it helps and when it does not, the operation, recovery, risks and research. Dr. Sumit Anand, Miracle Apollo Spectra, Gurugram.",
+  metaTitle: "Knee Arthroscopy Surgery in Gurugram | Dr. Sumit Anand",
+  metaDesc: "Knee arthroscopy (keyhole surgery) in Gurugram by Dr. Sumit Anand: what it can fix, when it helps, when it does not, the operation, recovery and risks.",
   parent: { href: "/sports-injuries/", t: "Sports injuries" }, reviewed: "2026-12-03",
   hero: {
-    variant: "dark", lines: ["A camera,", "two small cuts,", "a *clear* answer."], eyebrow: "Knee arthroscopy",
-    lede: "Arthroscopy lets a surgeon look inside the knee through cuts of about 1 cm and treat what is found with fine instruments. It works well for the right problems, such as a torn ligament, a repairable meniscus or a loose body. It does not help knee arthritis, and we will tell you so.",
+    variant: "dark", lines: ["Knee *arthroscopy*", "(keyhole surgery)", "in Gurugram"], eyebrow: "Dr. Sumit Anand, Miracle Apollo Spectra",
+    lede: "In an arthroscopy, the surgeon looks inside the knee through cuts of about 1 cm and treats the problem with fine instruments. It works well for the right problems, such as a torn ligament, a repairable meniscus or a loose body. It does not help knee arthritis, and we will tell you so.",
     pics: [
       { src: "knee-arthroscopy-acl-surgery.webp", alt: "Dr. Sumit Anand performing arthroscopic knee surgery", cap: "Keyhole surgery in theatre" },
       { ph: "Monitor showing the inside of the knee during arthroscopy" },
@@ -21,13 +21,13 @@ const d: Tx = {
   what: {
     head: "Seeing inside the knee, *without* opening it.",
     paras: [
-      "An arthroscope is a thin camera about the width of a pencil. It is passed into the knee through a small cut at the front, and the joint is filled with sterile fluid so every surface can be seen on a screen. A second small cut lets the surgeon pass in probes, shavers, stitching devices and other fine tools.",
-      "Today, arthroscopy is mostly used to treat problems that have already been found on examination and MRI, rather than to look around. MRI has become very accurate, so the camera is rarely needed just to make a diagnosis. The aim is a clear plan before surgery, not a search for something to fix.",
-      "Keyhole surgery causes less damage to the muscles and skin than open surgery, so pain is usually lower and recovery quicker. But the size of the cut is not what decides the recovery. What is done inside the knee matters more. A simple trim may need a few days, while an ACL reconstruction done through the same small cuts needs months of rehab.",
+      "An arthroscope is a thin camera about the width of a pencil. It goes into the knee through a small cut at the front. The joint is filled with sterile fluid, so every surface can be seen on a screen. A second small cut lets the surgeon pass in probes, shavers, stitching devices and other fine tools.",
+      "Today, arthroscopy is mostly used to treat problems already found on examination and MRI. It is rarely used just to look around. MRI has become very accurate, so the camera is rarely needed just to make a diagnosis. The aim is a clear plan before surgery, not a search for something to fix.",
+      "Keyhole surgery causes less damage to the muscles and skin than open surgery, so pain is usually lower and recovery quicker. But the size of the cut is not what decides the recovery. What is done inside the knee matters more. A simple trim may need a few days. An ACL reconstruction done through the same small cuts needs months of rehab.",
     ],
   },
   fit: {
-    label: "Is it right for me?", head: "When keyhole surgery is *worth* it.", lede: "Arthroscopy helps most when there is a clear mechanical problem that matches what the scan shows.",
+    label: "Is it right for me?", head: "When keyhole surgery is *worth* it.", lede: "Arthroscopy helps most when a clear problem, such as a torn or loose piece, matches what the scan shows.",
     wa: "knee arthroscopy",
     items: [
       { icon: "spark", t: "Locking or catching", f: "Mechanical symptoms", b: "A knee that truly locks or catches often has a loose body or a torn flap caught in the joint. Removing or repairing it can relieve the problem quickly." },
@@ -49,7 +49,7 @@ const d: Tx = {
     items: [
       { id: "loose", t: "Loose bodies", tech: "Removal of loose fragments", share: "Quick relief", d: "Small pieces of bone or cartilage can break off and float in the joint, jamming the knee without warning. They are found with the camera and lifted out, often with fast relief of locking.", img: "Arthroscopic grasper removing a loose body" },
       { id: "men", t: "Meniscus tears", tech: "Repair or partial meniscectomy", share: "Repair when possible", d: "Repairable tears are stitched to save the cushion. Unstable flaps that cannot heal are trimmed back carefully, keeping as much healthy meniscus as possible.", img: "Stitches placed across a meniscus tear" },
-      { id: "cart", t: "Cartilage damage", tech: "Chondral procedures", share: "Selected cases", d: "Loose cartilage flaps can be smoothed, and small full-thickness defects in younger knees can be treated with techniques that encourage repair tissue to form.", img: "Arthroscopic view of a cartilage defect" },
+      { id: "cart", t: "Cartilage damage", tech: "Chondral procedures", share: "Selected cases", d: "Loose cartilage flaps can be smoothed. Small full-thickness holes in the cartilage of younger knees can be treated with methods that help repair tissue form.", img: "Arthroscopic view of a cartilage defect" },
       { id: "syn", t: "Inflamed lining", tech: "Synovectomy", share: "Specific conditions", d: "In some conditions the joint lining becomes thick and inflamed, causing swelling that does not settle. Removing the inflamed lining through the arthroscope can help.", img: "Shaver removing inflamed synovium" },
     ],
   },
@@ -89,9 +89,9 @@ const d: Tx = {
   evidence: {
     head: "What the research *shows*.", lede: "Strong trials have changed when arthroscopy is offered, especially for older, arthritic knees.",
     items: [
-      { big: "No", unit: "added benefit", t: "Arthritis trial", d: "In people with knee arthritis, arthroscopic washout and trimming added to physio and medicines gave no extra benefit at two years compared with physio and medicines alone.", src: "Kirkley A et al. N Engl J Med, 2008" },
+      { big: "No", unit: "added benefit", t: "Arthritis trial", d: "This trial was in people with knee arthritis. Keyhole washout and trimming, added to physio and medicines, gave no extra benefit at two years compared with physio and medicines alone.", src: "Kirkley A et al. N Engl J Med, 2008" },
       { big: "Strong", unit: "recommendation against", t: "BMJ guideline", d: "An international panel made a strong recommendation against arthroscopy for nearly all people with degenerative knee disease, including those with meniscus tears.", src: "Siemieniuk RAC et al. BMJ, 2017" },
-      { big: "Useful", unit: "for the right knee", t: "Where it helps", d: "For ligament reconstruction, repairable meniscus tears in younger knees and true mechanical locking, arthroscopy remains the standard approach.", src: "Clinical guidelines and orthopaedic consensus" },
+      { big: "Useful", unit: "for the right knee", t: "Where it helps", d: "Arthroscopy is still the standard approach for ligament reconstruction, for repairable meniscus tears in younger knees and for a knee that truly locks.", src: "Clinical guidelines and orthopaedic consensus" },
     ],
   },
   risks: {
@@ -103,7 +103,7 @@ const d: Tx = {
       { t: "Infection", how: "Rare", d: "Under 1 in 100. It needs urgent treatment, sometimes a second washout." },
       { t: "Blood clots", how: "Uncommon", d: "Walking early, ankle exercises and, for some people, blood thinners reduce the risk." },
       { t: "Numb patch", how: "Occasional", d: "A small numb area near a cut from a skin nerve. Usually harmless and often fades." },
-      { t: "No improvement", how: "Depends on cause", d: "If pain comes from arthritis rather than a mechanical problem, surgery may not help. This is why careful selection matters." },
+      { t: "No improvement", how: "Depends on cause", d: "If pain comes from arthritis rather than a torn or loose piece, surgery may not help. This is why careful selection matters." },
     ],
     urgent: "if the knee becomes hot, red and very painful, a wound leaks pus, you have a fever, the calf swells and hurts, or you feel short of breath.",
   },

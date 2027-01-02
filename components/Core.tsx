@@ -51,6 +51,7 @@ export function MsgBuilder() {
         </div>
         <div className="mb-send">
           <div className="mb-prog" aria-hidden="true"><i style={{ width: `${(done / Q.length) * 100}%` }} /></div>
+          <p className="mb-consent">By sending this, you agree that the clinic team may use these details to reply to you. Read our <a href="/privacy/">privacy policy</a>.</p>
           <a className="btn btn-primary btn-split" href={wa(text)} target="_blank" rel="noopener">Send on WhatsApp <span className="ico" aria-hidden="true">→</span></a>
         </div>
       </div>

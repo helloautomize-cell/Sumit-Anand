@@ -24,7 +24,7 @@ export const athChapters: Chapter[] = [
         type: "callout",
         tone: "warn",
         title: "A knee that will not straighten",
-        text: "If the knee feels blocked, not just stiff, a torn piece of meniscus may be caught in the joint. That needs prompt review, because early repair saves more of it.",
+        text: "If the knee feels blocked rather than stiff, a torn piece of meniscus may be caught in the joint. That needs prompt review, because early repair saves more of it.",
       },
     ],
   },
@@ -42,8 +42,8 @@ export const athChapters: Chapter[] = [
         caption: "MRI shows the ligament, the menisci and bone bruising",
         head: "What the scan *does and does not* tell you",
         paras: [
-          "MRI shows the torn ACL, the bone bruises a pivoting injury leaves behind, and anything else that is hurt. Ramp lesions at the back of the inner meniscus are common with ACL tears and easy to miss on MRI, so they are looked for at surgery.",
-          "Examination matters as much. The Lachman test checks front-to-back looseness; the pivot shift recreates the giving-way feeling. A large pivot shift is one of the reasons to add LET.",
+          "MRI shows the torn ACL, the bone bruises a pivoting injury leaves behind, and anything else that is hurt. Ramp lesions (tears at the back of the inner meniscus) are common with ACL tears and easy to miss on MRI. So they are looked for at surgery.",
+          "Examination matters as much. The Lachman test checks front-to-back looseness. The pivot shift recreates the giving-way feeling. A large pivot shift is one of the reasons to add LET.",
         ],
       },
     ],
@@ -63,13 +63,13 @@ export const athChapters: Chapter[] = [
         flip: true,
         head: "A cushion you *cannot replace*",
         paras: [
-          "Meniscus repairs done with ACL reconstruction tend to heal well. Repair can mean a more cautious first few weeks of rehab, but for a young athlete with decades of sport ahead, it is usually worth it.",
+          "Meniscus repairs done with ACL reconstruction tend to heal well. Repair can mean a more careful first few weeks of rehab. For a young athlete with decades of sport ahead, it is usually worth it.",
         ],
       },
       {
         type: "bento",
         items: [
-          { icon: "search", t: "Ramp lesion", d: "Hidden at the back of the inner meniscus. Repaired to restore stability.", size: "wide" },
+          { icon: "search", t: "Ramp lesion", d: "Hidden at the back of the inner meniscus. Repaired to make the knee firm again.", size: "wide" },
           { icon: "bone", t: "Root tear", d: "The meniscus loses its anchor. Reattached to bone.", size: "wide" },
           { icon: "alert", t: "Bucket-handle tear", d: "Can lock the knee. Repaired early wherever possible.", size: "wide", tone: "yellow" },
           { icon: "check", t: "Small, stable tears", d: "Some need no treatment at all.", size: "wide" },
@@ -96,7 +96,7 @@ export const athChapters: Chapter[] = [
       {
         type: "prose",
         paras: [
-          "**The caveats matter.** The studies were small and mostly looked back at past patients. Synovitis, inflammation of the joint lining, was reported only in synthetic groups. A synthetic graft suits a fresh tear with a healthy ACL stump, not every knee, and it does not shorten the tests you must pass before playing again.",
+          "**The caveats matter.** The studies were small and mostly looked back at past patients. Synovitis, inflammation of the joint lining, was reported only in synthetic groups. A synthetic graft suits a fresh tear with a healthy ACL stump, not every knee. You must still pass all the tests before playing again.",
         ],
       },
     ],
@@ -115,7 +115,7 @@ export const athChapters: Chapter[] = [
         caption: "Hop tests compare the operated leg with the other",
         head: "Why *nine months* and 90%",
         paras: [
-          "In the Delaware-Oslo cohort, the reinjury rate was 39.5% in athletes who returned to sport before nine months and 19.4% in those who returned later. Each month of delay up to nine months cut the risk by about half, and each 1% gain in quadriceps strength symmetry lowered it by about 3%.",
+          "In the Delaware-Oslo cohort, the reinjury rate was 39.5% in athletes who returned to sport before nine months. It was 19.4% in those who returned later. Each month of delay up to nine months cut the risk by about half. Each 1% gain in quadriceps (front thigh muscle) strength symmetry lowered it by about 3%.",
         ],
       },
       {
